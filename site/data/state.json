@@ -70,6 +70,16 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
+    "metropolitan:text:9b2e8a9b26936df8": {
+      "category": "train fault",
+      "first_seen": "2026-11-28T21:04:21Z",
+      "issue_key": "metropolitan:text:9b2e8a9b26936df8",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Baker Street and Harrow-on-the-Hill while we fix a faulty train at Baker Street. NO SERVICE between Baker Street and Aldgate due to planned engineering work. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "metropolitan:text:e0b3e126b1860c8d": {
       "category": "other",
       "first_seen": "2026-11-28T12:24:29Z",
@@ -78,6 +88,26 @@
       "line_name": "Metropolitan",
       "reason": "METROPOLITAN LINE: Saturday 28 and Sunday 29 November, no service between Baker Street and Aldgate. There will also be no CIRCLE or HAMMERSMITH & CITY LINE services on this section.",
       "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:45d9e7c46dc4ef99": {
+      "category": "other",
+      "first_seen": "2026-11-28T21:04:21Z",
+      "issue_key": "mildmay:text:45d9e7c46dc4ef99",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Saturday 28 November, the 2104 and 2234 Clapham Junction to Stratford trains terminate at Willesden Junction. The 2319 Clapham Junction to Willesden Junction train will not run.",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "northern:text:93fc759562ee23fd": {
+      "category": "other",
+      "first_seen": "2026-11-28T21:04:21Z",
+      "issue_key": "northern:text:93fc759562ee23fd",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Minor delays between Finchley Central and Mill Hill East due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "piccadilly:text:3062fe3520ee0565": {
@@ -44917,6 +44947,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-11-28T20:28:02Z",
+  "updated_at": "2026-11-28T21:04:21Z",
   "version": 1
 }
