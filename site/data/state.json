@@ -30,13 +30,13 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:468f4f04f34d8411": {
-      "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "district:text:468f4f04f34d8411",
+    "district:text:019ace5f914d6b1e": {
+      "category": "planned engineering",
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "district:text:019ace5f914d6b1e",
       "line_id": "district",
       "line_name": "District",
-      "reason": "District Line: Service will resume later this morning.",
+      "reason": "District Line: Service will resume later this morning. There will be no service between Edgware Road and High Street Kensington due to planned engineering work.",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -70,23 +70,23 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "elizabeth:text:85644759b2256fee": {
-      "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "elizabeth:text:85644759b2256fee",
+    "elizabeth:text:e278d4bbec1df097": {
+      "category": "planned engineering",
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "elizabeth:text:e278d4bbec1df097",
       "line_id": "elizabeth",
       "line_name": "Elizabeth line",
-      "reason": "Service will resume later this morning.",
+      "reason": "Service will resume later this morning. There will be no service between Paddington and Heathrow Terminals/Maidenhead and Paddington and Abbey Wood/Shenfield due to planned engineering work.",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "hammersmith-city:text:3233288f00867784": {
-      "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "hammersmith-city:text:3233288f00867784",
+    "hammersmith-city:text:ac88142065d511b1": {
+      "category": "planned engineering",
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "hammersmith-city:text:ac88142065d511b1",
       "line_id": "hammersmith-city",
       "line_name": "Hammersmith & City",
-      "reason": "Hammersmith and City Line: Service will resume on Monday.",
+      "reason": "Hammersmith and City Line: Services will NOT resume. There will be no service on the entire line due to planned engineering work.",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -100,16 +100,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "liberty:text:19134079f5c98ab7": {
-      "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "liberty:text:19134079f5c98ab7",
-      "line_id": "liberty",
-      "line_name": "Liberty",
-      "reason": "Liberty Line: Service will resume later this morning.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "liberty:text:36eca4f7a3bf8716": {
       "category": "other",
       "first_seen": "2026-11-28T12:24:29Z",
@@ -118,6 +108,16 @@
       "line_name": "Liberty",
       "reason": "LIBERTY LINE: Saturday 28 and Sunday 29 November, no service between Romford and Upminster. Use local London Buses services 165 248 and 370 instead.",
       "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "liberty:text:b589e008dfe4bf41": {
+      "category": "planned engineering",
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "liberty:text:b589e008dfe4bf41",
+      "line_id": "liberty",
+      "line_name": "Liberty",
+      "reason": "Liberty Line: Services will NOT resume. There will be no service on the entire line due to planned engineering work.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "lioness:text:edb0d527df87ed16": {
@@ -130,13 +130,13 @@
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:4b366f757f8f5a28": {
-      "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "metropolitan:text:4b366f757f8f5a28",
+    "metropolitan:text:a7c31ae91ef234c3": {
+      "category": "planned engineering",
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "metropolitan:text:a7c31ae91ef234c3",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Service will resume later this morning.",
+      "reason": "Metropolitan Line: Service will resume later this morning. There will be no service between Baker Street and Aldgate due to planned engineering work.",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -170,14 +170,14 @@
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:40a5444ea3625609": {
+    "piccadilly:text:3455b2cfff8b91d5": {
       "category": "train fault",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "piccadilly:text:40a5444ea3625609",
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "piccadilly:text:3455b2cfff8b91d5",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: No service between Uxbridge and Rayners Lane to prevent damage to train wheels caused by significant leaf fall expected during severe weather conditions. SEVERE DELAYS on the rest of the line due to an earlier faulty train at Arnos Grove. Tickets are being accepted on London Buses, Great Northern, Weaver Line and South Western Railway services via any reasonable route.",
-      "severity": "Part Suspended",
+      "reason": "Piccadilly Line: Severe delays due to an earlier faulty train at Arnos Grove. Tickets are being accepted on London Buses via any reasonable route.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "suffragette:text:774000467a2b26d3": {
@@ -200,13 +200,13 @@
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "weaver:text:f2dc8c00c6757e13": {
-      "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "weaver:text:f2dc8c00c6757e13",
+    "weaver:text:850aacab88384ca4": {
+      "category": "planned engineering",
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "weaver:text:850aacab88384ca4",
       "line_id": "weaver",
       "line_name": "Weaver",
-      "reason": "Weaver Line: Service will resume later this morning.",
+      "reason": "Weaver Line: Service will resume later this morning. There will be no service between Hackney Downs and Enfield Town/Cheshunt due to planned engineering work.",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -232,6 +232,90 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 1689,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "district:text:468f4f04f34d8411",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Service will resume later this morning.",
+      "resolved_at": "2026-11-29T01:58:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 1689,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "elizabeth:text:85644759b2256fee",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Service will resume later this morning.",
+      "resolved_at": "2026-11-29T01:58:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 1689,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "hammersmith-city:text:3233288f00867784",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Service will resume on Monday.",
+      "resolved_at": "2026-11-29T01:58:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 1689,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "liberty:text:19134079f5c98ab7",
+      "line_id": "liberty",
+      "line_name": "Liberty",
+      "reason": "Liberty Line: Service will resume later this morning.",
+      "resolved_at": "2026-11-29T01:58:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 1689,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "metropolitan:text:4b366f757f8f5a28",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Service will resume later this morning.",
+      "resolved_at": "2026-11-29T01:58:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "train fault",
+      "duration_seconds": 1689,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "piccadilly:text:40a5444ea3625609",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: No service between Uxbridge and Rayners Lane to prevent damage to train wheels caused by significant leaf fall expected during severe weather conditions. SEVERE DELAYS on the rest of the line due to an earlier faulty train at Arnos Grove. Tickets are being accepted on London Buses, Great Northern, Weaver Line and South Western Railway services via any reasonable route.",
+      "resolved_at": "2026-11-29T01:58:23Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 1689,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "weaver:text:f2dc8c00c6757e13",
+      "line_id": "weaver",
+      "line_name": "Weaver",
+      "reason": "Weaver Line: Service will resume later this morning.",
+      "resolved_at": "2026-11-29T01:58:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 18132,
@@ -45125,6 +45209,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-11-29T01:30:14Z",
+  "updated_at": "2026-11-29T01:58:23Z",
   "version": 1
 }
