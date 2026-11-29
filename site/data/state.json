@@ -26,8 +26,8 @@
       "issue_key": "district:text:bcf0fb56b628bd1d",
       "line_id": "district",
       "line_name": "District",
-      "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to an earlier faulty train at Westminster. No service between Edgware Road and High Street Kensington due to planned engineering work. GOOD SERVICE on the rest of the line.",
-      "severity": "Severe Delays",
+      "reason": "District Line: Minor delays between Earl's Court and Kensington (Olympia) due to an earlier faulty train at Westminster. No service between Edgware Road and High Street Kensington due to planned engineering work. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "elizabeth:text:2a32573bd3a193e3": {
@@ -80,16 +80,6 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:83d85e58b3407f98": {
-      "category": "other",
-      "first_seen": "2026-11-29T09:19:02Z",
-      "issue_key": "mildmay:text:83d85e58b3407f98",
-      "line_id": "mildmay",
-      "line_name": "Mildmay",
-      "reason": "MILDMAY LINE: Sunday 29 November, the 0848 Willesden Junction to Clapham Junction and 0915 Gospel Oak to Clapham Junction trains both start at Shepherds Bush instead.",
-      "severity": "Reduced Service",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "northern:text:7f457106531d2b43": {
       "category": "points failure",
       "first_seen": "2026-11-29T09:19:02Z",
@@ -132,6 +122,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 3228,
+      "first_seen": "2026-11-29T09:19:02Z",
+      "issue_key": "mildmay:text:83d85e58b3407f98",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Sunday 29 November, the 0848 Willesden Junction to Clapham Junction and 0915 Gospel Oak to Clapham Junction trains both start at Shepherds Bush instead.",
+      "resolved_at": "2026-11-29T10:12:50Z",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 28128,
@@ -45289,6 +45291,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-11-29T09:19:02Z",
+  "updated_at": "2026-11-29T10:12:50Z",
   "version": 1
 }
