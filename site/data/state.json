@@ -1,13 +1,23 @@
 {
   "active": {
-    "central:text:2671929b56956017": {
+    "bakerloo:text:975c88cf69561d0c": {
       "category": "other",
-      "first_seen": "2026-11-28T20:28:02Z",
-      "issue_key": "central:text:2671929b56956017",
-      "line_id": "central",
-      "line_name": "Central",
-      "reason": "Central Line: Minor delays between White City and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "bakerloo:text:975c88cf69561d0c",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "circle:text:1bcd9ae918fc9a3a": {
+      "category": "planned engineering",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "circle:text:1bcd9ae918fc9a3a",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Service will resume later this morning. There will be no service between Hammersmith and Tower Hill and Edgware Road and High Street Kensington due to planned engineering work.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "circle:text:ebd7d68b9a206152": {
@@ -20,6 +30,16 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
+    "district:text:468f4f04f34d8411": {
+      "category": "other",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "district:text:468f4f04f34d8411",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "district:text:6b09f7c95f2d4351": {
       "category": "other",
       "first_seen": "2026-11-28T12:24:29Z",
@@ -28,6 +48,16 @@
       "line_name": "District",
       "reason": "DISTRICT LINE: Saturday 28 and Sunday 29 November, no service between High Street Kensington and Edgware Road. There will also be no CIRCLE LINE service on this section.",
       "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "dlr:text:fb244db083a3f0ff": {
+      "category": "other",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "dlr:text:fb244db083a3f0ff",
+      "line_id": "dlr",
+      "line_name": "DLR",
+      "reason": "Docklands Light Railway: Service will resume later this morning.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "elizabeth:text:2a32573bd3a193e3": {
@@ -40,6 +70,26 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
+    "elizabeth:text:85644759b2256fee": {
+      "category": "other",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "elizabeth:text:85644759b2256fee",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "hammersmith-city:text:3233288f00867784": {
+      "category": "other",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "hammersmith-city:text:3233288f00867784",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Service will resume on Monday.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "hammersmith-city:text:fcee5e8aa6ea598b": {
       "category": "other",
       "first_seen": "2026-11-28T12:24:29Z",
@@ -50,14 +100,14 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:ee8bce5cb9ddb197": {
+    "liberty:text:19134079f5c98ab7": {
       "category": "other",
-      "first_seen": "2026-11-28T20:28:02Z",
-      "issue_key": "jubilee:text:ee8bce5cb9ddb197",
-      "line_id": "jubilee",
-      "line_name": "Jubilee",
-      "reason": "Jubilee Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, London Overground, DLR, Southeastern and Thameslink services via any reasonable route.",
-      "severity": "Severe Delays",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "liberty:text:19134079f5c98ab7",
+      "line_id": "liberty",
+      "line_name": "Liberty",
+      "reason": "Liberty Line: Service will resume later this morning.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "liberty:text:36eca4f7a3bf8716": {
@@ -70,14 +120,24 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:9231374380938c23": {
-      "category": "train fault",
-      "first_seen": "2026-11-28T21:06:38Z",
-      "issue_key": "metropolitan:text:9231374380938c23",
+    "lioness:text:edb0d527df87ed16": {
+      "category": "other",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "lioness:text:edb0d527df87ed16",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "Lioness Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "metropolitan:text:4b366f757f8f5a28": {
+      "category": "other",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "metropolitan:text:4b366f757f8f5a28",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays due to an earlier faulty train at Baker Street. NO SERVICE between Baker Street and Aldgate due to planned engineering work. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
+      "reason": "Metropolitan Line: Service will resume later this morning.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "metropolitan:text:e0b3e126b1860c8d": {
@@ -90,54 +150,64 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:45d9e7c46dc4ef99": {
+    "mildmay:text:43f3ca710bb3792b": {
       "category": "other",
-      "first_seen": "2026-11-28T21:04:21Z",
-      "issue_key": "mildmay:text:45d9e7c46dc4ef99",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "mildmay:text:43f3ca710bb3792b",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "MILDMAY LINE: Saturday 28 November, the 2104 and 2234 Clapham Junction to Stratford trains terminate at Willesden Junction. The 2319 Clapham Junction to Willesden Junction train will not run.",
-      "severity": "Reduced Service",
+      "reason": "Mildmay Line: Service will resume later this morning.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "northern:text:93fc759562ee23fd": {
-      "category": "other",
-      "first_seen": "2026-11-28T21:04:21Z",
-      "issue_key": "northern:text:93fc759562ee23fd",
+    "northern:text:4cbedffa89300025": {
+      "category": "points failure",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "northern:text:4cbedffa89300025",
       "line_id": "northern",
       "line_name": "Northern",
-      "reason": "Northern Line: Minor delays between Finchley Central and Mill Hill East due to train cancellations. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "piccadilly:text:3062fe3520ee0565": {
-      "category": "weather",
-      "first_seen": "2026-11-28T20:28:02Z",
-      "issue_key": "piccadilly:text:3062fe3520ee0565",
-      "line_id": "piccadilly",
-      "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: No service between Uxbridge and Rayners Lane to prevent damage to train wheels caused by significant leaf fall expected during severe weather conditions. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line.",
+      "reason": "Northern Line: No service between Stockwell and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
-    "victoria:text:0e3cf7718c06834d": {
-      "category": "other",
-      "first_seen": "2026-11-28T20:28:02Z",
-      "issue_key": "victoria:text:0e3cf7718c06834d",
-      "line_id": "victoria",
-      "line_name": "Victoria",
-      "reason": "Victoria Line: Severe delays due to congestion on the platforms in the Central London area and due to train cancellations.",
-      "severity": "Severe Delays",
+    "piccadilly:text:40a5444ea3625609": {
+      "category": "train fault",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "piccadilly:text:40a5444ea3625609",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: No service between Uxbridge and Rayners Lane to prevent damage to train wheels caused by significant leaf fall expected during severe weather conditions. SEVERE DELAYS on the rest of the line due to an earlier faulty train at Arnos Grove. Tickets are being accepted on London Buses, Great Northern, Weaver Line and South Western Railway services via any reasonable route.",
+      "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
-    "waterloo-city:text:02da0890c7cbf303": {
+    "suffragette:text:774000467a2b26d3": {
       "category": "other",
-      "first_seen": "2026-11-28T04:19:46Z",
-      "issue_key": "waterloo-city:text:02da0890c7cbf303",
-      "line_id": "waterloo-city",
-      "line_name": "Waterloo & City",
-      "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
-      "severity": "Planned Closure",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "suffragette:text:774000467a2b26d3",
+      "line_id": "suffragette",
+      "line_name": "Suffragette",
+      "reason": "Suffragette Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "tram:text:ab9d7a64f14b787b": {
+      "category": "other",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "tram:text:ab9d7a64f14b787b",
+      "line_id": "tram",
+      "line_name": "Tram",
+      "reason": "London Tramlink: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "weaver:text:f2dc8c00c6757e13": {
+      "category": "other",
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "weaver:text:f2dc8c00c6757e13",
+      "line_id": "weaver",
+      "line_name": "Weaver",
+      "reason": "Weaver Line: Service will resume later this morning.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "windrush:text:5e8c6e977c9b3d38": {
@@ -162,6 +232,102 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 18132,
+      "first_seen": "2026-11-28T20:28:02Z",
+      "issue_key": "central:text:2671929b56956017",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between White City and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-11-29T01:30:14Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 18132,
+      "first_seen": "2026-11-28T20:28:02Z",
+      "issue_key": "jubilee:text:ee8bce5cb9ddb197",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, London Overground, DLR, Southeastern and Thameslink services via any reasonable route.",
+      "resolved_at": "2026-11-29T01:30:14Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "train fault",
+      "duration_seconds": 15816,
+      "first_seen": "2026-11-28T21:06:38Z",
+      "issue_key": "metropolitan:text:9231374380938c23",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays due to an earlier faulty train at Baker Street. NO SERVICE between Baker Street and Aldgate due to planned engineering work. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-11-29T01:30:14Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 15953,
+      "first_seen": "2026-11-28T21:04:21Z",
+      "issue_key": "mildmay:text:45d9e7c46dc4ef99",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Saturday 28 November, the 2104 and 2234 Clapham Junction to Stratford trains terminate at Willesden Junction. The 2319 Clapham Junction to Willesden Junction train will not run.",
+      "resolved_at": "2026-11-29T01:30:14Z",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 15953,
+      "first_seen": "2026-11-28T21:04:21Z",
+      "issue_key": "northern:text:93fc759562ee23fd",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Minor delays between Finchley Central and Mill Hill East due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-11-29T01:30:14Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "weather",
+      "duration_seconds": 18132,
+      "first_seen": "2026-11-28T20:28:02Z",
+      "issue_key": "piccadilly:text:3062fe3520ee0565",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: No service between Uxbridge and Rayners Lane to prevent damage to train wheels caused by significant leaf fall expected during severe weather conditions. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-11-29T01:30:14Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 18132,
+      "first_seen": "2026-11-28T20:28:02Z",
+      "issue_key": "victoria:text:0e3cf7718c06834d",
+      "line_id": "victoria",
+      "line_name": "Victoria",
+      "reason": "Victoria Line: Severe delays due to congestion on the platforms in the Central London area and due to train cancellations.",
+      "resolved_at": "2026-11-29T01:30:14Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 76228,
+      "first_seen": "2026-11-28T04:19:46Z",
+      "issue_key": "waterloo-city:text:02da0890c7cbf303",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
+      "resolved_at": "2026-11-29T01:30:14Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "train fault",
       "duration_seconds": 137,
@@ -44959,6 +45125,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-11-28T21:06:38Z",
+  "updated_at": "2026-11-29T01:30:14Z",
   "version": 1
 }
