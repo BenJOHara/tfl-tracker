@@ -1,5 +1,15 @@
 {
   "active": {
+    "circle:text:2072bfee362dfc1f": {
+      "category": "train fault",
+      "first_seen": "2026-11-29T18:05:42Z",
+      "issue_key": "circle:text:2072bfee362dfc1f",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: No service between Hammersmith and Tower Hill. Edgware Road and High Street Kensington due to planned engineering work and MINOR DELAYS on the rest of the line due to an earlier faulty train at West Kensington.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "circle:text:ebd7d68b9a206152": {
       "category": "planned engineering",
       "first_seen": "2026-11-28T12:24:29Z",
@@ -10,6 +20,16 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
+    "district:text:3e851086a2f85da1": {
+      "category": "train fault",
+      "first_seen": "2026-11-29T18:05:42Z",
+      "issue_key": "district:text:3e851086a2f85da1",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: No service between Edgware Road and High Street Kensington due to planned engineering work and NO SERVICE between Earl's Court and Ealing Broadway / Richmond westbound only and SEVERE DELAYS between Earl's Court and Wimbledon while we fix a faulty train at West Kensington. GOOD SERVICE on the rest of the line.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "district:text:6b09f7c95f2d4351": {
       "category": "other",
       "first_seen": "2026-11-28T12:24:29Z",
@@ -18,16 +38,6 @@
       "line_name": "District",
       "reason": "DISTRICT LINE: Saturday 28 and Sunday 29 November, no service between High Street Kensington and Edgware Road. There will also be no CIRCLE LINE service on this section.",
       "severity": "Part Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "district:text:bcf0fb56b628bd1d": {
-      "category": "train fault",
-      "first_seen": "2026-11-29T09:19:02Z",
-      "issue_key": "district:text:bcf0fb56b628bd1d",
-      "line_id": "district",
-      "line_name": "District",
-      "reason": "District Line: Minor delays between Earl's Court and Kensington (Olympia) due to an earlier faulty train at Westminster. No service between Edgware Road and High Street Kensington due to planned engineering work. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "elizabeth:text:2a32573bd3a193e3": {
@@ -50,16 +60,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:57925a2ef9e26722": {
-      "category": "other",
-      "first_seen": "2026-11-29T09:19:02Z",
-      "issue_key": "jubilee:text:57925a2ef9e26722",
-      "line_id": "jubilee",
-      "line_name": "Jubilee",
-      "reason": "Jubilee Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "liberty:text:36eca4f7a3bf8716": {
       "category": "other",
       "first_seen": "2026-11-28T12:24:29Z",
@@ -78,16 +78,6 @@
       "line_name": "Metropolitan",
       "reason": "METROPOLITAN LINE: Saturday 28 and Sunday 29 November, no service between Baker Street and Aldgate. There will also be no CIRCLE or HAMMERSMITH & CITY LINE services on this section.",
       "severity": "Part Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "northern:text:7f457106531d2b43": {
-      "category": "points failure",
-      "first_seen": "2026-11-29T09:19:02Z",
-      "issue_key": "northern:text:7f457106531d2b43",
-      "line_id": "northern",
-      "line_name": "Northern",
-      "reason": "Northern Line: Minor delays due to a points failure at Kennington.",
-      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "waterloo-city:text:02da0890c7cbf303": {
@@ -122,6 +112,42 @@
     }
   },
   "history": [
+    {
+      "category": "train fault",
+      "duration_seconds": 31600,
+      "first_seen": "2026-11-29T09:19:02Z",
+      "issue_key": "district:text:bcf0fb56b628bd1d",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Minor delays between Earl's Court and Kensington (Olympia) due to an earlier faulty train at Westminster. No service between Edgware Road and High Street Kensington due to planned engineering work. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-11-29T18:05:42Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 31600,
+      "first_seen": "2026-11-29T09:19:02Z",
+      "issue_key": "jubilee:text:57925a2ef9e26722",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-11-29T18:05:42Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "points failure",
+      "duration_seconds": 31600,
+      "first_seen": "2026-11-29T09:19:02Z",
+      "issue_key": "northern:text:7f457106531d2b43",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Minor delays due to a points failure at Kennington.",
+      "resolved_at": "2026-11-29T18:05:42Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 3228,
@@ -45291,6 +45317,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-11-29T10:12:50Z",
+  "updated_at": "2026-11-29T18:05:42Z",
   "version": 1
 }
