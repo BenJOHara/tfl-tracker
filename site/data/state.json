@@ -1,25 +1,5 @@
 {
   "active": {
-    "bakerloo:text:975c88cf69561d0c": {
-      "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "bakerloo:text:975c88cf69561d0c",
-      "line_id": "bakerloo",
-      "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: Service will resume later this morning.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "circle:text:1bcd9ae918fc9a3a": {
-      "category": "planned engineering",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "circle:text:1bcd9ae918fc9a3a",
-      "line_id": "circle",
-      "line_name": "Circle",
-      "reason": "Circle Line: Service will resume later this morning. There will be no service between Hammersmith and Tower Hill and Edgware Road and High Street Kensington due to planned engineering work.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "circle:text:ebd7d68b9a206152": {
       "category": "planned engineering",
       "first_seen": "2026-11-28T12:24:29Z",
@@ -28,16 +8,6 @@
       "line_name": "Circle",
       "reason": "Circle Line : Saturday 28 and Sunday 29 November - No service between Hammersmith and Tower Hill, Edgware Road and High Street Kensington due to planned engineering work.",
       "severity": "Part Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "district:text:019ace5f914d6b1e": {
-      "category": "planned engineering",
-      "first_seen": "2026-11-29T01:58:23Z",
-      "issue_key": "district:text:019ace5f914d6b1e",
-      "line_id": "district",
-      "line_name": "District",
-      "reason": "District Line: Service will resume later this morning. There will be no service between Edgware Road and High Street Kensington due to planned engineering work.",
-      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "district:text:6b09f7c95f2d4351": {
@@ -50,14 +20,14 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "dlr:text:fb244db083a3f0ff": {
-      "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "dlr:text:fb244db083a3f0ff",
-      "line_id": "dlr",
-      "line_name": "DLR",
-      "reason": "Docklands Light Railway: Service will resume later this morning.",
-      "severity": "Service Closed",
+    "district:text:bcf0fb56b628bd1d": {
+      "category": "train fault",
+      "first_seen": "2026-11-29T09:19:02Z",
+      "issue_key": "district:text:bcf0fb56b628bd1d",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to an earlier faulty train at Westminster. No service between Edgware Road and High Street Kensington due to planned engineering work. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "elizabeth:text:2a32573bd3a193e3": {
@@ -70,26 +40,6 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "elizabeth:text:e278d4bbec1df097": {
-      "category": "planned engineering",
-      "first_seen": "2026-11-29T01:58:23Z",
-      "issue_key": "elizabeth:text:e278d4bbec1df097",
-      "line_id": "elizabeth",
-      "line_name": "Elizabeth line",
-      "reason": "Service will resume later this morning. There will be no service between Paddington and Heathrow Terminals/Maidenhead and Paddington and Abbey Wood/Shenfield due to planned engineering work.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "hammersmith-city:text:ac88142065d511b1": {
-      "category": "planned engineering",
-      "first_seen": "2026-11-29T01:58:23Z",
-      "issue_key": "hammersmith-city:text:ac88142065d511b1",
-      "line_id": "hammersmith-city",
-      "line_name": "Hammersmith & City",
-      "reason": "Hammersmith and City Line: Services will NOT resume. There will be no service on the entire line due to planned engineering work.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "hammersmith-city:text:fcee5e8aa6ea598b": {
       "category": "other",
       "first_seen": "2026-11-28T12:24:29Z",
@@ -98,6 +48,16 @@
       "line_name": "Hammersmith & City",
       "reason": "HAMMERSMITH & CITY LINE: Saturday 28 and Sunday 29 November, no service on the entire line. There will also be no CIRCLE LINE service between Hammersmith / High Street Kensington and Tower Hill (via Kings Cross St Pancras). Use DISTRICT LINE services between Aldgate East and Barking.",
       "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "jubilee:text:57925a2ef9e26722": {
+      "category": "other",
+      "first_seen": "2026-11-29T09:19:02Z",
+      "issue_key": "jubilee:text:57925a2ef9e26722",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "liberty:text:36eca4f7a3bf8716": {
@@ -110,36 +70,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "liberty:text:b589e008dfe4bf41": {
-      "category": "planned engineering",
-      "first_seen": "2026-11-29T01:58:23Z",
-      "issue_key": "liberty:text:b589e008dfe4bf41",
-      "line_id": "liberty",
-      "line_name": "Liberty",
-      "reason": "Liberty Line: Services will NOT resume. There will be no service on the entire line due to planned engineering work.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "lioness:text:edb0d527df87ed16": {
-      "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "lioness:text:edb0d527df87ed16",
-      "line_id": "lioness",
-      "line_name": "Lioness",
-      "reason": "Lioness Line: Service will resume later this morning.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "metropolitan:text:a7c31ae91ef234c3": {
-      "category": "planned engineering",
-      "first_seen": "2026-11-29T01:58:23Z",
-      "issue_key": "metropolitan:text:a7c31ae91ef234c3",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Service will resume later this morning. There will be no service between Baker Street and Aldgate due to planned engineering work.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "metropolitan:text:e0b3e126b1860c8d": {
       "category": "other",
       "first_seen": "2026-11-28T12:24:29Z",
@@ -150,64 +80,34 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:43f3ca710bb3792b": {
+    "mildmay:text:83d85e58b3407f98": {
       "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "mildmay:text:43f3ca710bb3792b",
+      "first_seen": "2026-11-29T09:19:02Z",
+      "issue_key": "mildmay:text:83d85e58b3407f98",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: Service will resume later this morning.",
-      "severity": "Service Closed",
+      "reason": "MILDMAY LINE: Sunday 29 November, the 0848 Willesden Junction to Clapham Junction and 0915 Gospel Oak to Clapham Junction trains both start at Shepherds Bush instead.",
+      "severity": "Reduced Service",
       "source_created": "0001-01-01T00:00:00"
     },
-    "northern:text:4cbedffa89300025": {
+    "northern:text:7f457106531d2b43": {
       "category": "points failure",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "northern:text:4cbedffa89300025",
+      "first_seen": "2026-11-29T09:19:02Z",
+      "issue_key": "northern:text:7f457106531d2b43",
       "line_id": "northern",
       "line_name": "Northern",
-      "reason": "Northern Line: No service between Stockwell and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.",
-      "severity": "Part Suspended",
+      "reason": "Northern Line: Minor delays due to a points failure at Kennington.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:3455b2cfff8b91d5": {
-      "category": "train fault",
-      "first_seen": "2026-11-29T01:58:23Z",
-      "issue_key": "piccadilly:text:3455b2cfff8b91d5",
-      "line_id": "piccadilly",
-      "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: Severe delays due to an earlier faulty train at Arnos Grove. Tickets are being accepted on London Buses via any reasonable route.",
-      "severity": "Severe Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "suffragette:text:774000467a2b26d3": {
+    "waterloo-city:text:02da0890c7cbf303": {
       "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "suffragette:text:774000467a2b26d3",
-      "line_id": "suffragette",
-      "line_name": "Suffragette",
-      "reason": "Suffragette Line: Service will resume later this morning.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "tram:text:ab9d7a64f14b787b": {
-      "category": "other",
-      "first_seen": "2026-11-29T01:30:14Z",
-      "issue_key": "tram:text:ab9d7a64f14b787b",
-      "line_id": "tram",
-      "line_name": "Tram",
-      "reason": "London Tramlink: Service will resume later this morning.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "weaver:text:850aacab88384ca4": {
-      "category": "planned engineering",
-      "first_seen": "2026-11-29T01:58:23Z",
-      "issue_key": "weaver:text:850aacab88384ca4",
-      "line_id": "weaver",
-      "line_name": "Weaver",
-      "reason": "Weaver Line: Service will resume later this morning. There will be no service between Hackney Downs and Enfield Town/Cheshunt due to planned engineering work.",
-      "severity": "Service Closed",
+      "first_seen": "2026-11-29T09:19:02Z",
+      "issue_key": "waterloo-city:text:02da0890c7cbf303",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
+      "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
     "windrush:text:5e8c6e977c9b3d38": {
@@ -232,6 +132,186 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 28128,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "bakerloo:text:975c88cf69561d0c",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Service will resume later this morning.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "planned engineering",
+      "duration_seconds": 28128,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "circle:text:1bcd9ae918fc9a3a",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Service will resume later this morning. There will be no service between Hammersmith and Tower Hill and Edgware Road and High Street Kensington due to planned engineering work.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "planned engineering",
+      "duration_seconds": 26439,
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "district:text:019ace5f914d6b1e",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Service will resume later this morning. There will be no service between Edgware Road and High Street Kensington due to planned engineering work.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 28128,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "dlr:text:fb244db083a3f0ff",
+      "line_id": "dlr",
+      "line_name": "DLR",
+      "reason": "Docklands Light Railway: Service will resume later this morning.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "planned engineering",
+      "duration_seconds": 26439,
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "elizabeth:text:e278d4bbec1df097",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Service will resume later this morning. There will be no service between Paddington and Heathrow Terminals/Maidenhead and Paddington and Abbey Wood/Shenfield due to planned engineering work.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "planned engineering",
+      "duration_seconds": 26439,
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "hammersmith-city:text:ac88142065d511b1",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Services will NOT resume. There will be no service on the entire line due to planned engineering work.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "planned engineering",
+      "duration_seconds": 26439,
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "liberty:text:b589e008dfe4bf41",
+      "line_id": "liberty",
+      "line_name": "Liberty",
+      "reason": "Liberty Line: Services will NOT resume. There will be no service on the entire line due to planned engineering work.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 28128,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "lioness:text:edb0d527df87ed16",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "Lioness Line: Service will resume later this morning.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "planned engineering",
+      "duration_seconds": 26439,
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "metropolitan:text:a7c31ae91ef234c3",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Service will resume later this morning. There will be no service between Baker Street and Aldgate due to planned engineering work.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 28128,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "mildmay:text:43f3ca710bb3792b",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Service will resume later this morning.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "points failure",
+      "duration_seconds": 28128,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "northern:text:4cbedffa89300025",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: No service between Stockwell and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "train fault",
+      "duration_seconds": 26439,
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "piccadilly:text:3455b2cfff8b91d5",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: Severe delays due to an earlier faulty train at Arnos Grove. Tickets are being accepted on London Buses via any reasonable route.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 28128,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "suffragette:text:774000467a2b26d3",
+      "line_id": "suffragette",
+      "line_name": "Suffragette",
+      "reason": "Suffragette Line: Service will resume later this morning.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 28128,
+      "first_seen": "2026-11-29T01:30:14Z",
+      "issue_key": "tram:text:ab9d7a64f14b787b",
+      "line_id": "tram",
+      "line_name": "Tram",
+      "reason": "London Tramlink: Service will resume later this morning.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "planned engineering",
+      "duration_seconds": 26439,
+      "first_seen": "2026-11-29T01:58:23Z",
+      "issue_key": "weaver:text:850aacab88384ca4",
+      "line_id": "weaver",
+      "line_name": "Weaver",
+      "reason": "Weaver Line: Service will resume later this morning. There will be no service between Hackney Downs and Enfield Town/Cheshunt due to planned engineering work.",
+      "resolved_at": "2026-11-29T09:19:02Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 1689,
@@ -45209,6 +45289,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-11-29T01:58:23Z",
+  "updated_at": "2026-11-29T09:19:02Z",
   "version": 1
 }
