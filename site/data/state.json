@@ -10,13 +10,13 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:3f92494441a6966f": {
+    "jubilee:text:4e8d80873b5da737": {
       "category": "other",
-      "first_seen": "2026-11-30T08:39:55Z",
-      "issue_key": "jubilee:text:3f92494441a6966f",
+      "first_seen": "2026-11-30T09:08:06Z",
+      "issue_key": "jubilee:text:4e8d80873b5da737",
       "line_id": "jubilee",
       "line_name": "Jubilee",
-      "reason": "Jubilee Line: Minor delays westbound/northbound only due to an earlier person ill on a train at London Bridge GOOD SERVICE on the rest of the line.",
+      "reason": "Jubilee Line: Minor due to an earlier person ill on a train at London Bridge.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -42,6 +42,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 1691,
+      "first_seen": "2026-11-30T08:39:55Z",
+      "issue_key": "jubilee:text:3f92494441a6966f",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Minor delays westbound/northbound only due to an earlier person ill on a train at London Bridge GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-11-30T09:08:06Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 27946,
@@ -45643,6 +45655,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-11-30T08:39:55Z",
+  "updated_at": "2026-11-30T09:08:06Z",
   "version": 1
 }
