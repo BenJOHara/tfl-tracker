@@ -10,33 +10,33 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:a01c17e482e74b55": {
+    "district:text:41f7e9f434483802": {
       "category": "train fault",
-      "first_seen": "2026-12-01T10:12:31Z",
-      "issue_key": "district:text:a01c17e482e74b55",
+      "first_seen": "2026-12-01T10:59:56Z",
+      "issue_key": "district:text:41f7e9f434483802",
       "line_id": "district",
       "line_name": "District",
-      "reason": "District Line: Minor delays between Earl's Court and Ealing Broadway/Richmond and MINOR DELAYS between Earl's Court and Upminster eastbound only due to an earlier faulty train at Stamford Brook. GOOD SERVICE on the rest of the line.",
+      "reason": "District Line: Minor delays between Barking and Upminster and between Earl's Court and Ealing Broadway/ Richmond due to an earlier faulty train at Stamford Brook. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:80ba6ac58e8f1729": {
+    "mildmay:text:2d9e4dbbd4131f50": {
       "category": "other",
-      "first_seen": "2026-12-01T10:12:31Z",
-      "issue_key": "mildmay:text:80ba6ac58e8f1729",
+      "first_seen": "2026-12-01T10:59:56Z",
+      "issue_key": "mildmay:text:2d9e4dbbd4131f50",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: Minor delays between Willesden Junction and Clapham Junction due to an earlier late running freight train. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
+      "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction due to an earlier late running freight train. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "northern:text:bd6241de9cef0442": {
+    "northern:text:4ab0779d7b81f643": {
       "category": "points failure",
-      "first_seen": "2026-12-01T10:12:31Z",
-      "issue_key": "northern:text:bd6241de9cef0442",
+      "first_seen": "2026-12-01T10:59:56Z",
+      "issue_key": "northern:text:4ab0779d7b81f643",
       "line_id": "northern",
       "line_name": "Northern",
-      "reason": "Northern Line: Minor delays between Kennington and Camden Town via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.",
+      "reason": "Northern Line: Minor delays between Camden Town and High Barnet / Kennington via Charing Cross due to an earlier track inspection and a points failure at Kennington. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -52,6 +52,42 @@
     }
   },
   "history": [
+    {
+      "category": "train fault",
+      "duration_seconds": 2845,
+      "first_seen": "2026-12-01T10:12:31Z",
+      "issue_key": "district:text:a01c17e482e74b55",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Minor delays between Earl's Court and Ealing Broadway/Richmond and MINOR DELAYS between Earl's Court and Upminster eastbound only due to an earlier faulty train at Stamford Brook. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-01T10:59:56Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 2845,
+      "first_seen": "2026-12-01T10:12:31Z",
+      "issue_key": "mildmay:text:80ba6ac58e8f1729",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Minor delays between Willesden Junction and Clapham Junction due to an earlier late running freight train. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-01T10:59:56Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "points failure",
+      "duration_seconds": 2845,
+      "first_seen": "2026-12-01T10:12:31Z",
+      "issue_key": "northern:text:bd6241de9cef0442",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Minor delays between Kennington and Camden Town via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-01T10:59:56Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 45107,
@@ -45797,6 +45833,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-01T10:12:31Z",
+  "updated_at": "2026-12-01T10:59:56Z",
   "version": 1
 }
