@@ -1,22 +1,22 @@
 {
   "active": {
-    "central:text:23c62521d4237097": {
+    "central:text:48018bbade43424d": {
       "category": "other",
-      "first_seen": "2026-12-02T08:51:59Z",
-      "issue_key": "central:text:23c62521d4237097",
+      "first_seen": "2026-12-02T09:30:42Z",
+      "issue_key": "central:text:48018bbade43424d",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
+      "reason": "Central Line: Severe delays between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:65a7e6d882d787bd": {
+    "metropolitan:text:2df4e90708614385": {
       "category": "other",
-      "first_seen": "2026-12-02T08:51:59Z",
-      "issue_key": "metropolitan:text:65a7e6d882d787bd",
+      "first_seen": "2026-12-02T09:30:42Z",
+      "issue_key": "metropolitan:text:2df4e90708614385",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays between Uxbridge and Harrow-on-the-Hill due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -52,6 +52,30 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 2323,
+      "first_seen": "2026-12-02T08:51:59Z",
+      "issue_key": "central:text:23c62521d4237097",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-02T09:30:42Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 2323,
+      "first_seen": "2026-12-02T08:51:59Z",
+      "issue_key": "metropolitan:text:65a7e6d882d787bd",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Uxbridge and Harrow-on-the-Hill due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-02T09:30:42Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 78425,
@@ -45905,6 +45929,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-02T08:51:59Z",
+  "updated_at": "2026-12-02T09:30:42Z",
   "version": 1
 }
