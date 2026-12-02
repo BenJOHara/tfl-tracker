@@ -1,35 +1,5 @@
 {
   "active": {
-    "central:text:2671929b56956017": {
-      "category": "other",
-      "first_seen": "2026-12-01T10:12:31Z",
-      "issue_key": "central:text:2671929b56956017",
-      "line_id": "central",
-      "line_name": "Central",
-      "reason": "Central Line: Minor delays between White City and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "district:text:41f7e9f434483802": {
-      "category": "train fault",
-      "first_seen": "2026-12-01T10:59:56Z",
-      "issue_key": "district:text:41f7e9f434483802",
-      "line_id": "district",
-      "line_name": "District",
-      "reason": "District Line: Minor delays between Barking and Upminster and between Earl's Court and Ealing Broadway/ Richmond due to an earlier faulty train at Stamford Brook. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "metropolitan:text:3b61b8a2408f8a25": {
-      "category": "passenger incident",
-      "first_seen": "2026-12-01T11:42:26Z",
-      "issue_key": "metropolitan:text:3b61b8a2408f8a25",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to an earlier customer incident at Rayners Lane. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "northern:text:5e289eda3eee3422": {
       "category": "points failure",
       "first_seen": "2026-12-01T11:42:26Z",
@@ -40,18 +10,66 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:c2f4fea7c9471b92": {
+    "piccadilly:text:f2af75dcb2f9d09a": {
       "category": "other",
-      "first_seen": "2026-12-01T10:12:31Z",
-      "issue_key": "piccadilly:text:c2f4fea7c9471b92",
+      "first_seen": "2026-12-02T07:59:36Z",
+      "issue_key": "piccadilly:text:f2af75dcb2f9d09a",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
+      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 78425,
+      "first_seen": "2026-12-01T10:12:31Z",
+      "issue_key": "central:text:2671929b56956017",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between White City and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-02T07:59:36Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "train fault",
+      "duration_seconds": 75580,
+      "first_seen": "2026-12-01T10:59:56Z",
+      "issue_key": "district:text:41f7e9f434483802",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Minor delays between Barking and Upminster and between Earl's Court and Ealing Broadway/ Richmond due to an earlier faulty train at Stamford Brook. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-02T07:59:36Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "passenger incident",
+      "duration_seconds": 73030,
+      "first_seen": "2026-12-01T11:42:26Z",
+      "issue_key": "metropolitan:text:3b61b8a2408f8a25",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to an earlier customer incident at Rayners Lane. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-02T07:59:36Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 78425,
+      "first_seen": "2026-12-01T10:12:31Z",
+      "issue_key": "piccadilly:text:c2f4fea7c9471b92",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-02T07:59:36Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 2550,
@@ -45857,6 +45875,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-01T11:42:26Z",
+  "updated_at": "2026-12-02T07:59:36Z",
   "version": 1
 }
