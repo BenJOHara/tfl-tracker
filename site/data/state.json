@@ -1,22 +1,22 @@
 {
   "active": {
-    "central:text:23c62521d4237097": {
+    "metropolitan:text:2df4e90708614385": {
       "category": "other",
-      "first_seen": "2026-12-03T10:04:46Z",
-      "issue_key": "central:text:23c62521d4237097",
-      "line_id": "central",
-      "line_name": "Central",
-      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "first_seen": "2026-12-03T11:59:50Z",
+      "issue_key": "metropolitan:text:2df4e90708614385",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE On the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "northern:text:f4a7205a394ba832": {
+    "northern:text:5e289eda3eee3422": {
       "category": "points failure",
-      "first_seen": "2026-12-03T10:04:46Z",
-      "issue_key": "northern:text:f4a7205a394ba832",
+      "first_seen": "2026-12-03T11:59:50Z",
+      "issue_key": "northern:text:5e289eda3eee3422",
       "line_id": "northern",
       "line_name": "Northern",
-      "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross duet to a points failure at Kennington. GOOD SERVICE on the rest of the line.",
+      "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -32,6 +32,30 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 6904,
+      "first_seen": "2026-12-03T10:04:46Z",
+      "issue_key": "central:text:23c62521d4237097",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-03T11:59:50Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "points failure",
+      "duration_seconds": 6904,
+      "first_seen": "2026-12-03T10:04:46Z",
+      "issue_key": "northern:text:f4a7205a394ba832",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross duet to a points failure at Kennington. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-03T11:59:50Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "track fault",
       "duration_seconds": 2335,
@@ -46005,6 +46029,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-03T10:43:41Z",
+  "updated_at": "2026-12-03T11:59:50Z",
   "version": 1
 }
