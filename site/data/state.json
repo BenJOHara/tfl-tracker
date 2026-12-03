@@ -10,26 +10,6 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "elizabeth:text:bac4dd2752cd5d1d": {
-      "category": "track fault",
-      "first_seen": "2026-12-03T10:04:46Z",
-      "issue_key": "elizabeth:text:bac4dd2752cd5d1d",
-      "line_id": "elizabeth",
-      "line_name": "Elizabeth line",
-      "reason": "Minor delays between Whitechapel and Shenfield due to earlier track fault at Stratford. Tickets are being accepted on London Underground. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "jubilee:text:57925a2ef9e26722": {
-      "category": "other",
-      "first_seen": "2026-12-03T10:04:46Z",
-      "issue_key": "jubilee:text:57925a2ef9e26722",
-      "line_id": "jubilee",
-      "line_name": "Jubilee",
-      "reason": "Jubilee Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "northern:text:f4a7205a394ba832": {
       "category": "points failure",
       "first_seen": "2026-12-03T10:04:46Z",
@@ -40,18 +20,54 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:ffaeb20161b5b4d6": {
-      "category": "points failure",
-      "first_seen": "2026-12-03T10:04:46Z",
-      "issue_key": "piccadilly:text:ffaeb20161b5b4d6",
+    "piccadilly:text:a99d58bede4a3e96": {
+      "category": "other",
+      "first_seen": "2026-12-03T10:43:41Z",
+      "issue_key": "piccadilly:text:a99d58bede4a3e96",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane/Heathrow Terminals due to an earlier points failure at Cockfosters. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line.",
+      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "track fault",
+      "duration_seconds": 2335,
+      "first_seen": "2026-12-03T10:04:46Z",
+      "issue_key": "elizabeth:text:bac4dd2752cd5d1d",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Minor delays between Whitechapel and Shenfield due to earlier track fault at Stratford. Tickets are being accepted on London Underground. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-03T10:43:41Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 2335,
+      "first_seen": "2026-12-03T10:04:46Z",
+      "issue_key": "jubilee:text:57925a2ef9e26722",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-03T10:43:41Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "points failure",
+      "duration_seconds": 2335,
+      "first_seen": "2026-12-03T10:04:46Z",
+      "issue_key": "piccadilly:text:ffaeb20161b5b4d6",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Rayners Lane/Heathrow Terminals due to an earlier points failure at Cockfosters. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-03T10:43:41Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 88444,
@@ -45989,6 +46005,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-03T10:04:46Z",
+  "updated_at": "2026-12-03T10:43:41Z",
   "version": 1
 }
