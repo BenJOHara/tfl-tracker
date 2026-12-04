@@ -40,13 +40,23 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
+    "mildmay:text:a60cf95dc0f35f51": {
+      "category": "signal failure",
+      "first_seen": "2026-12-04T16:27:52Z",
+      "issue_key": "mildmay:text:a60cf95dc0f35f51",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Severe delays between Clapham Junction and Willesden Junction while we fix a signal failure at Shepherd's Bush. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "piccadilly:text:d5499b506170ce77": {
       "category": "person on track",
       "first_seen": "2026-12-04T15:57:41Z",
       "issue_key": "piccadilly:text:d5499b506170ce77",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: Severe delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and the Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
+      "reason": "Piccadilly Line: Minor delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and the Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     }
@@ -46205,6 +46215,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-04T16:06:03Z",
+  "updated_at": "2026-12-04T16:27:52Z",
   "version": 1
 }
