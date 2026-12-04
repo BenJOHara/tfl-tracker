@@ -10,58 +10,98 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:9b2ac4bad932fa54": {
-      "category": "train fault",
-      "first_seen": "2026-12-04T16:06:03Z",
-      "issue_key": "district:text:9b2ac4bad932fa54",
+    "district:text:aad91497cba276db": {
+      "category": "other",
+      "first_seen": "2026-12-04T23:01:24Z",
+      "issue_key": "district:text:aad91497cba276db",
       "line_id": "district",
       "line_name": "District",
-      "reason": "District Line: Severe delays between Plaistow and Upminster while we fix a faulty train at Plaistow. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses and c2c services via any reasonable route.",
-      "severity": "Severe Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "hammersmith-city:text:2c9887307d584771": {
-      "category": "train fault",
-      "first_seen": "2026-12-04T15:57:41Z",
-      "issue_key": "hammersmith-city:text:2c9887307d584771",
-      "line_id": "hammersmith-city",
-      "line_name": "Hammersmith & City",
-      "reason": "Hammersmith and City Line: Minor delays while we fix a faulty train at Plaistow.",
+      "reason": "District Line: Minor delays between Earl's Court and Wimbledon due to train cancellations. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:57925a2ef9e26722": {
-      "category": "other",
-      "first_seen": "2026-12-04T15:57:41Z",
-      "issue_key": "jubilee:text:57925a2ef9e26722",
-      "line_id": "jubilee",
-      "line_name": "Jubilee",
-      "reason": "Jubilee Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "mildmay:text:a60cf95dc0f35f51": {
+    "mildmay:text:3875a6101f150591": {
       "category": "signal failure",
-      "first_seen": "2026-12-04T16:27:52Z",
-      "issue_key": "mildmay:text:a60cf95dc0f35f51",
+      "first_seen": "2026-12-04T23:01:24Z",
+      "issue_key": "mildmay:text:3875a6101f150591",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: Severe delays between Clapham Junction and Willesden Junction while we fix a signal failure at Shepherd's Bush. GOOD SERVICE on the rest of the line.",
-      "severity": "Severe Delays",
+      "reason": "Mildmay Line: Minor delays while we fix a signal failure at Shepherd's Bush.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:d5499b506170ce77": {
-      "category": "person on track",
-      "first_seen": "2026-12-04T15:57:41Z",
-      "issue_key": "piccadilly:text:d5499b506170ce77",
+    "piccadilly:text:fe306f264edd1ed1": {
+      "category": "other",
+      "first_seen": "2026-12-04T23:01:24Z",
+      "issue_key": "piccadilly:text:fe306f264edd1ed1",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: Minor delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and the Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
+      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "train fault",
+      "duration_seconds": 24921,
+      "first_seen": "2026-12-04T16:06:03Z",
+      "issue_key": "district:text:9b2ac4bad932fa54",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Severe delays between Plaistow and Upminster while we fix a faulty train at Plaistow. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses and c2c services via any reasonable route.",
+      "resolved_at": "2026-12-04T23:01:24Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "train fault",
+      "duration_seconds": 25423,
+      "first_seen": "2026-12-04T15:57:41Z",
+      "issue_key": "hammersmith-city:text:2c9887307d584771",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Minor delays while we fix a faulty train at Plaistow.",
+      "resolved_at": "2026-12-04T23:01:24Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 25423,
+      "first_seen": "2026-12-04T15:57:41Z",
+      "issue_key": "jubilee:text:57925a2ef9e26722",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-04T23:01:24Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "signal failure",
+      "duration_seconds": 23612,
+      "first_seen": "2026-12-04T16:27:52Z",
+      "issue_key": "mildmay:text:a60cf95dc0f35f51",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Severe delays between Clapham Junction and Willesden Junction while we fix a signal failure at Shepherd's Bush. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-04T23:01:24Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "person on track",
+      "duration_seconds": 25423,
+      "first_seen": "2026-12-04T15:57:41Z",
+      "issue_key": "piccadilly:text:d5499b506170ce77",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: Minor delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and the Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-04T23:01:24Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "train fault",
       "duration_seconds": 502,
@@ -46215,6 +46255,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-04T16:27:52Z",
+  "updated_at": "2026-12-04T23:01:24Z",
   "version": 1
 }
