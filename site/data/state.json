@@ -10,13 +10,13 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:f68a655e9e57be28": {
+    "district:text:9b2ac4bad932fa54": {
       "category": "train fault",
-      "first_seen": "2026-12-04T15:57:41Z",
-      "issue_key": "district:text:f68a655e9e57be28",
+      "first_seen": "2026-12-04T16:06:03Z",
+      "issue_key": "district:text:9b2ac4bad932fa54",
       "line_id": "district",
       "line_name": "District",
-      "reason": "District Line: Severe delays between Plaistow and Upminster while we fix a faulty train at Plaistow. GOOD SERVICE on the rest of the line.",
+      "reason": "District Line: Severe delays between Plaistow and Upminster while we fix a faulty train at Plaistow. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses and c2c services via any reasonable route.",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -52,6 +52,18 @@
     }
   },
   "history": [
+    {
+      "category": "train fault",
+      "duration_seconds": 502,
+      "first_seen": "2026-12-04T15:57:41Z",
+      "issue_key": "district:text:f68a655e9e57be28",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Severe delays between Plaistow and Upminster while we fix a faulty train at Plaistow. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-04T16:06:03Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 31702,
@@ -46193,6 +46205,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-04T15:57:41Z",
+  "updated_at": "2026-12-04T16:06:03Z",
   "version": 1
 }
