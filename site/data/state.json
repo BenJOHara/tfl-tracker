@@ -1,57 +1,117 @@
 {
   "active": {
-    "central:text:0dbe8c4586134df4": {
+    "central:text:6d0af7c9d44f714a": {
       "category": "other",
-      "first_seen": "2026-12-04T07:09:19Z",
-      "issue_key": "central:text:0dbe8c4586134df4",
+      "first_seen": "2026-12-04T15:57:41Z",
+      "issue_key": "central:text:6d0af7c9d44f714a",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: Minor delays between North Acton and West Ruislip due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "reason": "Central Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "hammersmith-city:text:004129bf5e441754": {
-      "category": "other",
-      "first_seen": "2026-12-04T07:16:53Z",
-      "issue_key": "hammersmith-city:text:004129bf5e441754",
+    "district:text:f68a655e9e57be28": {
+      "category": "train fault",
+      "first_seen": "2026-12-04T15:57:41Z",
+      "issue_key": "district:text:f68a655e9e57be28",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Severe delays between Plaistow and Upminster while we fix a faulty train at Plaistow. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "hammersmith-city:text:2c9887307d584771": {
+      "category": "train fault",
+      "first_seen": "2026-12-04T15:57:41Z",
+      "issue_key": "hammersmith-city:text:2c9887307d584771",
       "line_id": "hammersmith-city",
       "line_name": "Hammersmith & City",
-      "reason": "Hammersmith and City Line: Minor delays due to train cancellations.",
+      "reason": "Hammersmith and City Line: Minor delays while we fix a faulty train at Plaistow.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:75df5b6bdc668e63": {
-      "category": "train fault",
-      "first_seen": "2026-12-04T07:48:56Z",
-      "issue_key": "jubilee:text:75df5b6bdc668e63",
+    "jubilee:text:57925a2ef9e26722": {
+      "category": "other",
+      "first_seen": "2026-12-04T15:57:41Z",
+      "issue_key": "jubilee:text:57925a2ef9e26722",
       "line_id": "jubilee",
       "line_name": "Jubilee",
-      "reason": "Jubilee Line: Minor delays due to an earlier faulty train at Willesden Green.",
+      "reason": "Jubilee Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:fbfd72f136df92cc": {
-      "category": "other",
-      "first_seen": "2026-12-04T07:48:56Z",
-      "issue_key": "metropolitan:text:fbfd72f136df92cc",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "northern:text:922fd0f91ba34b83": {
-      "category": "points failure",
-      "first_seen": "2026-12-04T07:48:56Z",
-      "issue_key": "northern:text:922fd0f91ba34b83",
-      "line_id": "northern",
-      "line_name": "Northern",
-      "reason": "Northern Line: No service between Tooting Broadway and Morden, and SEVERE DELAYS on the rest of the line while we fix a points failure at Morden. Tickets are being accepted on London Buses, London Trams, Southeastern, Thameslink and South Western Railway.",
+    "piccadilly:text:d5499b506170ce77": {
+      "category": "person on track",
+      "first_seen": "2026-12-04T15:57:41Z",
+      "issue_key": "piccadilly:text:d5499b506170ce77",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: Severe delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and the Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 31702,
+      "first_seen": "2026-12-04T07:09:19Z",
+      "issue_key": "central:text:0dbe8c4586134df4",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and West Ruislip due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-04T15:57:41Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 31248,
+      "first_seen": "2026-12-04T07:16:53Z",
+      "issue_key": "hammersmith-city:text:004129bf5e441754",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-04T15:57:41Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "train fault",
+      "duration_seconds": 29325,
+      "first_seen": "2026-12-04T07:48:56Z",
+      "issue_key": "jubilee:text:75df5b6bdc668e63",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Minor delays due to an earlier faulty train at Willesden Green.",
+      "resolved_at": "2026-12-04T15:57:41Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 29325,
+      "first_seen": "2026-12-04T07:48:56Z",
+      "issue_key": "metropolitan:text:fbfd72f136df92cc",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-04T15:57:41Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "points failure",
+      "duration_seconds": 29325,
+      "first_seen": "2026-12-04T07:48:56Z",
+      "issue_key": "northern:text:922fd0f91ba34b83",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: No service between Tooting Broadway and Morden, and SEVERE DELAYS on the rest of the line while we fix a points failure at Morden. Tickets are being accepted on London Buses, London Trams, Southeastern, Thameslink and South Western Railway.",
+      "resolved_at": "2026-12-04T15:57:41Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "planned engineering",
       "duration_seconds": 2377,
@@ -46133,6 +46193,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-04T07:48:56Z",
+  "updated_at": "2026-12-04T15:57:41Z",
   "version": 1
 }
