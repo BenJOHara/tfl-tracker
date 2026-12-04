@@ -1,37 +1,83 @@
 {
   "active": {
-    "metropolitan:text:2df4e90708614385": {
+    "central:text:0dbe8c4586134df4": {
       "category": "other",
+      "first_seen": "2026-12-04T07:09:19Z",
+      "issue_key": "central:text:0dbe8c4586134df4",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and West Ruislip due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "jubilee:text:f21777dcd9c14543": {
+      "category": "planned engineering",
+      "first_seen": "2026-12-04T07:09:19Z",
+      "issue_key": "jubilee:text:f21777dcd9c14543",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Severe delays following a late finish of engineering work. Tickets are being accepted on London Buses, Mildmay line, Elizabeth line DLR C2C, Thameslink and Southeastern.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "metropolitan:text:0745b0ab9e1e6607": {
+      "category": "other",
+      "first_seen": "2026-12-04T07:09:19Z",
+      "issue_key": "metropolitan:text:0745b0ab9e1e6607",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge northbound only due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "northern:text:7fad33ba92fe33d9": {
+      "category": "points failure",
+      "first_seen": "2026-12-04T07:09:19Z",
+      "issue_key": "northern:text:7fad33ba92fe33d9",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Severe delays while we fix a points failure at Morden. Tickets are being accepted by London Buses via any reasonable route.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 68969,
       "first_seen": "2026-12-03T11:59:50Z",
       "issue_key": "metropolitan:text:2df4e90708614385",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
       "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE On the rest of the line.",
+      "resolved_at": "2026-12-04T07:09:19Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "northern:text:5e289eda3eee3422": {
+    {
       "category": "points failure",
+      "duration_seconds": 68969,
       "first_seen": "2026-12-03T11:59:50Z",
       "issue_key": "northern:text:5e289eda3eee3422",
       "line_id": "northern",
       "line_name": "Northern",
       "reason": "Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-04T07:09:19Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:a99d58bede4a3e96": {
+    {
       "category": "other",
+      "duration_seconds": 73538,
       "first_seen": "2026-12-03T10:43:41Z",
       "issue_key": "piccadilly:text:a99d58bede4a3e96",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
       "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-04T07:09:19Z",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 6904,
@@ -46029,6 +46075,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-03T11:59:50Z",
+  "updated_at": "2026-12-04T07:09:19Z",
   "version": 1
 }
