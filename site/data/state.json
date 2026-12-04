@@ -10,6 +10,16 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
+    "hammersmith-city:text:004129bf5e441754": {
+      "category": "other",
+      "first_seen": "2026-12-04T07:16:53Z",
+      "issue_key": "hammersmith-city:text:004129bf5e441754",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "jubilee:text:f21777dcd9c14543": {
       "category": "planned engineering",
       "first_seen": "2026-12-04T07:09:19Z",
@@ -30,18 +40,30 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "northern:text:7fad33ba92fe33d9": {
+    "northern:text:c19765297e234c3b": {
       "category": "points failure",
-      "first_seen": "2026-12-04T07:09:19Z",
-      "issue_key": "northern:text:7fad33ba92fe33d9",
+      "first_seen": "2026-12-04T07:16:53Z",
+      "issue_key": "northern:text:c19765297e234c3b",
       "line_id": "northern",
       "line_name": "Northern",
-      "reason": "Northern Line: Severe delays while we fix a points failure at Morden. Tickets are being accepted by London Buses via any reasonable route.",
+      "reason": "Northern Line: Severe delays while we fix a points failure at Morden. Tickets are being accepted by London Buses, London Trams, Southeastern, Thameslink and South Western Railway services via any reasonable route.",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "points failure",
+      "duration_seconds": 454,
+      "first_seen": "2026-12-04T07:09:19Z",
+      "issue_key": "northern:text:7fad33ba92fe33d9",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Severe delays while we fix a points failure at Morden. Tickets are being accepted by London Buses via any reasonable route.",
+      "resolved_at": "2026-12-04T07:16:53Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 68969,
@@ -46075,6 +46097,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-04T07:09:19Z",
+  "updated_at": "2026-12-04T07:16:53Z",
   "version": 1
 }
