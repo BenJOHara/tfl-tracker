@@ -20,38 +20,74 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:f21777dcd9c14543": {
+    "jubilee:text:75df5b6bdc668e63": {
+      "category": "train fault",
+      "first_seen": "2026-12-04T07:48:56Z",
+      "issue_key": "jubilee:text:75df5b6bdc668e63",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Minor delays due to an earlier faulty train at Willesden Green.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "metropolitan:text:fbfd72f136df92cc": {
+      "category": "other",
+      "first_seen": "2026-12-04T07:48:56Z",
+      "issue_key": "metropolitan:text:fbfd72f136df92cc",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "northern:text:922fd0f91ba34b83": {
+      "category": "points failure",
+      "first_seen": "2026-12-04T07:48:56Z",
+      "issue_key": "northern:text:922fd0f91ba34b83",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: No service between Tooting Broadway and Morden, and SEVERE DELAYS on the rest of the line while we fix a points failure at Morden. Tickets are being accepted on London Buses, London Trams, Southeastern, Thameslink and South Western Railway.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
       "category": "planned engineering",
+      "duration_seconds": 2377,
       "first_seen": "2026-12-04T07:09:19Z",
       "issue_key": "jubilee:text:f21777dcd9c14543",
       "line_id": "jubilee",
       "line_name": "Jubilee",
       "reason": "Jubilee Line: Severe delays following a late finish of engineering work. Tickets are being accepted on London Buses, Mildmay line, Elizabeth line DLR C2C, Thameslink and Southeastern.",
+      "resolved_at": "2026-12-04T07:48:56Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:0745b0ab9e1e6607": {
+    {
       "category": "other",
+      "duration_seconds": 2377,
       "first_seen": "2026-12-04T07:09:19Z",
       "issue_key": "metropolitan:text:0745b0ab9e1e6607",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
       "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge northbound only due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-04T07:48:56Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "northern:text:c19765297e234c3b": {
+    {
       "category": "points failure",
+      "duration_seconds": 1923,
       "first_seen": "2026-12-04T07:16:53Z",
       "issue_key": "northern:text:c19765297e234c3b",
       "line_id": "northern",
       "line_name": "Northern",
       "reason": "Northern Line: Severe delays while we fix a points failure at Morden. Tickets are being accepted by London Buses, London Trams, Southeastern, Thameslink and South Western Railway services via any reasonable route.",
+      "resolved_at": "2026-12-04T07:48:56Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "points failure",
       "duration_seconds": 454,
@@ -46097,6 +46133,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-04T07:16:53Z",
+  "updated_at": "2026-12-04T07:48:56Z",
   "version": 1
 }
