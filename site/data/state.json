@@ -10,13 +10,13 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "hammersmith-city:text:63a9b00b85c3e655": {
+    "hammersmith-city:text:9f83d0330d5340c4": {
       "category": "other",
-      "first_seen": "2026-12-05T13:21:59Z",
-      "issue_key": "hammersmith-city:text:63a9b00b85c3e655",
+      "first_seen": "2026-12-05T13:51:55Z",
+      "issue_key": "hammersmith-city:text:9f83d0330d5340c4",
       "line_id": "hammersmith-city",
       "line_name": "Hammersmith & City",
-      "reason": "Hammersmith and City Line: Severe delays due to train cancelations. Tickets will be accepted on London Buses, Mildmay Line, DLR, Elizabeth Line, C2C and South Western Railway services via any reasonable route.",
+      "reason": "Hammersmith and City Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Mildmay Line, DLR, Elizabeth Line, C2C and South Western Railway services via any reasonable route.",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -72,6 +72,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 1796,
+      "first_seen": "2026-12-05T13:21:59Z",
+      "issue_key": "hammersmith-city:text:63a9b00b85c3e655",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Severe delays due to train cancelations. Tickets will be accepted on London Buses, Mildmay Line, DLR, Elizabeth Line, C2C and South Western Railway services via any reasonable route.",
+      "resolved_at": "2026-12-05T13:51:55Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 31210,
@@ -46489,6 +46501,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-05T13:21:59Z",
+  "updated_at": "2026-12-05T13:51:55Z",
   "version": 1
 }
