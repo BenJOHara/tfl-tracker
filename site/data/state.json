@@ -20,6 +20,16 @@
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
+    "northern:text:8deb0b310c52dab9": {
+      "category": "fire alert",
+      "first_seen": "2026-12-05T21:27:34Z",
+      "issue_key": "northern:text:8deb0b310c52dab9",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: No service between Charing Cross and Battersea Power Station while we respond to a fire alert at Kennington. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "waterloo-city:text:02da0890c7cbf303": {
       "category": "other",
       "first_seen": "2026-12-05T04:14:52Z",
@@ -46529,6 +46539,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-05T21:24:45Z",
+  "updated_at": "2026-12-05T21:27:34Z",
   "version": 1
 }
