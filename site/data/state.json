@@ -1,13 +1,33 @@
 {
   "active": {
-    "piccadilly:text:f2af75dcb2f9d09a": {
+    "district:text:2c4ccf551a200dc8": {
+      "category": "person on track",
+      "first_seen": "2026-12-05T13:21:59Z",
+      "issue_key": "district:text:2c4ccf551a200dc8",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Severe delays between Barking and Tower Hill westbound only due to an earlier trespasser on the track in the Barking area. Tickets are being accepted on London Buses, DLR and C2C services. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "hammersmith-city:text:63a9b00b85c3e655": {
       "category": "other",
-      "first_seen": "2026-12-05T04:41:49Z",
-      "issue_key": "piccadilly:text:f2af75dcb2f9d09a",
-      "line_id": "piccadilly",
-      "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
-      "severity": "Part Suspended",
+      "first_seen": "2026-12-05T13:21:59Z",
+      "issue_key": "hammersmith-city:text:63a9b00b85c3e655",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Severe delays due to train cancelations. Tickets will be accepted on London Buses, Mildmay Line, DLR, Elizabeth Line, C2C and South Western Railway services via any reasonable route.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "northern:text:8a71d0bb12586f48": {
+      "category": "train fault",
+      "first_seen": "2026-12-05T13:21:59Z",
+      "issue_key": "northern:text:8a71d0bb12586f48",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Minor delays due to an earlier faulty train at Clapham South.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "waterloo-city:text:02da0890c7cbf303": {
@@ -52,6 +72,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 31210,
+      "first_seen": "2026-12-05T04:41:49Z",
+      "issue_key": "piccadilly:text:f2af75dcb2f9d09a",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-05T13:21:59Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 1745,
@@ -46457,6 +46489,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-05T04:41:49Z",
+  "updated_at": "2026-12-05T13:21:59Z",
   "version": 1
 }
