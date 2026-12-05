@@ -1,33 +1,23 @@
 {
   "active": {
-    "district:text:2c4ccf551a200dc8": {
-      "category": "person on track",
-      "first_seen": "2026-12-05T13:21:59Z",
-      "issue_key": "district:text:2c4ccf551a200dc8",
+    "central:text:6d0af7c9d44f714a": {
+      "category": "other",
+      "first_seen": "2026-12-05T21:24:45Z",
+      "issue_key": "central:text:6d0af7c9d44f714a",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "district:text:cf94e46ab4400fa0": {
+      "category": "other",
+      "first_seen": "2026-12-05T21:24:45Z",
+      "issue_key": "district:text:cf94e46ab4400fa0",
       "line_id": "district",
       "line_name": "District",
-      "reason": "District Line: Severe delays between Barking and Tower Hill westbound only due to an earlier trespasser on the track in the Barking area. Tickets are being accepted on London Buses, DLR and C2C services. GOOD SERVICE on the rest of the line.",
-      "severity": "Severe Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "hammersmith-city:text:9f83d0330d5340c4": {
-      "category": "other",
-      "first_seen": "2026-12-05T13:51:55Z",
-      "issue_key": "hammersmith-city:text:9f83d0330d5340c4",
-      "line_id": "hammersmith-city",
-      "line_name": "Hammersmith & City",
-      "reason": "Hammersmith and City Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Mildmay Line, DLR, Elizabeth Line, C2C and South Western Railway services via any reasonable route.",
-      "severity": "Severe Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "northern:text:8a71d0bb12586f48": {
-      "category": "train fault",
-      "first_seen": "2026-12-05T13:21:59Z",
-      "issue_key": "northern:text:8a71d0bb12586f48",
-      "line_id": "northern",
-      "line_name": "Northern",
-      "reason": "Northern Line: Minor delays due to an earlier faulty train at Clapham South.",
-      "severity": "Minor Delays",
+      "reason": "District Line: No service between Earl's Court and Kensington (Olympia). MINOR DELAYS on the rest of the line due to train cancellations.",
+      "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
     "waterloo-city:text:02da0890c7cbf303": {
@@ -38,16 +28,6 @@
       "line_name": "Waterloo & City",
       "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
       "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "waterloo-city:text:1bbcac27f282d0db": {
-      "category": "other",
-      "first_seen": "2026-12-05T04:12:44Z",
-      "issue_key": "waterloo-city:text:1bbcac27f282d0db",
-      "line_id": "waterloo-city",
-      "line_name": "Waterloo & City",
-      "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday.",
-      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "windrush:text:55b6812af445d6ab": {
@@ -72,6 +52,54 @@
     }
   },
   "history": [
+    {
+      "category": "person on track",
+      "duration_seconds": 28966,
+      "first_seen": "2026-12-05T13:21:59Z",
+      "issue_key": "district:text:2c4ccf551a200dc8",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Severe delays between Barking and Tower Hill westbound only due to an earlier trespasser on the track in the Barking area. Tickets are being accepted on London Buses, DLR and C2C services. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-05T21:24:45Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 27170,
+      "first_seen": "2026-12-05T13:51:55Z",
+      "issue_key": "hammersmith-city:text:9f83d0330d5340c4",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Mildmay Line, DLR, Elizabeth Line, C2C and South Western Railway services via any reasonable route.",
+      "resolved_at": "2026-12-05T21:24:45Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "train fault",
+      "duration_seconds": 28966,
+      "first_seen": "2026-12-05T13:21:59Z",
+      "issue_key": "northern:text:8a71d0bb12586f48",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Minor delays due to an earlier faulty train at Clapham South.",
+      "resolved_at": "2026-12-05T21:24:45Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 61921,
+      "first_seen": "2026-12-05T04:12:44Z",
+      "issue_key": "waterloo-city:text:1bbcac27f282d0db",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday.",
+      "resolved_at": "2026-12-05T21:24:45Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 1796,
@@ -46501,6 +46529,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-05T13:51:55Z",
+  "updated_at": "2026-12-05T21:24:45Z",
   "version": 1
 }
