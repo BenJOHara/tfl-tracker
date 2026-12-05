@@ -20,6 +20,16 @@
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
+    "mildmay:text:592a4cc75fd5694a": {
+      "category": "other",
+      "first_seen": "2026-12-05T21:39:31Z",
+      "issue_key": "mildmay:text:592a4cc75fd5694a",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Saturday 5 December, the 2131 train from Richmond to Stratford and the 2259 train from Stratford to Richmond will terminate at Willesden Junction.",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "northern:text:8deb0b310c52dab9": {
       "category": "fire alert",
       "first_seen": "2026-12-05T21:27:34Z",
@@ -46539,6 +46549,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-05T21:27:34Z",
+  "updated_at": "2026-12-05T21:39:31Z",
   "version": 1
 }
