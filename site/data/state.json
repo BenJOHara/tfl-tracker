@@ -10,14 +10,14 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "circle:text:bf9bb7504db7ea4d": {
+    "central:text:ab9c785322a6cc9f": {
       "category": "other",
-      "first_seen": "2026-12-06T10:52:48Z",
-      "issue_key": "circle:text:bf9bb7504db7ea4d",
-      "line_id": "circle",
-      "line_name": "Circle",
-      "reason": "Circle Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
+      "first_seen": "2026-12-06T18:55:42Z",
+      "issue_key": "central:text:ab9c785322a6cc9f",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: No service between Liverpool Street and Woodford / Newbury Park and SEVERE DELAYS on the rest of the line while emergency services deal with a casualty on the track. Tickets will be accepted on London Buses, Elizabeth line, Chiltern Railways and Greater Anglia services.",
+      "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
     "district:text:e504716c18f13204": {
@@ -28,16 +28,6 @@
       "line_name": "District",
       "reason": "DISTRICT LINE: Sunday 6 December, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between Willesden Junction and Richmond. Replacement bus service R operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
       "severity": "Part Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "hammersmith-city:text:69cf79528127b5fb": {
-      "category": "fire alert",
-      "first_seen": "2026-12-06T10:52:48Z",
-      "issue_key": "hammersmith-city:text:69cf79528127b5fb",
-      "line_id": "hammersmith-city",
-      "line_name": "Hammersmith & City",
-      "reason": "Hammersmith and City Line: Severe delays due an earlier fire alert in the Bromley-by-Bow area. Tickets will be accepted on London Buses, DLR, Elizabeth line and c2c services.",
-      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "lioness:text:6d0d3f6f091b3e05": {
@@ -68,16 +58,6 @@
       "line_name": "Lioness",
       "reason": "LIONESS LINE: Sunday 6 December, no service between Willesden Junction and Harrow & Wealdstone. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
       "severity": "Part Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "metropolitan:text:2df4e90708614385": {
-      "category": "other",
-      "first_seen": "2026-12-06T10:52:48Z",
-      "issue_key": "metropolitan:text:2df4e90708614385",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "mildmay:text:a35d37d6308165a0": {
@@ -132,6 +112,42 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 28974,
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "circle:text:bf9bb7504db7ea4d",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-06T18:55:42Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "fire alert",
+      "duration_seconds": 28974,
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "hammersmith-city:text:69cf79528127b5fb",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Severe delays due an earlier fire alert in the Bromley-by-Bow area. Tickets will be accepted on London Buses, DLR, Elizabeth line and c2c services.",
+      "resolved_at": "2026-12-06T18:55:42Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 28974,
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "metropolitan:text:2df4e90708614385",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-06T18:55:42Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "planned engineering",
       "duration_seconds": 29919,
@@ -46837,6 +46853,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-06T10:52:48Z",
+  "updated_at": "2026-12-06T18:55:42Z",
   "version": 1
 }
