@@ -1,143 +1,113 @@
 {
   "active": {
-    "bakerloo:text:2521ee078c33635f": {
-      "category": "planned engineering",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "bakerloo:text:2521ee078c33635f",
+    "bakerloo:text:b16947acfe0ce1db": {
+      "category": "other",
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "bakerloo:text:b16947acfe0ce1db",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work.",
-      "severity": "Service Closed",
+      "reason": "BAKERLOO LINE: Sunday 6 December, no service between Queens Park and Harrow & Wealdstone. There will also be no LIONESS LINE service between Willesden Junction and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+      "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "circle:text:a1099579f6415e8f": {
+    "circle:text:bf9bb7504db7ea4d": {
       "category": "other",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "circle:text:a1099579f6415e8f",
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "circle:text:bf9bb7504db7ea4d",
       "line_id": "circle",
       "line_name": "Circle",
-      "reason": "Circle Line: Service will resume later this morning.",
-      "severity": "Service Closed",
+      "reason": "Circle Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:5e4669b46896371f": {
-      "category": "planned engineering",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "district:text:5e4669b46896371f",
+    "district:text:e504716c18f13204": {
+      "category": "other",
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "district:text:e504716c18f13204",
       "line_id": "district",
       "line_name": "District",
-      "reason": "District Line: Service will resume later this morning. There will be no service between Turnham Green and Richmond due to planned engineering work.",
-      "severity": "Service Closed",
+      "reason": "DISTRICT LINE: Sunday 6 December, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between Willesden Junction and Richmond. Replacement bus service R operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+      "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "dlr:text:fb244db083a3f0ff": {
-      "category": "other",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "dlr:text:fb244db083a3f0ff",
-      "line_id": "dlr",
-      "line_name": "DLR",
-      "reason": "Docklands Light Railway: Service will resume later this morning.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "elizabeth:text:e3080a147a7e859e": {
-      "category": "planned engineering",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "elizabeth:text:e3080a147a7e859e",
-      "line_id": "elizabeth",
-      "line_name": "Elizabeth line",
-      "reason": "Service will resume later this morning. There will be no service between West Drayton and Slough until 09:00 due to planned engineering work.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "hammersmith-city:text:b560078b35a5fd17": {
-      "category": "other",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "hammersmith-city:text:b560078b35a5fd17",
+    "hammersmith-city:text:69cf79528127b5fb": {
+      "category": "fire alert",
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "hammersmith-city:text:69cf79528127b5fb",
       "line_id": "hammersmith-city",
       "line_name": "Hammersmith & City",
-      "reason": "Hammersmith and City Line: Service will resume later this morning.",
-      "severity": "Service Closed",
+      "reason": "Hammersmith and City Line: Severe delays due an earlier fire alert in the Bromley-by-Bow area. Tickets will be accepted on London Buses, DLR, Elizabeth line and c2c services.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "liberty:text:19134079f5c98ab7": {
+    "lioness:text:6d0d3f6f091b3e05": {
       "category": "other",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "liberty:text:19134079f5c98ab7",
-      "line_id": "liberty",
-      "line_name": "Liberty",
-      "reason": "Liberty Line: Service will resume later this morning.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "lioness:text:54763b2c35f24769": {
-      "category": "planned engineering",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "lioness:text:54763b2c35f24769",
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "lioness:text:6d0d3f6f091b3e05",
       "line_id": "lioness",
       "line_name": "Lioness",
-      "reason": "Lioness Line: Service will resume later this morning. There will be no service between Willesden Junction and Harrow & Wealdstone due to planned engineering work.",
-      "severity": "Service Closed",
+      "reason": "LIONESS LINE: Sunday 6 December, a reduced service will operate between Euston and South Hampstead, and the 2359 last train from Euston to Willesden Junction will not run.",
+      "severity": "Reduced Service",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:4b366f757f8f5a28": {
+    "lioness:text:d195284cfb5ee240": {
       "category": "other",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "metropolitan:text:4b366f757f8f5a28",
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "lioness:text:d195284cfb5ee240",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "LIONESS LINE: Sunday 6 December, a reduced service operates between Harrow & Wealdstone and Watford Junction.",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "lioness:text:f50de58022d7f906": {
+      "category": "other",
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "lioness:text:f50de58022d7f906",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "LIONESS LINE: Sunday 6 December, no service between Willesden Junction and Harrow & Wealdstone. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "metropolitan:text:2df4e90708614385": {
+      "category": "other",
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "metropolitan:text:2df4e90708614385",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Service will resume later this morning.",
-      "severity": "Service Closed",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:9ed3afb018be43ad": {
-      "category": "planned engineering",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "mildmay:text:9ed3afb018be43ad",
+    "mildmay:text:a35d37d6308165a0": {
+      "category": "other",
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "mildmay:text:a35d37d6308165a0",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: Service will resume later this morning. There will be no service between Willesden Junction and Richmond due to planned engineering work. GOOD SERVICE on the rest of the line.",
-      "severity": "Service Closed",
+      "reason": "MILDMAY LINE: Sunday 6 December, a reduced service will operate between Camden Road and Willesden Junction (via West Hampstead). Some trains will be diverted after Camden Road to/from Willesden Junction (Low Level) via South Hampstead, Kilburn High Road, Queens Park and Kensal Green.",
+      "severity": "Reduced Service",
       "source_created": "0001-01-01T00:00:00"
     },
-    "suffragette:text:774000467a2b26d3": {
+    "mildmay:text:e697d02b84ad1f31": {
       "category": "other",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "suffragette:text:774000467a2b26d3",
-      "line_id": "suffragette",
-      "line_name": "Suffragette",
-      "reason": "Suffragette Line: Service will resume later this morning.",
-      "severity": "Service Closed",
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "mildmay:text:e697d02b84ad1f31",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Sunday 6 December, no service between Willesden Junction and Richmond. There will also be no DISTRICT LINE service between Turnham Green and Richmond. Replacement bus service DL3 operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+      "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "tram:text:ab9d7a64f14b787b": {
+    "waterloo-city:text:02da0890c7cbf303": {
       "category": "other",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "tram:text:ab9d7a64f14b787b",
-      "line_id": "tram",
-      "line_name": "Tram",
-      "reason": "London Tramlink: Service will resume later this morning.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "waterloo-city:text:1bbcac27f282d0db": {
-      "category": "other",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "waterloo-city:text:1bbcac27f282d0db",
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "waterloo-city:text:02da0890c7cbf303",
       "line_id": "waterloo-city",
       "line_name": "Waterloo & City",
-      "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "weaver:text:f2dc8c00c6757e13": {
-      "category": "other",
-      "first_seen": "2026-12-06T02:34:09Z",
-      "issue_key": "weaver:text:f2dc8c00c6757e13",
-      "line_id": "weaver",
-      "line_name": "Weaver",
-      "reason": "Weaver Line: Service will resume later this morning.",
-      "severity": "Service Closed",
+      "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
+      "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
     "windrush:text:55b6812af445d6ab": {
@@ -162,6 +132,174 @@
     }
   },
   "history": [
+    {
+      "category": "planned engineering",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "bakerloo:text:2521ee078c33635f",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Service will resume later this morning. There will be no service between Queen's Park and Harrow & Wealdstone due to planned engineering work.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "circle:text:a1099579f6415e8f",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "planned engineering",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "district:text:5e4669b46896371f",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Service will resume later this morning. There will be no service between Turnham Green and Richmond due to planned engineering work.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "dlr:text:fb244db083a3f0ff",
+      "line_id": "dlr",
+      "line_name": "DLR",
+      "reason": "Docklands Light Railway: Service will resume later this morning.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "planned engineering",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "elizabeth:text:e3080a147a7e859e",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Service will resume later this morning. There will be no service between West Drayton and Slough until 09:00 due to planned engineering work.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "hammersmith-city:text:b560078b35a5fd17",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "liberty:text:19134079f5c98ab7",
+      "line_id": "liberty",
+      "line_name": "Liberty",
+      "reason": "Liberty Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "planned engineering",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "lioness:text:54763b2c35f24769",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "Lioness Line: Service will resume later this morning. There will be no service between Willesden Junction and Harrow & Wealdstone due to planned engineering work.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "metropolitan:text:4b366f757f8f5a28",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "planned engineering",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "mildmay:text:9ed3afb018be43ad",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Service will resume later this morning. There will be no service between Willesden Junction and Richmond due to planned engineering work. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "suffragette:text:774000467a2b26d3",
+      "line_id": "suffragette",
+      "line_name": "Suffragette",
+      "reason": "Suffragette Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "tram:text:ab9d7a64f14b787b",
+      "line_id": "tram",
+      "line_name": "Tram",
+      "reason": "London Tramlink: Service will resume later this morning.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "waterloo-city:text:1bbcac27f282d0db",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 29919,
+      "first_seen": "2026-12-06T02:34:09Z",
+      "issue_key": "weaver:text:f2dc8c00c6757e13",
+      "line_id": "weaver",
+      "line_name": "Weaver",
+      "reason": "Weaver Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-06T10:52:48Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 18564,
@@ -46699,6 +46837,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-06T02:34:09Z",
+  "updated_at": "2026-12-06T10:52:48Z",
   "version": 1
 }
