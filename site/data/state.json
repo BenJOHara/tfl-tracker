@@ -1,47 +1,75 @@
 {
   "active": {
-    "central:text:6d0af7c9d44f714a": {
+    "central:text:7eb9953693740293": {
       "category": "other",
+      "first_seen": "2026-12-07T22:45:06Z",
+      "issue_key": "central:text:7eb9953693740293",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:2aff5094b33c2d86": {
+      "category": "other",
+      "first_seen": "2026-12-07T22:45:06Z",
+      "issue_key": "mildmay:text:2aff5094b33c2d86",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Monday 7 December, the 2036 train from Stratford to Clapham Junction will terminate at Camden Road. The 2148 train from Richmond to Stratford will terminate at Willesden Junction. The 2300 train from Stratford to Richmond will not run",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 49212,
       "first_seen": "2026-12-07T09:04:54Z",
       "issue_key": "central:text:6d0af7c9d44f714a",
       "line_id": "central",
       "line_name": "Central",
       "reason": "Central Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-07T22:45:06Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:57925a2ef9e26722": {
+    {
       "category": "other",
+      "duration_seconds": 49212,
       "first_seen": "2026-12-07T09:04:54Z",
       "issue_key": "jubilee:text:57925a2ef9e26722",
       "line_id": "jubilee",
       "line_name": "Jubilee",
       "reason": "Jubilee Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-07T22:45:06Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:ca122c03d91c043d": {
+    {
       "category": "other",
+      "duration_seconds": 46462,
       "first_seen": "2026-12-07T09:50:44Z",
       "issue_key": "piccadilly:text:ca122c03d91c043d",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
       "reason": "Piccadilly Line: Severe delays between Rayners Lane and Uxbridge due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-07T22:45:06Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "victoria:text:02e0850cdf11ef25": {
+    {
       "category": "other",
+      "duration_seconds": 46462,
       "first_seen": "2026-12-07T09:50:44Z",
       "issue_key": "victoria:text:02e0850cdf11ef25",
       "line_id": "victoria",
       "line_name": "Victoria",
       "reason": "Victoria Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-07T22:45:06Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 2750,
@@ -47191,6 +47219,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-07T09:50:44Z",
+  "updated_at": "2026-12-07T22:45:06Z",
   "version": 1
 }
