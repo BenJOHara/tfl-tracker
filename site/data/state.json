@@ -1,5 +1,15 @@
 {
   "active": {
+    "bakerloo:text:975c88cf69561d0c": {
+      "category": "other",
+      "first_seen": "2026-12-07T00:47:00Z",
+      "issue_key": "bakerloo:text:975c88cf69561d0c",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "bakerloo:text:b16947acfe0ce1db": {
       "category": "other",
       "first_seen": "2026-12-06T10:52:48Z",
@@ -10,14 +20,24 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "central:text:ab9c785322a6cc9f": {
+    "central:text:8dadc0a1b9047d57": {
       "category": "other",
-      "first_seen": "2026-12-06T18:55:42Z",
-      "issue_key": "central:text:ab9c785322a6cc9f",
+      "first_seen": "2026-12-07T00:47:00Z",
+      "issue_key": "central:text:8dadc0a1b9047d57",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: No service between Liverpool Street and Woodford / Newbury Park and SEVERE DELAYS on the rest of the line while emergency services deal with a casualty on the track. Tickets will be accepted on London Buses, Elizabeth line, Chiltern Railways and Greater Anglia services.",
-      "severity": "Part Suspended",
+      "reason": "Central Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "circle:text:a1099579f6415e8f": {
+      "category": "other",
+      "first_seen": "2026-12-07T00:47:00Z",
+      "issue_key": "circle:text:a1099579f6415e8f",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Service will resume later this morning.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "district:text:e504716c18f13204": {
@@ -80,16 +100,6 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "waterloo-city:text:02da0890c7cbf303": {
-      "category": "other",
-      "first_seen": "2026-12-06T10:52:48Z",
-      "issue_key": "waterloo-city:text:02da0890c7cbf303",
-      "line_id": "waterloo-city",
-      "line_name": "Waterloo & City",
-      "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "windrush:text:55b6812af445d6ab": {
       "category": "other",
       "first_seen": "2026-12-05T04:12:44Z",
@@ -112,6 +122,30 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 21078,
+      "first_seen": "2026-12-06T18:55:42Z",
+      "issue_key": "central:text:ab9c785322a6cc9f",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: No service between Liverpool Street and Woodford / Newbury Park and SEVERE DELAYS on the rest of the line while emergency services deal with a casualty on the track. Tickets will be accepted on London Buses, Elizabeth line, Chiltern Railways and Greater Anglia services.",
+      "resolved_at": "2026-12-07T00:47:00Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 50052,
+      "first_seen": "2026-12-06T10:52:48Z",
+      "issue_key": "waterloo-city:text:02da0890c7cbf303",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
+      "resolved_at": "2026-12-07T00:47:00Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 28974,
@@ -46853,6 +46887,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-06T18:55:42Z",
+  "updated_at": "2026-12-07T00:47:00Z",
   "version": 1
 }
