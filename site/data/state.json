@@ -10,18 +10,70 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:2aff5094b33c2d86": {
+    "metropolitan:text:bc649420f0330de4": {
       "category": "other",
+      "first_seen": "2026-12-07T23:37:58Z",
+      "issue_key": "metropolitan:text:bc649420f0330de4",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Severe delays between Moor Park and Amersham due to train cancellations. After the 23:18 departure from Amersham, the next southbound train will be at 00:50 and will terminate at Rickmansworth. Tickets are being accepted on Chiltern Railways. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "suffragette:text:7e2692a019991614": {
+      "category": "signal failure",
+      "first_seen": "2026-12-07T23:37:58Z",
+      "issue_key": "suffragette:text:7e2692a019991614",
+      "line_id": "suffragette",
+      "line_name": "Suffragette",
+      "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route.",
+      "severity": "Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "suffragette:text:cb3b7fbc48fea373": {
+      "category": "other",
+      "first_seen": "2026-12-07T23:37:58Z",
+      "issue_key": "suffragette:text:cb3b7fbc48fea373",
+      "line_id": "suffragette",
+      "line_name": "Suffragette",
+      "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "weaver:text:17fe1076c46dc133": {
+      "category": "signal failure",
+      "first_seen": "2026-12-07T23:37:58Z",
+      "issue_key": "weaver:text:17fe1076c46dc133",
+      "line_id": "weaver",
+      "line_name": "Weaver",
+      "reason": "Weaver Line: No service between Hackney Downs and Chingford while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "windrush:text:a3da458986661f93": {
+      "category": "other",
+      "first_seen": "2026-12-07T23:37:58Z",
+      "issue_key": "windrush:text:a3da458986661f93",
+      "line_id": "windrush",
+      "line_name": "Windrush",
+      "reason": "WINDRUSH LINE: Monday 7, Tuesday 8, Wednesday 9 and Thursday 10 November, after 2330 each evening, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: The bus for Crystal Palace will depart London Bridge at 2358 calling at New Cross Gate, Brockley, Honor Oak Park, Forest Hill, Sydenham, Crystal Palace, Gipsy Hill, West Norwood, Tulse Hill and Streatham Hill. The bus for East Croydon will depart London Bridge at 0035 calling at New Cross Gate, Brockley, Honor Oak Park, Forest Hill, Sydenham, Norwood Junction and East Croydon (Arr 01:27). One return bus from Crystal Palace departs at 2359, calling at all stations to London Bridge via New Cross Gate. Alternatively, use local buses or trams via any reasonable route. The 2232 and 2247 trains from Highbury & Islington to West Croydon will both divert to Crystal Palace. The 2338 train from Dalston Junction to New Cross Gate will not run",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 3172,
       "first_seen": "2026-12-07T22:45:06Z",
       "issue_key": "mildmay:text:2aff5094b33c2d86",
       "line_id": "mildmay",
       "line_name": "Mildmay",
       "reason": "MILDMAY LINE: Monday 7 December, the 2036 train from Stratford to Clapham Junction will terminate at Camden Road. The 2148 train from Richmond to Stratford will terminate at Willesden Junction. The 2300 train from Stratford to Richmond will not run",
+      "resolved_at": "2026-12-07T23:37:58Z",
       "severity": "Reduced Service",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 49212,
@@ -47219,6 +47271,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-07T22:45:06Z",
+  "updated_at": "2026-12-07T23:37:58Z",
   "version": 1
 }
