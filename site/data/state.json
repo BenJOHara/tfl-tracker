@@ -30,16 +30,6 @@
       "severity": "Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
-    "suffragette:text:cb3b7fbc48fea373": {
-      "category": "other",
-      "first_seen": "2026-12-07T23:37:58Z",
-      "issue_key": "suffragette:text:cb3b7fbc48fea373",
-      "line_id": "suffragette",
-      "line_name": "Suffragette",
-      "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338",
-      "severity": "Reduced Service",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "weaver:text:17fe1076c46dc133": {
       "category": "signal failure",
       "first_seen": "2026-12-07T23:37:58Z",
@@ -62,6 +52,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 511,
+      "first_seen": "2026-12-07T23:37:58Z",
+      "issue_key": "suffragette:text:cb3b7fbc48fea373",
+      "line_id": "suffragette",
+      "line_name": "Suffragette",
+      "reason": "SUFFRAGETTE LINE: Monday 7, Tuesday 8, Wednesday 9, Thursday 10 and Friday 11 December, the 2303 train from Barking Riverside to Gospel Oak will terminate at Upper Holloway at 2338",
+      "resolved_at": "2026-12-07T23:46:29Z",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 3172,
@@ -47271,6 +47273,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-07T23:37:58Z",
+  "updated_at": "2026-12-07T23:46:29Z",
   "version": 1
 }
