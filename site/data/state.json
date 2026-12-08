@@ -1,67 +1,99 @@
 {
   "active": {
-    "bakerloo:text:30baaed3005fe667": {
+    "central:text:0e9ee7dd312582a0": {
+      "category": "other",
+      "first_seen": "2026-12-08T19:51:20Z",
+      "issue_key": "central:text:0e9ee7dd312582a0",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Liberty line, Elizabeth line, Chiltern Railways, Great Western Railway and Greater Anglia services via any reasonable route.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "jubilee:text:57925a2ef9e26722": {
+      "category": "other",
+      "first_seen": "2026-12-08T19:51:20Z",
+      "issue_key": "jubilee:text:57925a2ef9e26722",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
       "category": "train fault",
+      "duration_seconds": 42970,
       "first_seen": "2026-12-08T07:55:10Z",
       "issue_key": "bakerloo:text:30baaed3005fe667",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
       "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line while we fix a faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route.",
+      "resolved_at": "2026-12-08T19:51:20Z",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
-    "central:text:6d0af7c9d44f714a": {
+    {
       "category": "other",
+      "duration_seconds": 42970,
       "first_seen": "2026-12-08T07:55:10Z",
       "issue_key": "central:text:6d0af7c9d44f714a",
       "line_id": "central",
       "line_name": "Central",
       "reason": "Central Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-08T19:51:20Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:a49212d0d2723ab1": {
+    {
       "category": "points failure",
+      "duration_seconds": 42970,
       "first_seen": "2026-12-08T07:55:10Z",
       "issue_key": "jubilee:text:a49212d0d2723ab1",
       "line_id": "jubilee",
       "line_name": "Jubilee",
       "reason": "Jubilee Line: Severe delays due to an earlier points failure at Neasden. Tickets are being accepted on London Buses and Thameslink, Mildmay line, Elizabeth line, C2C and DLR.",
+      "resolved_at": "2026-12-08T19:51:20Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "lioness:text:c60ded022fd6e5f9": {
+    {
       "category": "train fault",
+      "duration_seconds": 42970,
       "first_seen": "2026-12-08T07:55:10Z",
       "issue_key": "lioness:text:c60ded022fd6e5f9",
       "line_id": "lioness",
       "line_name": "Lioness",
       "reason": "Lioness Line: No service while we fix a faulty train at Wembley Central. London Underground are accepting tickets via any reasonable route.",
+      "resolved_at": "2026-12-08T19:51:20Z",
       "severity": "Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:7d925c67e8f90a4a": {
+    {
       "category": "points failure",
+      "duration_seconds": 42970,
       "first_seen": "2026-12-08T07:55:10Z",
       "issue_key": "metropolitan:text:7d925c67e8f90a4a",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
       "reason": "Metropolitan Line: Severe delays due to an earlier points failure at Neasden. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway, Chiltern Railway and Thameslink.",
+      "resolved_at": "2026-12-08T19:51:20Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:0f27391196e52dc3": {
+    {
       "category": "signal failure",
+      "duration_seconds": 40500,
       "first_seen": "2026-12-08T08:36:20Z",
       "issue_key": "mildmay:text:0f27391196e52dc3",
       "line_id": "mildmay",
       "line_name": "Mildmay",
       "reason": "Mildmay Line: Severe delays due to an earlier signal failure at Canonbury. London Underground are accepting tickets via any reasonable route.",
+      "resolved_at": "2026-12-08T19:51:20Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "signal failure",
       "duration_seconds": 2470,
@@ -47355,6 +47387,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-08T08:36:20Z",
+  "updated_at": "2026-12-08T19:51:20Z",
   "version": 1
 }
