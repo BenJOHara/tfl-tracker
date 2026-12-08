@@ -1,57 +1,127 @@
 {
   "active": {
-    "central:text:7eb9953693740293": {
+    "bakerloo:text:30baaed3005fe667": {
+      "category": "train fault",
+      "first_seen": "2026-12-08T07:55:10Z",
+      "issue_key": "bakerloo:text:30baaed3005fe667",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line while we fix a faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "central:text:6d0af7c9d44f714a": {
       "category": "other",
+      "first_seen": "2026-12-08T07:55:10Z",
+      "issue_key": "central:text:6d0af7c9d44f714a",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "jubilee:text:a49212d0d2723ab1": {
+      "category": "points failure",
+      "first_seen": "2026-12-08T07:55:10Z",
+      "issue_key": "jubilee:text:a49212d0d2723ab1",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Severe delays due to an earlier points failure at Neasden. Tickets are being accepted on London Buses and Thameslink, Mildmay line, Elizabeth line, C2C and DLR.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "lioness:text:c60ded022fd6e5f9": {
+      "category": "train fault",
+      "first_seen": "2026-12-08T07:55:10Z",
+      "issue_key": "lioness:text:c60ded022fd6e5f9",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "Lioness Line: No service while we fix a faulty train at Wembley Central. London Underground are accepting tickets via any reasonable route.",
+      "severity": "Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "metropolitan:text:7d925c67e8f90a4a": {
+      "category": "points failure",
+      "first_seen": "2026-12-08T07:55:10Z",
+      "issue_key": "metropolitan:text:7d925c67e8f90a4a",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Severe delays due to an earlier points failure at Neasden. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway, Chiltern Railway and Thameslink.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:f50a8f09d40fe018": {
+      "category": "signal failure",
+      "first_seen": "2026-12-08T07:55:10Z",
+      "issue_key": "mildmay:text:f50a8f09d40fe018",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Severe delays while we fix a signal failure at Canonbury. London Underground are accepting tickets via any reasonable route.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 33004,
       "first_seen": "2026-12-07T22:45:06Z",
       "issue_key": "central:text:7eb9953693740293",
       "line_id": "central",
       "line_name": "Central",
       "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.",
+      "resolved_at": "2026-12-08T07:55:10Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:bc649420f0330de4": {
+    {
       "category": "other",
+      "duration_seconds": 29832,
       "first_seen": "2026-12-07T23:37:58Z",
       "issue_key": "metropolitan:text:bc649420f0330de4",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
       "reason": "Metropolitan Line: Severe delays between Moor Park and Amersham due to train cancellations. After the 23:18 departure from Amersham, the next southbound train will be at 00:50 and will terminate at Rickmansworth. Tickets are being accepted on Chiltern Railways. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-08T07:55:10Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "suffragette:text:7e2692a019991614": {
+    {
       "category": "signal failure",
+      "duration_seconds": 29832,
       "first_seen": "2026-12-07T23:37:58Z",
       "issue_key": "suffragette:text:7e2692a019991614",
       "line_id": "suffragette",
       "line_name": "Suffragette",
       "reason": "Suffragette Line: No service while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route.",
+      "resolved_at": "2026-12-08T07:55:10Z",
       "severity": "Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
-    "weaver:text:17fe1076c46dc133": {
+    {
       "category": "signal failure",
+      "duration_seconds": 29832,
       "first_seen": "2026-12-07T23:37:58Z",
       "issue_key": "weaver:text:17fe1076c46dc133",
       "line_id": "weaver",
       "line_name": "Weaver",
       "reason": "Weaver Line: No service between Hackney Downs and Chingford while we fix a signal failure at South Tottenham. London Underground are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-08T07:55:10Z",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
-    "windrush:text:a3da458986661f93": {
+    {
       "category": "other",
+      "duration_seconds": 29832,
       "first_seen": "2026-12-07T23:37:58Z",
       "issue_key": "windrush:text:a3da458986661f93",
       "line_id": "windrush",
       "line_name": "Windrush",
       "reason": "WINDRUSH LINE: Monday 7, Tuesday 8, Wednesday 9 and Thursday 10 November, after 2330 each evening, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: The bus for Crystal Palace will depart London Bridge at 2358 calling at New Cross Gate, Brockley, Honor Oak Park, Forest Hill, Sydenham, Crystal Palace, Gipsy Hill, West Norwood, Tulse Hill and Streatham Hill. The bus for East Croydon will depart London Bridge at 0035 calling at New Cross Gate, Brockley, Honor Oak Park, Forest Hill, Sydenham, Norwood Junction and East Croydon (Arr 01:27). One return bus from Crystal Palace departs at 2359, calling at all stations to London Bridge via New Cross Gate. Alternatively, use local buses or trams via any reasonable route. The 2232 and 2247 trains from Highbury & Islington to West Croydon will both divert to Crystal Palace. The 2338 train from Dalston Junction to New Cross Gate will not run",
+      "resolved_at": "2026-12-08T07:55:10Z",
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 511,
@@ -47273,6 +47343,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-07T23:46:29Z",
+  "updated_at": "2026-12-08T07:55:10Z",
   "version": 1
 }
