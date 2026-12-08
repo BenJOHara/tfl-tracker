@@ -50,18 +50,30 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:f50a8f09d40fe018": {
+    "mildmay:text:0f27391196e52dc3": {
       "category": "signal failure",
-      "first_seen": "2026-12-08T07:55:10Z",
-      "issue_key": "mildmay:text:f50a8f09d40fe018",
+      "first_seen": "2026-12-08T08:36:20Z",
+      "issue_key": "mildmay:text:0f27391196e52dc3",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: Severe delays while we fix a signal failure at Canonbury. London Underground are accepting tickets via any reasonable route.",
+      "reason": "Mildmay Line: Severe delays due to an earlier signal failure at Canonbury. London Underground are accepting tickets via any reasonable route.",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "signal failure",
+      "duration_seconds": 2470,
+      "first_seen": "2026-12-08T07:55:10Z",
+      "issue_key": "mildmay:text:f50a8f09d40fe018",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Severe delays while we fix a signal failure at Canonbury. London Underground are accepting tickets via any reasonable route.",
+      "resolved_at": "2026-12-08T08:36:20Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 33004,
@@ -47343,6 +47355,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-08T07:55:10Z",
+  "updated_at": "2026-12-08T08:36:20Z",
   "version": 1
 }
