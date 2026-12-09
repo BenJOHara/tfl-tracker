@@ -1,5 +1,15 @@
 {
   "active": {
+    "piccadilly:text:fe306f264edd1ed1": {
+      "category": "other",
+      "first_seen": "2026-12-09T05:19:49Z",
+      "issue_key": "piccadilly:text:fe306f264edd1ed1",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "waterloo-city:text:0faebd0ea99ebd1b": {
       "category": "other",
       "first_seen": "2026-12-09T04:21:37Z",
@@ -47413,6 +47423,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-09T04:21:37Z",
+  "updated_at": "2026-12-09T05:19:49Z",
   "version": 1
 }
