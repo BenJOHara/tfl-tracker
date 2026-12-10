@@ -30,24 +30,14 @@
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
-    "elizabeth:text:eafe9fcba9cdcbe7": {
+    "elizabeth:text:d14ec8939e132a6f": {
       "category": "planned engineering",
-      "first_seen": "2026-12-10T07:32:24Z",
-      "issue_key": "elizabeth:text:eafe9fcba9cdcbe7",
+      "first_seen": "2026-12-10T08:20:20Z",
+      "issue_key": "elizabeth:text:d14ec8939e132a6f",
       "line_id": "elizabeth",
       "line_name": "Elizabeth line",
-      "reason": "Severe delays between Whitechapel and Shenfield due to a late finish of engineering works in the Ilford area. GOOD SERVICE on the rest of the line.",
+      "reason": "Severe delays between Whitechapel and Shenfield following a late finish of engineering works in the Ilford area. GOOD SERVICE on the rest of the line.",
       "severity": "Severe Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "metropolitan:text:2df4e90708614385": {
-      "category": "other",
-      "first_seen": "2026-12-10T07:32:24Z",
-      "issue_key": "metropolitan:text:2df4e90708614385",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "piccadilly:text:fe306f264edd1ed1": {
@@ -59,9 +49,43 @@
       "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
+    },
+    "victoria:text:02e0850cdf11ef25": {
+      "category": "other",
+      "first_seen": "2026-12-10T08:20:20Z",
+      "issue_key": "victoria:text:02e0850cdf11ef25",
+      "line_id": "victoria",
+      "line_name": "Victoria",
+      "reason": "Victoria Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "planned engineering",
+      "duration_seconds": 2876,
+      "first_seen": "2026-12-10T07:32:24Z",
+      "issue_key": "elizabeth:text:eafe9fcba9cdcbe7",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Severe delays between Whitechapel and Shenfield due to a late finish of engineering works in the Ilford area. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-10T08:20:20Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 2876,
+      "first_seen": "2026-12-10T07:32:24Z",
+      "issue_key": "metropolitan:text:2df4e90708614385",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-10T08:20:20Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 44201,
@@ -47583,6 +47607,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-10T07:32:24Z",
+  "updated_at": "2026-12-10T08:20:20Z",
   "version": 1
 }
