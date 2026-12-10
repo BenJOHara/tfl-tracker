@@ -10,13 +10,13 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "central:text:6d0af7c9d44f714a": {
+    "central:text:d4089572f7db2844": {
       "category": "other",
-      "first_seen": "2026-12-10T07:32:24Z",
-      "issue_key": "central:text:6d0af7c9d44f714a",
+      "first_seen": "2026-12-10T08:32:51Z",
+      "issue_key": "central:text:d4089572f7db2844",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: Minor delays due to train cancellations.",
+      "reason": "Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip, and between Leytonstone and Epping / Hainault (via Newbury Park), MINOR DELAYS on the rest of the line due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -62,6 +62,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 3627,
+      "first_seen": "2026-12-10T07:32:24Z",
+      "issue_key": "central:text:6d0af7c9d44f714a",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-10T08:32:51Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "planned engineering",
       "duration_seconds": 2876,
@@ -47607,6 +47619,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-10T08:20:20Z",
+  "updated_at": "2026-12-10T08:32:51Z",
   "version": 1
 }
