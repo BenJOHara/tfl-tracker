@@ -1,27 +1,51 @@
 {
   "active": {
-    "central:text:6d0af7c9d44f714a": {
+    "metropolitan:text:7b0a0ba5333e3dd7": {
       "category": "other",
+      "first_seen": "2026-12-12T07:53:33Z",
+      "issue_key": "metropolitan:text:7b0a0ba5333e3dd7",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "waterloo-city:text:dcb07d3deedf28c8": {
+      "category": "other",
+      "first_seen": "2026-12-12T07:53:33Z",
+      "issue_key": "waterloo-city:text:dcb07d3deedf28c8",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 58282,
       "first_seen": "2026-12-11T15:42:11Z",
       "issue_key": "central:text:6d0af7c9d44f714a",
       "line_id": "central",
       "line_name": "Central",
       "reason": "Central Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-12T07:53:33Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:ba693d379d858f89": {
+    {
       "category": "other",
+      "duration_seconds": 51021,
       "first_seen": "2026-12-11T17:43:12Z",
       "issue_key": "mildmay:text:ba693d379d858f89",
       "line_id": "mildmay",
       "line_name": "Mildmay",
       "reason": "Mildmay Line: Severe delays due to train cancellations. London Underground are accepting tickets via any reasonable route.",
+      "resolved_at": "2026-12-12T07:53:33Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 49957,
@@ -47975,6 +47999,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-11T17:43:12Z",
+  "updated_at": "2026-12-12T07:53:33Z",
   "version": 1
 }
