@@ -10,16 +10,6 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "circle:text:0e3a78f7e763969c": {
-      "category": "passenger incident",
-      "first_seen": "2026-12-12T08:57:23Z",
-      "issue_key": "circle:text:0e3a78f7e763969c",
-      "line_id": "circle",
-      "line_name": "Circle",
-      "reason": "Circle Line: Minor delays clockwise only while we deal with a customer incident at Hammersmith. GOOD SERVICE anticlockwise.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "elizabeth:text:f2ffd582788cebf4": {
       "category": "other",
       "first_seen": "2026-12-12T08:57:23Z",
@@ -36,8 +26,8 @@
       "issue_key": "metropolitan:text:c6b3c68b781dfdb2",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and SEVERE DELAYS between Watford and Moor Park due to train cancellations. Tickets are being accepted on London Buses, London Overground and London Northwestern Railway. GOOD SERVICE on the rest of line.",
-      "severity": "Severe Delays",
+      "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and MINOR DELAYS between Watford and Moor Park due to train cancellations. Tickets are being accepted on London Buses, London Overground and London Northwestern Railway. GOOD SERVICE on the rest of line.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "waterloo-city:text:dcb07d3deedf28c8": {
@@ -52,6 +42,18 @@
     }
   },
   "history": [
+    {
+      "category": "passenger incident",
+      "duration_seconds": 1705,
+      "first_seen": "2026-12-12T08:57:23Z",
+      "issue_key": "circle:text:0e3a78f7e763969c",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Minor delays clockwise only while we deal with a customer incident at Hammersmith. GOOD SERVICE anticlockwise.",
+      "resolved_at": "2026-12-12T09:25:48Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 3830,
@@ -48041,6 +48043,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-12T08:57:23Z",
+  "updated_at": "2026-12-12T09:25:48Z",
   "version": 1
 }
