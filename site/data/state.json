@@ -1,13 +1,43 @@
 {
   "active": {
-    "metropolitan:text:7b0a0ba5333e3dd7": {
+    "central:text:23c62521d4237097": {
       "category": "other",
-      "first_seen": "2026-12-12T07:53:33Z",
-      "issue_key": "metropolitan:text:7b0a0ba5333e3dd7",
+      "first_seen": "2026-12-12T08:57:23Z",
+      "issue_key": "central:text:23c62521d4237097",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "circle:text:0e3a78f7e763969c": {
+      "category": "passenger incident",
+      "first_seen": "2026-12-12T08:57:23Z",
+      "issue_key": "circle:text:0e3a78f7e763969c",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Minor delays clockwise only while we deal with a customer incident at Hammersmith. GOOD SERVICE anticlockwise.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "elizabeth:text:f2ffd582788cebf4": {
+      "category": "other",
+      "first_seen": "2026-12-12T08:57:23Z",
+      "issue_key": "elizabeth:text:f2ffd582788cebf4",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Severe delays between Paddington and Heathrow Airport / Reading while we fix a signal system failure. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "metropolitan:text:c6b3c68b781dfdb2": {
+      "category": "other",
+      "first_seen": "2026-12-12T08:57:23Z",
+      "issue_key": "metropolitan:text:c6b3c68b781dfdb2",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of line.",
-      "severity": "Minor Delays",
+      "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and SEVERE DELAYS between Watford and Moor Park due to train cancellations. Tickets are being accepted on London Buses, London Overground and London Northwestern Railway. GOOD SERVICE on the rest of line.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "waterloo-city:text:dcb07d3deedf28c8": {
@@ -22,6 +52,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 3830,
+      "first_seen": "2026-12-12T07:53:33Z",
+      "issue_key": "metropolitan:text:7b0a0ba5333e3dd7",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of line.",
+      "resolved_at": "2026-12-12T08:57:23Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 58282,
@@ -47999,6 +48041,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-12T07:53:33Z",
+  "updated_at": "2026-12-12T08:57:23Z",
   "version": 1
 }
