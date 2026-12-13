@@ -30,23 +30,13 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:7f8ddfb07216782b": {
+    "jubilee:text:57925a2ef9e26722": {
       "category": "other",
-      "first_seen": "2026-12-12T23:24:51Z",
-      "issue_key": "mildmay:text:7f8ddfb07216782b",
-      "line_id": "mildmay",
-      "line_name": "Mildmay",
-      "reason": "MILDMAY LINE: Saturday 12 December, the 2104 and 2234 Clapham Junction to Stratford trains terminate at Willesden Junction. The 2319 Clapham Junction to Willesden Junction train will not run.",
-      "severity": "Reduced Service",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "piccadilly:text:a6e40f08362b574a": {
-      "category": "points failure",
-      "first_seen": "2026-12-12T23:24:51Z",
-      "issue_key": "piccadilly:text:a6e40f08362b574a",
-      "line_id": "piccadilly",
-      "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: Minor delays between Acton Town and Heathrow Terminals due to an earlier points failure at Heathrow Terminal 5. GOOD SERVICE on the rest of the line",
+      "first_seen": "2026-12-13T00:56:56Z",
+      "issue_key": "jubilee:text:57925a2ef9e26722",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -72,6 +62,30 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 5525,
+      "first_seen": "2026-12-12T23:24:51Z",
+      "issue_key": "mildmay:text:7f8ddfb07216782b",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Saturday 12 December, the 2104 and 2234 Clapham Junction to Stratford trains terminate at Willesden Junction. The 2319 Clapham Junction to Willesden Junction train will not run.",
+      "resolved_at": "2026-12-13T00:56:56Z",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "points failure",
+      "duration_seconds": 5525,
+      "first_seen": "2026-12-12T23:24:51Z",
+      "issue_key": "piccadilly:text:a6e40f08362b574a",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: Minor delays between Acton Town and Heathrow Terminals due to an earlier points failure at Heathrow Terminal 5. GOOD SERVICE on the rest of the line",
+      "resolved_at": "2026-12-13T00:56:56Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 52048,
@@ -48109,6 +48123,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-12T23:24:51Z",
+  "updated_at": "2026-12-13T00:56:56Z",
   "version": 1
 }
