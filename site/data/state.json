@@ -10,38 +10,84 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "central:text:6d0af7c9d44f714a": {
+    "central:text:23c62521d4237097": {
       "category": "other",
+      "first_seen": "2026-12-14T22:40:04Z",
+      "issue_key": "central:text:23c62521d4237097",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "district:text:3bb08c9b1b31c34c": {
+      "category": "other",
+      "first_seen": "2026-12-14T22:40:04Z",
+      "issue_key": "district:text:3bb08c9b1b31c34c",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:64c9102f7333b3be": {
+      "category": "other",
+      "first_seen": "2026-12-14T22:40:04Z",
+      "issue_key": "mildmay:text:64c9102f7333b3be",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "tram:text:d415fbadf5d16135": {
+      "category": "other",
+      "first_seen": "2026-12-14T22:40:04Z",
+      "issue_key": "tram:text:d415fbadf5d16135",
+      "line_id": "tram",
+      "line_name": "Tram",
+      "reason": "London Tramlink: No service between Sandilands and Elmers End / Beckenham Junction for the rest of the day whilst emergency services respond to a road traffic collision. GOOD SERVICE on the rest of the line.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 22525,
       "first_seen": "2026-12-14T16:24:39Z",
       "issue_key": "central:text:6d0af7c9d44f714a",
       "line_id": "central",
       "line_name": "Central",
       "reason": "Central Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-14T22:40:04Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "circle:text:34c393d0a75011c5": {
+    {
       "category": "person on track",
+      "duration_seconds": 22525,
       "first_seen": "2026-12-14T16:24:39Z",
       "issue_key": "circle:text:34c393d0a75011c5",
       "line_id": "circle",
       "line_name": "Circle",
       "reason": "Circle Line: Severe delays due to an earlier trespasser on the track at Earl's Court. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, South Western Railway service via any reasonable route.",
+      "resolved_at": "2026-12-14T22:40:04Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:de6f40299b36d86a": {
+    {
       "category": "other",
+      "duration_seconds": 22525,
       "first_seen": "2026-12-14T16:24:39Z",
       "issue_key": "jubilee:text:de6f40299b36d86a",
       "line_id": "jubilee",
       "line_name": "Jubilee",
       "reason": "Jubilee Line: Severe delays due to earlier faulty platform edge doors at Westminster and due to an earlier track fire at Canary Wharf. Tickets are being accepted on London Buses, Mildmay Line, DLR, Elizabeth Line, C2C, Southeastern and Thameslink services via reasonable routes.",
+      "resolved_at": "2026-12-14T22:40:04Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 38877,
@@ -48703,6 +48749,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-14T16:24:39Z",
+  "updated_at": "2026-12-14T22:40:04Z",
   "version": 1
 }
