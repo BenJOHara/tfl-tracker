@@ -1,5 +1,25 @@
 {
   "active": {
+    "central:text:301af5ca6d3957ee": {
+      "category": "other",
+      "first_seen": "2026-12-14T05:36:42Z",
+      "issue_key": "central:text:301af5ca6d3957ee",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between Leytonstone and Epping due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "district:text:097b21df22829dc2": {
+      "category": "points failure",
+      "first_seen": "2026-12-14T05:36:42Z",
+      "issue_key": "district:text:097b21df22829dc2",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: No service between Earl's Court and Ealing Broadway / Richmond while we fix a points failure at West Kensington. GOOD SERVICE on the rest of the line. Tickets will be accepted on South Western Railway, Mildmay Line, Elizabeth Line and local bus services via any reasonable route",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "waterloo-city:text:0faebd0ea99ebd1b": {
       "category": "other",
       "first_seen": "2026-12-14T01:47:48Z",
@@ -48637,6 +48657,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-14T05:05:15Z",
+  "updated_at": "2026-12-14T05:36:42Z",
   "version": 1
 }
