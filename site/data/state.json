@@ -1,17 +1,49 @@
 {
   "active": {
-    "district:text:6bd9b3a33c5e3004": {
+    "bakerloo:text:441236c7b38e407e": {
+      "category": "other",
+      "first_seen": "2026-12-15T16:14:47Z",
+      "issue_key": "bakerloo:text:441236c7b38e407e",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "central:text:23c62521d4237097": {
+      "category": "other",
+      "first_seen": "2026-12-15T16:14:47Z",
+      "issue_key": "central:text:23c62521d4237097",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip, and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:45a661aa9abc6dbe": {
+      "category": "other",
+      "first_seen": "2026-12-15T16:14:47Z",
+      "issue_key": "mildmay:text:45a661aa9abc6dbe",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Severe delays due to a earlier faulty freight train at Stratford.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
       "category": "train fault",
+      "duration_seconds": 12185,
       "first_seen": "2026-12-15T12:51:42Z",
       "issue_key": "district:text:6bd9b3a33c5e3004",
       "line_id": "district",
       "line_name": "District",
       "reason": "District Line: Minor delays between Edgware Road and Wimbledon due to an earlier faulty train at Parsons Green. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-15T16:14:47Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 73623,
@@ -48793,6 +48825,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-15T12:51:42Z",
+  "updated_at": "2026-12-15T16:14:47Z",
   "version": 1
 }
