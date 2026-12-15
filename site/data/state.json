@@ -1,22 +1,22 @@
 {
   "active": {
-    "bakerloo:text:441236c7b38e407e": {
+    "bakerloo:text:545242e08607de42": {
       "category": "other",
-      "first_seen": "2026-12-15T16:14:47Z",
-      "issue_key": "bakerloo:text:441236c7b38e407e",
+      "first_seen": "2026-12-15T17:00:09Z",
+      "issue_key": "bakerloo:text:545242e08607de42",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
+      "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets being accepted on London Buses, Lioness line and Thameslink.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "central:text:23c62521d4237097": {
+    "central:text:6d0af7c9d44f714a": {
       "category": "other",
-      "first_seen": "2026-12-15T16:14:47Z",
-      "issue_key": "central:text:23c62521d4237097",
+      "first_seen": "2026-12-15T17:00:09Z",
+      "issue_key": "central:text:6d0af7c9d44f714a",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip, and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "reason": "Central Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -32,6 +32,30 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 2722,
+      "first_seen": "2026-12-15T16:14:47Z",
+      "issue_key": "bakerloo:text:441236c7b38e407e",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-15T17:00:09Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 2722,
+      "first_seen": "2026-12-15T16:14:47Z",
+      "issue_key": "central:text:23c62521d4237097",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip, and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-15T17:00:09Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "train fault",
       "duration_seconds": 12185,
@@ -48825,6 +48849,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-15T16:14:47Z",
+  "updated_at": "2026-12-15T17:00:09Z",
   "version": 1
 }
