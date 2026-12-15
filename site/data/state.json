@@ -1,57 +1,77 @@
 {
   "active": {
-    "bakerloo:text:501e623b51316b3d": {
+    "district:text:6bd9b3a33c5e3004": {
+      "category": "train fault",
+      "first_seen": "2026-12-15T12:51:42Z",
+      "issue_key": "district:text:6bd9b3a33c5e3004",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Minor delays between Edgware Road and Wimbledon due to an earlier faulty train at Parsons Green. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
       "category": "other",
+      "duration_seconds": 73623,
       "first_seen": "2026-12-14T16:24:39Z",
       "issue_key": "bakerloo:text:501e623b51316b3d",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
       "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London buses, Lioness line, London Northwestern and Thameslink service via any reasonable route.",
+      "resolved_at": "2026-12-15T12:51:42Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:0ae427362e35e5d0": {
+    {
       "category": "other",
+      "duration_seconds": 48394,
       "first_seen": "2026-12-14T23:25:08Z",
       "issue_key": "district:text:0ae427362e35e5d0",
       "line_id": "district",
       "line_name": "District",
       "reason": "District Line: Severe delays between Earl's Court and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-15T12:51:42Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:64c9102f7333b3be": {
+    {
       "category": "other",
+      "duration_seconds": 51098,
       "first_seen": "2026-12-14T22:40:04Z",
       "issue_key": "mildmay:text:64c9102f7333b3be",
       "line_id": "mildmay",
       "line_name": "Mildmay",
       "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.",
+      "resolved_at": "2026-12-15T12:51:42Z",
       "severity": "Reduced Service",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:8484aa52bac430e1": {
+    {
       "category": "other",
+      "duration_seconds": 48394,
       "first_seen": "2026-12-14T23:25:08Z",
       "issue_key": "piccadilly:text:8484aa52bac430e1",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
       "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to the shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-15T12:51:42Z",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
-    "tram:text:d415fbadf5d16135": {
+    {
       "category": "other",
+      "duration_seconds": 51098,
       "first_seen": "2026-12-14T22:40:04Z",
       "issue_key": "tram:text:d415fbadf5d16135",
       "line_id": "tram",
       "line_name": "Tram",
       "reason": "London Tramlink: No service between Sandilands and Elmers End / Beckenham Junction for the rest of the day whilst emergency services respond to a road traffic collision. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-15T12:51:42Z",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 2704,
@@ -48773,6 +48793,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-14T23:25:08Z",
+  "updated_at": "2026-12-15T12:51:42Z",
   "version": 1
 }
