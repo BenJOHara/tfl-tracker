@@ -1,5 +1,25 @@
 {
   "active": {
+    "bakerloo:text:441236c7b38e407e": {
+      "category": "other",
+      "first_seen": "2026-12-16T17:03:56Z",
+      "issue_key": "bakerloo:text:441236c7b38e407e",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "central:text:6d0af7c9d44f714a": {
+      "category": "other",
+      "first_seen": "2026-12-16T17:03:56Z",
+      "issue_key": "central:text:6d0af7c9d44f714a",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "victoria:text:cb95ed5331c1f568": {
       "category": "points failure",
       "first_seen": "2026-12-16T07:42:49Z",
@@ -7,6 +27,16 @@
       "line_id": "victoria",
       "line_name": "Victoria",
       "reason": "Victoria Line: Minor delays due to an earlier points failure at Brixton.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "windrush:text:0250edbe643634b8": {
+      "category": "other",
+      "first_seen": "2026-12-16T17:03:56Z",
+      "issue_key": "windrush:text:0250edbe643634b8",
+      "line_id": "windrush",
+      "line_name": "Windrush",
+      "reason": "Windrush Line: Minor delays between Surrey Quays and New Cross due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     }
@@ -48901,6 +48931,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-16T07:42:49Z",
+  "updated_at": "2026-12-16T17:03:56Z",
   "version": 1
 }
