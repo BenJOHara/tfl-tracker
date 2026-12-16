@@ -1,37 +1,73 @@
 {
   "active": {
-    "bakerloo:text:545242e08607de42": {
+    "mildmay:text:81c166c510fc851e": {
       "category": "other",
+      "first_seen": "2026-12-16T06:09:00Z",
+      "issue_key": "mildmay:text:81c166c510fc851e",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Tuesday 15, Wednesday 16, Thursday 17 and Friday 18 December, until 0615 each morning, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush, and the 0651 Stratford to Richmond train starts at Acton Central.",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "suffragette:text:2afcb1c5be1ef249": {
+      "category": "other",
+      "first_seen": "2026-12-16T06:09:00Z",
+      "issue_key": "suffragette:text:2afcb1c5be1ef249",
+      "line_id": "suffragette",
+      "line_name": "Suffragette",
+      "reason": "SUFFRAGETTE LINE: Tuesday 15, Wednesday 16, Thursday 17 and Friday 18 December, the 0548 train from Barking Riverside to Gospel Oak and the 0624 train from Gospel Oak to Barking Riverside will not run",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "waterloo-city:text:0faebd0ea99ebd1b": {
+      "category": "other",
+      "first_seen": "2026-12-16T06:09:00Z",
+      "issue_key": "waterloo-city:text:0faebd0ea99ebd1b",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo and City Line: Service will resume at 06:00.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 47331,
       "first_seen": "2026-12-15T17:00:09Z",
       "issue_key": "bakerloo:text:545242e08607de42",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
       "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets being accepted on London Buses, Lioness line and Thameslink.",
+      "resolved_at": "2026-12-16T06:09:00Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "central:text:6d0af7c9d44f714a": {
+    {
       "category": "other",
+      "duration_seconds": 47331,
       "first_seen": "2026-12-15T17:00:09Z",
       "issue_key": "central:text:6d0af7c9d44f714a",
       "line_id": "central",
       "line_name": "Central",
       "reason": "Central Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-16T06:09:00Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:45a661aa9abc6dbe": {
+    {
       "category": "other",
+      "duration_seconds": 50053,
       "first_seen": "2026-12-15T16:14:47Z",
       "issue_key": "mildmay:text:45a661aa9abc6dbe",
       "line_id": "mildmay",
       "line_name": "Mildmay",
       "reason": "Mildmay Line: Severe delays due to a earlier faulty freight train at Stratford.",
+      "resolved_at": "2026-12-16T06:09:00Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 2722,
@@ -48849,6 +48885,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-15T17:00:09Z",
+  "updated_at": "2026-12-16T06:09:00Z",
   "version": 1
 }
