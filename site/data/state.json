@@ -1,37 +1,83 @@
 {
   "active": {
-    "bakerloo:text:cfe7197c751121e5": {
+    "central:text:6d0af7c9d44f714a": {
       "category": "other",
+      "first_seen": "2026-12-16T23:24:40Z",
+      "issue_key": "central:text:6d0af7c9d44f714a",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "elizabeth:text:08fd9ec3064220fd": {
+      "category": "other",
+      "first_seen": "2026-12-16T23:24:40Z",
+      "issue_key": "elizabeth:text:08fd9ec3064220fd",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "ELIZABETH LINE: Tuesday 15 and Wednesday 16 December, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1, please use the lift to the main entrance, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford, Reading and Slough",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "metropolitan:text:49ca7bf39d95bb61": {
+      "category": "other",
+      "first_seen": "2026-12-16T23:24:40Z",
+      "issue_key": "metropolitan:text:49ca7bf39d95bb61",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Watford and between Harrow-on-the-Hill and Uxbridge due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:64c9102f7333b3be": {
+      "category": "other",
+      "first_seen": "2026-12-16T23:24:40Z",
+      "issue_key": "mildmay:text:64c9102f7333b3be",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 18052,
       "first_seen": "2026-12-16T18:23:48Z",
       "issue_key": "bakerloo:text:cfe7197c751121e5",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
       "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line, London Northwestern and Thameslink services.",
+      "resolved_at": "2026-12-16T23:24:40Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "central:text:8f237d220e8d2c0d": {
+    {
       "category": "passenger incident",
+      "duration_seconds": 18052,
       "first_seen": "2026-12-16T18:23:48Z",
       "issue_key": "central:text:8f237d220e8d2c0d",
       "line_id": "central",
       "line_name": "Central",
       "reason": "Central Line: Severe delays due to an earlier customer incident at Barkingside. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia.",
+      "resolved_at": "2026-12-16T23:24:40Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "victoria:text:cb95ed5331c1f568": {
+    {
       "category": "points failure",
+      "duration_seconds": 56511,
       "first_seen": "2026-12-16T07:42:49Z",
       "issue_key": "victoria:text:cb95ed5331c1f568",
       "line_id": "victoria",
       "line_name": "Victoria",
       "reason": "Victoria Line: Minor delays due to an earlier points failure at Brixton.",
+      "resolved_at": "2026-12-16T23:24:40Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 4792,
@@ -48957,6 +49003,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-16T18:23:48Z",
+  "updated_at": "2026-12-16T23:24:40Z",
   "version": 1
 }
