@@ -20,14 +20,14 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "lioness:text:c6d45689c0310b40": {
-      "category": "signal failure",
-      "first_seen": "2026-12-17T13:38:35Z",
-      "issue_key": "lioness:text:c6d45689c0310b40",
-      "line_id": "lioness",
-      "line_name": "Lioness",
-      "reason": "Lioness Line: Minor delays due to an earlier signal failure at Kensal Green.",
-      "severity": "Minor Delays",
+    "elizabeth:text:7680e4c7437f79c6": {
+      "category": "person on track",
+      "first_seen": "2026-12-17T14:29:13Z",
+      "issue_key": "elizabeth:text:7680e4c7437f79c6",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Severe delays between Paddington and Heathrow Airport/Reading due to an earlier trespasser on the track at Hanwell. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground, Great Western Railway and South Western Railway.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "northern:text:782d09d7ff802ec8": {
@@ -42,6 +42,18 @@
     }
   },
   "history": [
+    {
+      "category": "signal failure",
+      "duration_seconds": 3038,
+      "first_seen": "2026-12-17T13:38:35Z",
+      "issue_key": "lioness:text:c6d45689c0310b40",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "Lioness Line: Minor delays due to an earlier signal failure at Kensal Green.",
+      "resolved_at": "2026-12-17T14:29:13Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 13261,
@@ -49399,6 +49411,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-17T13:38:35Z",
+  "updated_at": "2026-12-17T14:29:13Z",
   "version": 1
 }
