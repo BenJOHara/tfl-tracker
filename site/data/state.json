@@ -10,14 +10,24 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:64c9102f7333b3be": {
+    "lioness:text:af196368928a67db": {
       "category": "other",
-      "first_seen": "2026-12-17T22:30:33Z",
-      "issue_key": "mildmay:text:64c9102f7333b3be",
+      "first_seen": "2026-12-17T23:57:34Z",
+      "issue_key": "lioness:text:af196368928a67db",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "LIONESS LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:5c420379391f12a9": {
+      "category": "other",
+      "first_seen": "2026-12-17T23:57:34Z",
+      "issue_key": "mildmay:text:5c420379391f12a9",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.",
-      "severity": "Reduced Service",
+      "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, after 2345 each evening, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction, Northern line from Camden Town, or local bus routes 1, 24, 46 88 and 214 from Camden Road / Camden Town.",
+      "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
     "northern:text:782d09d7ff802ec8": {
@@ -32,6 +42,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 5221,
+      "first_seen": "2026-12-17T22:30:33Z",
+      "issue_key": "mildmay:text:64c9102f7333b3be",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.",
+      "resolved_at": "2026-12-17T23:57:34Z",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 7489,
@@ -49485,6 +49507,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-17T22:30:33Z",
+  "updated_at": "2026-12-17T23:57:34Z",
   "version": 1
 }
