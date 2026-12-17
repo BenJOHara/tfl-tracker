@@ -1,33 +1,33 @@
 {
   "active": {
-    "bakerloo:text:7c73740a023254a5": {
-      "category": "signal failure",
-      "first_seen": "2026-12-17T16:28:43Z",
-      "issue_key": "bakerloo:text:7c73740a023254a5",
+    "bakerloo:text:e119263c4b481e5d": {
+      "category": "other",
+      "first_seen": "2026-12-17T18:39:34Z",
+      "issue_key": "bakerloo:text:e119263c4b481e5d",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: Severe delays due to an earlier signal failure at Kensal Green and due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services.",
+      "reason": "Bakerloo Line: Severe delays due to due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services.",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "central:text:23c62521d4237097": {
+    "central:text:6d0af7c9d44f714a": {
       "category": "other",
-      "first_seen": "2026-12-17T10:08:10Z",
-      "issue_key": "central:text:23c62521d4237097",
+      "first_seen": "2026-12-17T18:39:34Z",
+      "issue_key": "central:text:6d0af7c9d44f714a",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "reason": "Central Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "elizabeth:text:a09461dd974ce2f6": {
-      "category": "person on track",
-      "first_seen": "2026-12-17T16:28:43Z",
-      "issue_key": "elizabeth:text:a09461dd974ce2f6",
+    "elizabeth:text:2e050db3ad1ac8ae": {
+      "category": "other",
+      "first_seen": "2026-12-17T18:39:34Z",
+      "issue_key": "elizabeth:text:2e050db3ad1ac8ae",
       "line_id": "elizabeth",
       "line_name": "Elizabeth line",
-      "reason": "Minor delays between Paddington and Heathrow Airport/Reading due to an earlier trespasser on the track at Hanwell.",
-      "severity": "Minor Delays",
+      "reason": "Severe delays between Whitechapel and Shenfield while we fix a faulty track at Forest Gate. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground, London Buses, Liberty line, C2C and Greater Anglia.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "northern:text:782d09d7ff802ec8": {
@@ -42,6 +42,42 @@
     }
   },
   "history": [
+    {
+      "category": "signal failure",
+      "duration_seconds": 7851,
+      "first_seen": "2026-12-17T16:28:43Z",
+      "issue_key": "bakerloo:text:7c73740a023254a5",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Severe delays due to an earlier signal failure at Kensal Green and due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services.",
+      "resolved_at": "2026-12-17T18:39:34Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 30684,
+      "first_seen": "2026-12-17T10:08:10Z",
+      "issue_key": "central:text:23c62521d4237097",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-17T18:39:34Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "person on track",
+      "duration_seconds": 7851,
+      "first_seen": "2026-12-17T16:28:43Z",
+      "issue_key": "elizabeth:text:a09461dd974ce2f6",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Minor delays between Paddington and Heathrow Airport/Reading due to an earlier trespasser on the track at Hanwell.",
+      "resolved_at": "2026-12-17T18:39:34Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "signal failure",
       "duration_seconds": 10208,
@@ -49435,6 +49471,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-17T16:28:43Z",
+  "updated_at": "2026-12-17T18:39:34Z",
   "version": 1
 }
