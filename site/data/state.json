@@ -1,37 +1,63 @@
 {
   "active": {
-    "central:text:2e7b9f91b0652a41": {
+    "central:text:23c62521d4237097": {
       "category": "other",
-      "first_seen": "2026-12-17T06:27:09Z",
-      "issue_key": "central:text:2e7b9f91b0652a41",
+      "first_seen": "2026-12-17T10:08:10Z",
+      "issue_key": "central:text:23c62521d4237097",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: Minor delays between Leytonstone and Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "northern:text:c7584a43d0726884": {
+    "northern:text:782d09d7ff802ec8": {
       "category": "points failure",
-      "first_seen": "2026-12-17T07:08:37Z",
-      "issue_key": "northern:text:c7584a43d0726884",
+      "first_seen": "2026-12-17T10:08:10Z",
+      "issue_key": "northern:text:782d09d7ff802ec8",
       "line_id": "northern",
       "line_name": "Northern",
-      "reason": "Northern Line: Severe delays from Camden Town to Battersea Power Station via Charring Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line. Tickets will be accepted on London Buses and Southeastern services via any reasonable route.",
-      "severity": "Severe Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "tram:text:c885aebe0819d4dd": {
-      "category": "other",
-      "first_seen": "2026-12-17T06:27:09Z",
-      "issue_key": "tram:text:c885aebe0819d4dd",
-      "line_id": "tram",
-      "line_name": "Tram",
-      "reason": "London Tramlink: Minor delays due to earlier technical issues.",
+      "reason": "Northern Line: Minor delays between Camden Town and Battersea Power Station via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 13261,
+      "first_seen": "2026-12-17T06:27:09Z",
+      "issue_key": "central:text:2e7b9f91b0652a41",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between Leytonstone and Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-17T10:08:10Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "points failure",
+      "duration_seconds": 10773,
+      "first_seen": "2026-12-17T07:08:37Z",
+      "issue_key": "northern:text:c7584a43d0726884",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Severe delays from Camden Town to Battersea Power Station via Charring Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line. Tickets will be accepted on London Buses and Southeastern services via any reasonable route.",
+      "resolved_at": "2026-12-17T10:08:10Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 13261,
+      "first_seen": "2026-12-17T06:27:09Z",
+      "issue_key": "tram:text:c885aebe0819d4dd",
+      "line_id": "tram",
+      "line_name": "Tram",
+      "reason": "London Tramlink: Minor delays due to earlier technical issues.",
+      "resolved_at": "2026-12-17T10:08:10Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 2488,
@@ -49353,6 +49379,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-17T07:08:37Z",
+  "updated_at": "2026-12-17T10:08:10Z",
   "version": 1
 }
