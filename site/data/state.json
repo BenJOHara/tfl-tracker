@@ -10,26 +10,6 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "central:text:6d0af7c9d44f714a": {
-      "category": "other",
-      "first_seen": "2026-12-17T18:39:34Z",
-      "issue_key": "central:text:6d0af7c9d44f714a",
-      "line_id": "central",
-      "line_name": "Central",
-      "reason": "Central Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "elizabeth:text:2e050db3ad1ac8ae": {
-      "category": "other",
-      "first_seen": "2026-12-17T18:39:34Z",
-      "issue_key": "elizabeth:text:2e050db3ad1ac8ae",
-      "line_id": "elizabeth",
-      "line_name": "Elizabeth line",
-      "reason": "Severe delays between Whitechapel and Shenfield while we fix a faulty track at Forest Gate. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground, London Buses, Liberty line, C2C and Greater Anglia.",
-      "severity": "Severe Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "northern:text:782d09d7ff802ec8": {
       "category": "points failure",
       "first_seen": "2026-12-17T10:08:10Z",
@@ -42,6 +22,30 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 7489,
+      "first_seen": "2026-12-17T18:39:34Z",
+      "issue_key": "central:text:6d0af7c9d44f714a",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-17T20:44:23Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 7489,
+      "first_seen": "2026-12-17T18:39:34Z",
+      "issue_key": "elizabeth:text:2e050db3ad1ac8ae",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Severe delays between Whitechapel and Shenfield while we fix a faulty track at Forest Gate. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground, London Buses, Liberty line, C2C and Greater Anglia.",
+      "resolved_at": "2026-12-17T20:44:23Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "signal failure",
       "duration_seconds": 7851,
@@ -49471,6 +49475,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-17T18:39:34Z",
+  "updated_at": "2026-12-17T20:44:23Z",
   "version": 1
 }
