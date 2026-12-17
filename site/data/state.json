@@ -1,5 +1,15 @@
 {
   "active": {
+    "bakerloo:text:a1ff736df7f1e2ce": {
+      "category": "signal failure",
+      "first_seen": "2026-12-17T13:38:35Z",
+      "issue_key": "bakerloo:text:a1ff736df7f1e2ce",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone due to an earlier signal failure at Kensal Green. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "central:text:23c62521d4237097": {
       "category": "other",
       "first_seen": "2026-12-17T10:08:10Z",
@@ -7,6 +17,16 @@
       "line_id": "central",
       "line_name": "Central",
       "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "lioness:text:c6d45689c0310b40": {
+      "category": "signal failure",
+      "first_seen": "2026-12-17T13:38:35Z",
+      "issue_key": "lioness:text:c6d45689c0310b40",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "Lioness Line: Minor delays due to an earlier signal failure at Kensal Green.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -49379,6 +49399,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-17T10:08:10Z",
+  "updated_at": "2026-12-17T13:38:35Z",
   "version": 1
 }
