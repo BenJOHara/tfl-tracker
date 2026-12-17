@@ -20,16 +20,6 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "lioness:text:af196368928a67db": {
-      "category": "other",
-      "first_seen": "2026-12-17T00:29:39Z",
-      "issue_key": "lioness:text:af196368928a67db",
-      "line_id": "lioness",
-      "line_name": "Lioness",
-      "reason": "LIONESS LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359",
-      "severity": "Reduced Service",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "mildmay:text:5c420379391f12a9": {
       "category": "other",
       "first_seen": "2026-12-17T00:29:39Z",
@@ -39,9 +29,31 @@
       "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, after 2345 each evening, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction, Northern line from Camden Town, or local bus routes 1, 24, 46 88 and 214 from Camden Road / Camden Town.",
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
+    },
+    "waterloo-city:text:0faebd0ea99ebd1b": {
+      "category": "other",
+      "first_seen": "2026-12-17T00:53:07Z",
+      "issue_key": "waterloo-city:text:0faebd0ea99ebd1b",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo and City Line: Service will resume at 06:00.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 1408,
+      "first_seen": "2026-12-17T00:29:39Z",
+      "issue_key": "lioness:text:af196368928a67db",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "LIONESS LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359",
+      "resolved_at": "2026-12-17T00:53:07Z",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 3899,
@@ -49039,6 +49051,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-17T00:29:39Z",
+  "updated_at": "2026-12-17T00:53:07Z",
   "version": 1
 }
