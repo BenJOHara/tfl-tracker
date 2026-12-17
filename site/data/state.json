@@ -10,6 +10,16 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
+    "mildmay:text:64c9102f7333b3be": {
+      "category": "other",
+      "first_seen": "2026-12-17T22:30:33Z",
+      "issue_key": "mildmay:text:64c9102f7333b3be",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "northern:text:782d09d7ff802ec8": {
       "category": "points failure",
       "first_seen": "2026-12-17T10:08:10Z",
@@ -49475,6 +49485,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-17T20:44:23Z",
+  "updated_at": "2026-12-17T22:30:33Z",
   "version": 1
 }
