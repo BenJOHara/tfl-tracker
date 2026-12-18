@@ -1,27 +1,41 @@
 {
   "active": {
-    "mildmay:text:81c166c510fc851e": {
+    "circle:text:bf9bb7504db7ea4d": {
       "category": "other",
+      "first_seen": "2026-12-18T07:14:34Z",
+      "issue_key": "circle:text:bf9bb7504db7ea4d",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 7675,
       "first_seen": "2026-12-18T05:06:39Z",
       "issue_key": "mildmay:text:81c166c510fc851e",
       "line_id": "mildmay",
       "line_name": "Mildmay",
       "reason": "MILDMAY LINE: Tuesday 15, Wednesday 16, Thursday 17 and Friday 18 December, until 0615 each morning, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush, and the 0651 Stratford to Richmond train starts at Acton Central.",
+      "resolved_at": "2026-12-18T07:14:34Z",
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "waterloo-city:text:0faebd0ea99ebd1b": {
+    {
       "category": "other",
+      "duration_seconds": 19994,
       "first_seen": "2026-12-18T01:41:20Z",
       "issue_key": "waterloo-city:text:0faebd0ea99ebd1b",
       "line_id": "waterloo-city",
       "line_name": "Waterloo & City",
       "reason": "Waterloo and City Line: Service will resume at 06:00.",
+      "resolved_at": "2026-12-18T07:14:34Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 12319,
@@ -49763,6 +49777,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-18T05:06:39Z",
+  "updated_at": "2026-12-18T07:14:34Z",
   "version": 1
 }
