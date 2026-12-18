@@ -1,5 +1,15 @@
 {
   "active": {
+    "bakerloo:text:441236c7b38e407e": {
+      "category": "other",
+      "first_seen": "2026-12-18T20:51:14Z",
+      "issue_key": "bakerloo:text:441236c7b38e407e",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "central:text:6d0af7c9d44f714a": {
       "category": "other",
       "first_seen": "2026-12-18T08:29:19Z",
@@ -10,28 +20,62 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "circle:text:d7523cd01fcdec1f": {
+    "circle:text:cbc14ee3fe8aadb4": {
       "category": "other",
+      "first_seen": "2026-12-18T20:51:14Z",
+      "issue_key": "circle:text:cbc14ee3fe8aadb4",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Minor delays between Hammersmith and Liverpool Street due to a track inspection at Aldgate. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "hammersmith-city:text:61052b933148c954": {
+      "category": "other",
+      "first_seen": "2026-12-18T20:51:14Z",
+      "issue_key": "hammersmith-city:text:61052b933148c954",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Minor delays between Hammersmith and Liverpool Street due to a track inspection at Aldgate. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "metropolitan:text:ebbdba1b5f754afa": {
+      "category": "other",
+      "first_seen": "2026-12-18T20:51:14Z",
+      "issue_key": "metropolitan:text:ebbdba1b5f754afa",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Aldgate due to a track inspection at Aldgate. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 3603,
       "first_seen": "2026-12-18T19:51:11Z",
       "issue_key": "circle:text:d7523cd01fcdec1f",
       "line_id": "circle",
       "line_name": "Circle",
       "reason": "Circle Line: Minor delays anti-clockwise due to the temporary unavailability of train operators. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-18T20:51:14Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:3504a23c0eae9457": {
+    {
       "category": "passenger incident",
+      "duration_seconds": 3603,
       "first_seen": "2026-12-18T19:51:11Z",
       "issue_key": "mildmay:text:3504a23c0eae9457",
       "line_id": "mildmay",
       "line_name": "Mildmay",
       "reason": "Mildmay Line: Severe delays between Willesden Junction and Clapham Junction while we deal with a customer incident at Imperial Wharf. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-18T20:51:14Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 16983,
@@ -49893,6 +49937,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-18T19:51:11Z",
+  "updated_at": "2026-12-18T20:51:14Z",
   "version": 1
 }
