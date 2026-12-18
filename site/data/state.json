@@ -20,18 +20,40 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:20afb7e77e7affac": {
+    "district:text:727131ccdffbc6ef": {
+      "category": "train fault",
+      "first_seen": "2026-12-18T16:44:37Z",
+      "issue_key": "district:text:727131ccdffbc6ef",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Severe delays between Earl's Court and Upminster eastbound only due to an earlier faulty train at Barons Court. GOOD SERVICE on the rest of the line. London Buses are accepting tickets via any reasonable route.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "metropolitan:text:c983f9a85cf01b1d": {
+      "category": "person on track",
+      "first_seen": "2026-12-18T16:44:37Z",
+      "issue_key": "metropolitan:text:c983f9a85cf01b1d",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with trespassers on the track at Eastcote. GOOD SERVICE on the rest of the line.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
       "category": "other",
+      "duration_seconds": 5282,
       "first_seen": "2026-12-18T15:16:35Z",
       "issue_key": "piccadilly:text:20afb7e77e7affac",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
       "reason": "Piccadilly Line: Minor delays between Hammersmith and Cockfosters eastbound only due to an earlier track inspection at King's Cross St Pancras. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-18T16:44:37Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 4781,
@@ -49845,6 +49867,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-18T15:16:35Z",
+  "updated_at": "2026-12-18T16:44:37Z",
   "version": 1
 }
