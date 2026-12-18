@@ -20,28 +20,42 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:57925a2ef9e26722": {
+    "piccadilly:text:20afb7e77e7affac": {
       "category": "other",
+      "first_seen": "2026-12-18T15:16:35Z",
+      "issue_key": "piccadilly:text:20afb7e77e7affac",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: Minor delays between Hammersmith and Cockfosters eastbound only due to an earlier track inspection at King's Cross St Pancras. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 4781,
       "first_seen": "2026-12-18T13:56:54Z",
       "issue_key": "jubilee:text:57925a2ef9e26722",
       "line_id": "jubilee",
       "line_name": "Jubilee",
       "reason": "Jubilee Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-18T15:16:35Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:3cbe19a4607669e8": {
+    {
       "category": "other",
+      "duration_seconds": 4781,
       "first_seen": "2026-12-18T13:56:54Z",
       "issue_key": "piccadilly:text:3cbe19a4607669e8",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
       "reason": "Piccadilly Line: Severe delays between Hammersmith and Cockfosters eastbound only while we conduct a track inspection at King's Cross St Pancras. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-18T15:16:35Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 19655,
@@ -49831,6 +49845,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-18T13:56:54Z",
+  "updated_at": "2026-12-18T15:16:35Z",
   "version": 1
 }
