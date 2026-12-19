@@ -20,16 +20,6 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "circle:text:bf9bb7504db7ea4d": {
-      "category": "other",
-      "first_seen": "2026-12-19T14:22:14Z",
-      "issue_key": "circle:text:bf9bb7504db7ea4d",
-      "line_id": "circle",
-      "line_name": "Circle",
-      "reason": "Circle Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "district:text:1da7536874c723ad": {
       "category": "other",
       "first_seen": "2026-12-19T17:28:49Z",
@@ -40,13 +30,13 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:572e687ac8abdf65": {
-      "category": "signal failure",
-      "first_seen": "2026-12-19T17:28:49Z",
-      "issue_key": "metropolitan:text:572e687ac8abdf65",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham due to an earlier signalling failure. After the 16:48 departure from Amersham, the next southbound train will be at 17:48. GOOD SERVICE on the rest of the line.",
+    "hammersmith-city:text:004129bf5e441754": {
+      "category": "other",
+      "first_seen": "2026-12-19T18:38:52Z",
+      "issue_key": "hammersmith-city:text:004129bf5e441754",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -60,13 +50,13 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "victoria:text:3b5df9cd68a65a4a": {
+    "victoria:text:b6c94e1c0f85fdc5": {
       "category": "police incident",
-      "first_seen": "2026-12-19T17:28:49Z",
-      "issue_key": "victoria:text:3b5df9cd68a65a4a",
+      "first_seen": "2026-12-19T18:38:52Z",
+      "issue_key": "victoria:text:b6c94e1c0f85fdc5",
       "line_id": "victoria",
       "line_name": "Victoria",
-      "reason": "Victoria Line: Severe delays on the entire line due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route.",
+      "reason": "Victoria Line: Severe delays due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route.",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -82,6 +72,42 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 15398,
+      "first_seen": "2026-12-19T14:22:14Z",
+      "issue_key": "circle:text:bf9bb7504db7ea4d",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-19T18:38:52Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "signal failure",
+      "duration_seconds": 4203,
+      "first_seen": "2026-12-19T17:28:49Z",
+      "issue_key": "metropolitan:text:572e687ac8abdf65",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham due to an earlier signalling failure. After the 16:48 departure from Amersham, the next southbound train will be at 17:48. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-19T18:38:52Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "police incident",
+      "duration_seconds": 4203,
+      "first_seen": "2026-12-19T17:28:49Z",
+      "issue_key": "victoria:text:3b5df9cd68a65a4a",
+      "line_id": "victoria",
+      "line_name": "Victoria",
+      "reason": "Victoria Line: Severe delays on the entire line due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route.",
+      "resolved_at": "2026-12-19T18:38:52Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 28943,
@@ -50399,6 +50425,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-19T17:28:49Z",
+  "updated_at": "2026-12-19T18:38:52Z",
   "version": 1
 }
