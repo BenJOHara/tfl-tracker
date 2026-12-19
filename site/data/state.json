@@ -1,32 +1,22 @@
 {
   "active": {
-    "central:text:9ce96fe768fa36b6": {
+    "central:text:23c62521d4237097": {
       "category": "other",
-      "first_seen": "2026-12-19T08:13:09Z",
-      "issue_key": "central:text:9ce96fe768fa36b6",
+      "first_seen": "2026-12-19T09:26:26Z",
+      "issue_key": "central:text:23c62521d4237097",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: Minor delays between White City and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:2efd6248e76e92cb": {
+    "district:text:09852af0b67eb5d0": {
       "category": "other",
-      "first_seen": "2026-12-19T08:13:09Z",
-      "issue_key": "district:text:2efd6248e76e92cb",
+      "first_seen": "2026-12-19T09:26:26Z",
+      "issue_key": "district:text:09852af0b67eb5d0",
       "line_id": "district",
       "line_name": "District",
-      "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. GOOD SERVICE on the rest of the line.",
-      "severity": "Severe Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "metropolitan:text:def816b8be50d096": {
-      "category": "signal failure",
-      "first_seen": "2026-12-19T08:13:09Z",
-      "issue_key": "metropolitan:text:def816b8be50d096",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays between Moor Park and Watford while we fix a signalling failure. GOOD SERVICE on the rest of the line.",
+      "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -37,16 +27,6 @@
       "line_id": "mildmay",
       "line_name": "Mildmay",
       "reason": "Mildmay Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "piccadilly:text:ceb13a94926ef5e0": {
-      "category": "other",
-      "first_seen": "2026-12-19T08:13:09Z",
-      "issue_key": "piccadilly:text:ceb13a94926ef5e0",
-      "line_id": "piccadilly",
-      "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: Minor delays between Acton Town and Rayners Lane due to the unavailability of depot staff. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -62,6 +42,54 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 4397,
+      "first_seen": "2026-12-19T08:13:09Z",
+      "issue_key": "central:text:9ce96fe768fa36b6",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between White City and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-19T09:26:26Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 4397,
+      "first_seen": "2026-12-19T08:13:09Z",
+      "issue_key": "district:text:2efd6248e76e92cb",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-19T09:26:26Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "signal failure",
+      "duration_seconds": 4397,
+      "first_seen": "2026-12-19T08:13:09Z",
+      "issue_key": "metropolitan:text:def816b8be50d096",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Watford while we fix a signalling failure. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-19T09:26:26Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 4397,
+      "first_seen": "2026-12-19T08:13:09Z",
+      "issue_key": "piccadilly:text:ceb13a94926ef5e0",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: Minor delays between Acton Town and Rayners Lane due to the unavailability of depot staff. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-19T09:26:26Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 4829,
@@ -50271,6 +50299,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-19T08:13:09Z",
+  "updated_at": "2026-12-19T09:26:26Z",
   "version": 1
 }
