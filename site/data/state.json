@@ -10,6 +10,16 @@
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
+    "central:text:f1f16bfcba97f5ca": {
+      "category": "person on track",
+      "first_seen": "2026-12-19T02:20:50Z",
+      "issue_key": "central:text:f1f16bfcba97f5ca",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between White City and Ealing Broadway while we deal with a trespasser on the track in the East Acton area. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "circle:text:a1099579f6415e8f": {
       "category": "other",
       "first_seen": "2026-12-19T01:30:33Z",
@@ -50135,6 +50145,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-19T01:30:33Z",
+  "updated_at": "2026-12-19T02:20:50Z",
   "version": 1
 }
