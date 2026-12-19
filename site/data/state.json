@@ -1,5 +1,15 @@
 {
   "active": {
+    "bakerloo:text:61fb3066b10adec9": {
+      "category": "passenger incident",
+      "first_seen": "2026-12-19T12:58:12Z",
+      "issue_key": "bakerloo:text:61fb3066b10adec9",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to an earlier customer incident. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "central:text:23c62521d4237097": {
       "category": "other",
       "first_seen": "2026-12-19T09:26:26Z",
@@ -10,14 +20,14 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:09852af0b67eb5d0": {
+    "district:text:2efd6248e76e92cb": {
       "category": "other",
-      "first_seen": "2026-12-19T09:26:26Z",
-      "issue_key": "district:text:09852af0b67eb5d0",
+      "first_seen": "2026-12-19T12:58:12Z",
+      "issue_key": "district:text:2efd6248e76e92cb",
       "line_id": "district",
       "line_name": "District",
-      "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
+      "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "mildmay:text:d9b8bc10f9853ea1": {
@@ -42,6 +52,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 12706,
+      "first_seen": "2026-12-19T09:26:26Z",
+      "issue_key": "district:text:09852af0b67eb5d0",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses. MINOR DELAYS between Turnham Green and Ealing Broadway. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-19T12:58:12Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 4397,
@@ -50299,6 +50321,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-19T09:26:26Z",
+  "updated_at": "2026-12-19T12:58:12Z",
   "version": 1
 }
