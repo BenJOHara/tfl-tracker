@@ -1,13 +1,13 @@
 {
   "active": {
-    "bakerloo:text:0cc8a4a0aad81e51": {
+    "bakerloo:text:cda62f5f32c5a132": {
       "category": "other",
-      "first_seen": "2026-12-19T14:22:14Z",
-      "issue_key": "bakerloo:text:0cc8a4a0aad81e51",
+      "first_seen": "2026-12-19T15:05:18Z",
+      "issue_key": "bakerloo:text:cda62f5f32c5a132",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route.",
-      "severity": "Severe Delays",
+      "reason": "Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "central:text:23c62521d4237097": {
@@ -62,6 +62,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 2584,
+      "first_seen": "2026-12-19T14:22:14Z",
+      "issue_key": "bakerloo:text:0cc8a4a0aad81e51",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route.",
+      "resolved_at": "2026-12-19T15:05:18Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "passenger incident",
       "duration_seconds": 5042,
@@ -50343,6 +50355,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-19T14:22:14Z",
+  "updated_at": "2026-12-19T15:05:18Z",
   "version": 1
 }
