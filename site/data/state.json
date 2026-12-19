@@ -20,13 +20,13 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:1da7536874c723ad": {
+    "district:text:21847bd8090231be": {
       "category": "other",
-      "first_seen": "2026-12-19T21:45:18Z",
-      "issue_key": "district:text:1da7536874c723ad",
+      "first_seen": "2026-12-19T23:17:24Z",
+      "issue_key": "district:text:21847bd8090231be",
       "line_id": "district",
       "line_name": "District",
-      "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line.",
+      "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellation. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line.",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -40,14 +40,24 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:9a08ab1409ec3ba1": {
+    "mildmay:text:addfc1db53f90481": {
       "category": "signal failure",
-      "first_seen": "2026-12-19T20:26:47Z",
-      "issue_key": "mildmay:text:9a08ab1409ec3ba1",
+      "first_seen": "2026-12-19T23:17:24Z",
+      "issue_key": "mildmay:text:addfc1db53f90481",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: No service between Stratford and Camden Road while we fix a signal failure at Canonbury. SEVERE DELAYS on the rest of the line due to train cancellations.",
-      "severity": "Part Suspended",
+      "reason": "Mildmay Line: Minor delays due to an earlier signal failure at Canonbury and due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "piccadilly:text:2e2f91451e474ab6": {
+      "category": "other",
+      "first_seen": "2026-12-19T23:17:24Z",
+      "issue_key": "piccadilly:text:2e2f91451e474ab6",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to unavailability of depot staff. Tickets are being accepted on London Buses.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "victoria:text:b6c94e1c0f85fdc5": {
@@ -69,9 +79,43 @@
       "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
+    },
+    "windrush:text:34d401fafcae5c94": {
+      "category": "signal failure",
+      "first_seen": "2026-12-19T23:17:24Z",
+      "issue_key": "windrush:text:34d401fafcae5c94",
+      "line_id": "windrush",
+      "line_name": "Windrush",
+      "reason": "Windrush Line: Severe delays between Surrey Quays and Clapham Junction while we fix a signal failure at Denmark Hill. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 5526,
+      "first_seen": "2026-12-19T21:45:18Z",
+      "issue_key": "district:text:1da7536874c723ad",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-19T23:17:24Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "signal failure",
+      "duration_seconds": 10237,
+      "first_seen": "2026-12-19T20:26:47Z",
+      "issue_key": "mildmay:text:9a08ab1409ec3ba1",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: No service between Stratford and Camden Road while we fix a signal failure at Canonbury. SEVERE DELAYS on the rest of the line due to train cancellations.",
+      "resolved_at": "2026-12-19T23:17:24Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 4711,
@@ -50473,6 +50517,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-19T21:45:18Z",
+  "updated_at": "2026-12-19T23:17:24Z",
   "version": 1
 }
