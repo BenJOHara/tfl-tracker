@@ -1,157 +1,227 @@
 {
   "active": {
-    "bakerloo:text:975c88cf69561d0c": {
+    "central:text:301af5ca6d3957ee": {
       "category": "other",
+      "first_seen": "2026-12-19T06:52:40Z",
+      "issue_key": "central:text:301af5ca6d3957ee",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between Leytonstone and Epping due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "district:text:e77622fed53b05e2": {
+      "category": "other",
+      "first_seen": "2026-12-19T06:52:40Z",
+      "issue_key": "district:text:e77622fed53b05e2",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Minor delays between Turnham Green and Ealing Broadway westbound only due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "northern:text:119a9f7ad250a495": {
+      "category": "points failure",
+      "first_seen": "2026-12-19T06:52:40Z",
+      "issue_key": "northern:text:119a9f7ad250a495",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Severe delays between Edgware and Golders Green while we fix a points failure at Edgware. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "waterloo-city:text:dcb07d3deedf28c8": {
+      "category": "other",
+      "first_seen": "2026-12-19T06:52:40Z",
+      "issue_key": "waterloo-city:text:dcb07d3deedf28c8",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "bakerloo:text:975c88cf69561d0c",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
       "reason": "Bakerloo Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "central:text:f1f16bfcba97f5ca": {
+    {
       "category": "person on track",
+      "duration_seconds": 16310,
       "first_seen": "2026-12-19T02:20:50Z",
       "issue_key": "central:text:f1f16bfcba97f5ca",
       "line_id": "central",
       "line_name": "Central",
       "reason": "Central Line: Minor delays between White City and Ealing Broadway while we deal with a trespasser on the track in the East Acton area. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "circle:text:a1099579f6415e8f": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "circle:text:a1099579f6415e8f",
       "line_id": "circle",
       "line_name": "Circle",
       "reason": "Circle Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:468f4f04f34d8411": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "district:text:468f4f04f34d8411",
       "line_id": "district",
       "line_name": "District",
       "reason": "District Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "dlr:text:fb244db083a3f0ff": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "dlr:text:fb244db083a3f0ff",
       "line_id": "dlr",
       "line_name": "DLR",
       "reason": "Docklands Light Railway: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "elizabeth:text:85644759b2256fee": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "elizabeth:text:85644759b2256fee",
       "line_id": "elizabeth",
       "line_name": "Elizabeth line",
       "reason": "Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "hammersmith-city:text:b560078b35a5fd17": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "hammersmith-city:text:b560078b35a5fd17",
       "line_id": "hammersmith-city",
       "line_name": "Hammersmith & City",
       "reason": "Hammersmith and City Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "liberty:text:19134079f5c98ab7": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "liberty:text:19134079f5c98ab7",
       "line_id": "liberty",
       "line_name": "Liberty",
       "reason": "Liberty Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "lioness:text:edb0d527df87ed16": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "lioness:text:edb0d527df87ed16",
       "line_id": "lioness",
       "line_name": "Lioness",
       "reason": "Lioness Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:4b366f757f8f5a28": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "metropolitan:text:4b366f757f8f5a28",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
       "reason": "Metropolitan Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:43f3ca710bb3792b": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "mildmay:text:43f3ca710bb3792b",
       "line_id": "mildmay",
       "line_name": "Mildmay",
       "reason": "Mildmay Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "suffragette:text:774000467a2b26d3": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "suffragette:text:774000467a2b26d3",
       "line_id": "suffragette",
       "line_name": "Suffragette",
       "reason": "Suffragette Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "tram:text:ab9d7a64f14b787b": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "tram:text:ab9d7a64f14b787b",
       "line_id": "tram",
       "line_name": "Tram",
       "reason": "London Tramlink: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "waterloo-city:text:1bbcac27f282d0db": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "waterloo-city:text:1bbcac27f282d0db",
       "line_id": "waterloo-city",
       "line_name": "Waterloo & City",
       "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "weaver:text:f2dc8c00c6757e13": {
+    {
       "category": "other",
+      "duration_seconds": 19327,
       "first_seen": "2026-12-19T01:30:33Z",
       "issue_key": "weaver:text:f2dc8c00c6757e13",
       "line_id": "weaver",
       "line_name": "Weaver",
       "reason": "Weaver Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-19T06:52:40Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 8203,
@@ -50145,6 +50215,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-19T02:20:50Z",
+  "updated_at": "2026-12-19T06:52:40Z",
   "version": 1
 }
