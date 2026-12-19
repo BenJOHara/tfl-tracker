@@ -1,13 +1,13 @@
 {
   "active": {
-    "bakerloo:text:61fb3066b10adec9": {
-      "category": "passenger incident",
-      "first_seen": "2026-12-19T12:58:12Z",
-      "issue_key": "bakerloo:text:61fb3066b10adec9",
+    "bakerloo:text:0cc8a4a0aad81e51": {
+      "category": "other",
+      "first_seen": "2026-12-19T14:22:14Z",
+      "issue_key": "bakerloo:text:0cc8a4a0aad81e51",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to an earlier customer incident. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route.",
-      "severity": "Part Suspended",
+      "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "central:text:23c62521d4237097": {
@@ -17,6 +17,16 @@
       "line_id": "central",
       "line_name": "Central",
       "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "circle:text:bf9bb7504db7ea4d": {
+      "category": "other",
+      "first_seen": "2026-12-19T14:22:14Z",
+      "issue_key": "circle:text:bf9bb7504db7ea4d",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -52,6 +62,18 @@
     }
   },
   "history": [
+    {
+      "category": "passenger incident",
+      "duration_seconds": 5042,
+      "first_seen": "2026-12-19T12:58:12Z",
+      "issue_key": "bakerloo:text:61fb3066b10adec9",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line due to an earlier customer incident. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route.",
+      "resolved_at": "2026-12-19T14:22:14Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 12706,
@@ -50321,6 +50343,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-19T12:58:12Z",
+  "updated_at": "2026-12-19T14:22:14Z",
   "version": 1
 }
