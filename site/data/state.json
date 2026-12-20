@@ -1,12 +1,12 @@
 {
   "active": {
-    "district:text:dabfab7321a7614e": {
+    "district:text:46fb733aa615d251": {
       "category": "other",
-      "first_seen": "2026-12-20T10:57:07Z",
-      "issue_key": "district:text:dabfab7321a7614e",
+      "first_seen": "2026-12-20T16:14:07Z",
+      "issue_key": "district:text:46fb733aa615d251",
       "line_id": "district",
       "line_name": "District",
-      "reason": "District Line: Minor delays between Earl's Court and Kensington (Olympia) due to a train being damaged by vandalism. GOOD SERVICE on the rest of the line.",
+      "reason": "District Line: Minor delays between Earl's Court and Kensington (Olympia) due to train cancellations . GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -32,6 +32,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 19020,
+      "first_seen": "2026-12-20T10:57:07Z",
+      "issue_key": "district:text:dabfab7321a7614e",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Minor delays between Earl's Court and Kensington (Olympia) due to a train being damaged by vandalism. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-20T16:14:07Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "train fault",
       "duration_seconds": 9982,
@@ -50781,6 +50793,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-20T16:04:18Z",
+  "updated_at": "2026-12-20T16:14:07Z",
   "version": 1
 }
