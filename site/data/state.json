@@ -10,6 +10,16 @@
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
+    "metropolitan:text:da5557e9fc477ea0": {
+      "category": "other",
+      "first_seen": "2026-12-20T23:24:58Z",
+      "issue_key": "metropolitan:text:da5557e9fc477ea0",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham due to train cancellations. The next southbound departure will be 23:48. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "waterloo-city:text:dcb07d3deedf28c8": {
       "category": "other",
       "first_seen": "2026-12-20T05:19:28Z",
@@ -50807,6 +50817,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-20T19:57:59Z",
+  "updated_at": "2026-12-20T23:24:58Z",
   "version": 1
 }
