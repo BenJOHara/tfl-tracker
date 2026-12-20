@@ -30,14 +30,14 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "victoria:text:b6c94e1c0f85fdc5": {
+    "victoria:text:2bb14c9e84ccb692": {
       "category": "police incident",
-      "first_seen": "2026-12-19T18:38:52Z",
-      "issue_key": "victoria:text:b6c94e1c0f85fdc5",
+      "first_seen": "2026-12-20T00:50:26Z",
+      "issue_key": "victoria:text:2bb14c9e84ccb692",
       "line_id": "victoria",
       "line_name": "Victoria",
-      "reason": "Victoria Line: Severe delays due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route.",
-      "severity": "Severe Delays",
+      "reason": "Victoria Line: Minor delays due to an earlier police investigation.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "waterloo-city:text:dcb07d3deedf28c8": {
@@ -52,6 +52,18 @@
     }
   },
   "history": [
+    {
+      "category": "police incident",
+      "duration_seconds": 22294,
+      "first_seen": "2026-12-19T18:38:52Z",
+      "issue_key": "victoria:text:b6c94e1c0f85fdc5",
+      "line_id": "victoria",
+      "line_name": "Victoria",
+      "reason": "Victoria Line: Severe delays due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route.",
+      "resolved_at": "2026-12-20T00:50:26Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 32701,
@@ -50525,6 +50537,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-20T00:10:19Z",
+  "updated_at": "2026-12-20T00:50:26Z",
   "version": 1
 }
