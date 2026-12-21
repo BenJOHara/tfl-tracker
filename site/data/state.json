@@ -9,19 +9,21 @@
       "reason": "Central Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
-    },
-    "circle:text:bf9bb7504db7ea4d": {
+    }
+  },
+  "history": [
+    {
       "category": "other",
+      "duration_seconds": 8408,
       "first_seen": "2026-12-21T17:03:51Z",
       "issue_key": "circle:text:bf9bb7504db7ea4d",
       "line_id": "circle",
       "line_name": "Circle",
       "reason": "Circle Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-21T19:23:59Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 26907,
@@ -51107,6 +51109,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-21T17:03:51Z",
+  "updated_at": "2026-12-21T19:23:59Z",
   "version": 1
 }
