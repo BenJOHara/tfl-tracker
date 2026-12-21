@@ -1,17 +1,29 @@
 {
   "active": {
-    "central:text:6d0af7c9d44f714a": {
+    "weaver:text:d23a9bee31383e1e": {
       "category": "other",
+      "first_seen": "2026-12-21T23:34:45Z",
+      "issue_key": "weaver:text:d23a9bee31383e1e",
+      "line_id": "weaver",
+      "line_name": "Weaver",
+      "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 23454,
       "first_seen": "2026-12-21T17:03:51Z",
       "issue_key": "central:text:6d0af7c9d44f714a",
       "line_id": "central",
       "line_name": "Central",
       "reason": "Central Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-21T23:34:45Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 8408,
@@ -51109,6 +51121,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-21T19:23:59Z",
+  "updated_at": "2026-12-21T23:34:45Z",
   "version": 1
 }
