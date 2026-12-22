@@ -1,27 +1,41 @@
 {
   "active": {
-    "circle:text:a1099579f6415e8f": {
+    "windrush:text:67edbbbf61515be9": {
       "category": "other",
+      "first_seen": "2026-12-22T07:55:48Z",
+      "issue_key": "windrush:text:67edbbbf61515be9",
+      "line_id": "windrush",
+      "line_name": "Windrush",
+      "reason": "Windrush Line: Minor delays between Highbury & Islington and New Cross / New Cross Gate / Clapham Junction due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 22573,
       "first_seen": "2026-12-22T01:39:35Z",
       "issue_key": "circle:text:a1099579f6415e8f",
       "line_id": "circle",
       "line_name": "Circle",
       "reason": "Circle Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-22T07:55:48Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "waterloo-city:text:f1aea1ab3097cdd1": {
+    {
       "category": "other",
+      "duration_seconds": 22573,
       "first_seen": "2026-12-22T01:39:35Z",
       "issue_key": "waterloo-city:text:f1aea1ab3097cdd1",
       "line_id": "waterloo-city",
       "line_name": "Waterloo & City",
       "reason": "Waterloo and City Line: Service will resume later this morning.",
+      "resolved_at": "2026-12-22T07:55:48Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 9413,
@@ -51359,6 +51373,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-22T04:16:28Z",
+  "updated_at": "2026-12-22T07:55:48Z",
   "version": 1
 }
