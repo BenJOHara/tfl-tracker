@@ -10,18 +10,50 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "elizabeth:text:b58525624aee24db": {
+    "metropolitan:text:d0b5a32d81d0ef14": {
       "category": "person on track",
+      "first_seen": "2026-12-22T23:27:05Z",
+      "issue_key": "metropolitan:text:d0b5a32d81d0ef14",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with a trespasser on the track at Eastcote. GOOD SERVICE on the rest of the line.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "piccadilly:text:ae14e5ad0f725f03": {
+      "category": "person on track",
+      "first_seen": "2026-12-22T23:27:05Z",
+      "issue_key": "piccadilly:text:ae14e5ad0f725f03",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: No service between South Harrow and Uxbridge while we deal with a trespasser on the track at Eastcote. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "weaver:text:d23a9bee31383e1e": {
+      "category": "other",
+      "first_seen": "2026-12-22T23:27:05Z",
+      "issue_key": "weaver:text:d23a9bee31383e1e",
+      "line_id": "weaver",
+      "line_name": "Weaver",
+      "reason": "WEAVER LINE: Monday 21 and Tuesday 22 December, after 2245 each evening, no service between Hackney Downs and Chingford. Last through trains operate at 2231 from Liverpool Street and at 2253 from Chingford. Replacement bus service L3 operates between Hackney Downs and Chingford via Clapton, St James Street, Walthamstow Central, Wood Street and Highams Park. The last three northbound buses operate from Liverpool Street at 0014 0044 and 0114 and also call at Bethnal Green, Cambridge Heath and London Fields (Mare Street)",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "person on track",
+      "duration_seconds": 9183,
       "first_seen": "2026-12-22T20:54:02Z",
       "issue_key": "elizabeth:text:b58525624aee24db",
       "line_id": "elizabeth",
       "line_name": "Elizabeth line",
       "reason": "Severe delays between Paddington and Reading / Heathrow Airport and MINOR DELAYS on the rest of the line due to an earlier trespasser on the track at West Ealing. Tickets are being accepted on London Underground, London Buses, Great Western Railway, South Western Railway and Chiltern Railway's.",
+      "resolved_at": "2026-12-22T23:27:05Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 18352,
@@ -51515,6 +51547,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-22T20:54:02Z",
+  "updated_at": "2026-12-22T23:27:05Z",
   "version": 1
 }
