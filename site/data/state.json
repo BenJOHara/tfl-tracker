@@ -1,27 +1,51 @@
 {
   "active": {
-    "central:text:6d0af7c9d44f714a": {
-      "category": "other",
-      "first_seen": "2026-12-22T15:48:10Z",
-      "issue_key": "central:text:6d0af7c9d44f714a",
+    "central:text:903e182325ca0a86": {
+      "category": "person on track",
+      "first_seen": "2026-12-22T20:54:02Z",
+      "issue_key": "central:text:903e182325ca0a86",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
+      "reason": "Central Line: Severe delays due to an earlier trespasser on the track at Leytonstone. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "elizabeth:text:2c18f355c88b7809": {
+    "elizabeth:text:b58525624aee24db": {
       "category": "person on track",
-      "first_seen": "2026-12-22T18:18:33Z",
-      "issue_key": "elizabeth:text:2c18f355c88b7809",
+      "first_seen": "2026-12-22T20:54:02Z",
+      "issue_key": "elizabeth:text:b58525624aee24db",
       "line_id": "elizabeth",
       "line_name": "Elizabeth line",
-      "reason": "Severe delays between Abbey Wood and Reading / Heathrow terminals and MINOR DELAYS between Whitechapel and Shenfield due to an earlier trespasser on the track at West Ealing. Tickets are being accepted on London Underground, DLR, London Buses, Great Western Railway, South Western Railway, Chiltern Railway's, Southeastern and Thameslink. Please use the Piccadilly line to travel between Heathrow Airport and Central London.",
+      "reason": "Severe delays between Paddington and Reading / Heathrow Airport and MINOR DELAYS on the rest of the line due to an earlier trespasser on the track at West Ealing. Tickets are being accepted on London Underground, London Buses, Great Western Railway, South Western Railway and Chiltern Railway's.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 18352,
+      "first_seen": "2026-12-22T15:48:10Z",
+      "issue_key": "central:text:6d0af7c9d44f714a",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-22T20:54:02Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "person on track",
+      "duration_seconds": 9329,
+      "first_seen": "2026-12-22T18:18:33Z",
+      "issue_key": "elizabeth:text:2c18f355c88b7809",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Severe delays between Abbey Wood and Reading / Heathrow terminals and MINOR DELAYS between Whitechapel and Shenfield due to an earlier trespasser on the track at West Ealing. Tickets are being accepted on London Underground, DLR, London Buses, Great Western Railway, South Western Railway, Chiltern Railway's, Southeastern and Thameslink. Please use the Piccadilly line to travel between Heathrow Airport and Central London.",
+      "resolved_at": "2026-12-22T20:54:02Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "train fault",
       "duration_seconds": 9023,
@@ -51491,6 +51515,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-22T18:18:33Z",
+  "updated_at": "2026-12-22T20:54:02Z",
   "version": 1
 }
