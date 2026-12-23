@@ -1,5 +1,16 @@
 {
-  "active": {},
+  "active": {
+    "dlr:text:3f4d4c4c6b620f43": {
+      "category": "points failure",
+      "first_seen": "2026-12-23T10:45:12Z",
+      "issue_key": "dlr:text:3f4d4c4c6b620f43",
+      "line_id": "dlr",
+      "line_name": "DLR",
+      "reason": "Docklands Light Railway: Minor delays between Bank/Tower Gateway and Canary Wharf/Poplar while we fix a points failure at Bank. GOOD SERVICE on other DLR routes.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
   "history": [
     {
       "category": "other",
@@ -51818,6 +51829,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-23T06:38:18Z",
+  "updated_at": "2026-12-23T10:45:12Z",
   "version": 1
 }
