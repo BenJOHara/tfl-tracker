@@ -1,17 +1,29 @@
 {
   "active": {
-    "dlr:text:3f4d4c4c6b620f43": {
-      "category": "points failure",
-      "first_seen": "2026-12-23T10:45:12Z",
-      "issue_key": "dlr:text:3f4d4c4c6b620f43",
-      "line_id": "dlr",
-      "line_name": "DLR",
-      "reason": "Docklands Light Railway: Minor delays between Bank/Tower Gateway and Canary Wharf/Poplar while we fix a points failure at Bank. GOOD SERVICE on other DLR routes.",
+    "hammersmith-city:text:004129bf5e441754": {
+      "category": "other",
+      "first_seen": "2026-12-23T14:16:46Z",
+      "issue_key": "hammersmith-city:text:004129bf5e441754",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "points failure",
+      "duration_seconds": 12694,
+      "first_seen": "2026-12-23T10:45:12Z",
+      "issue_key": "dlr:text:3f4d4c4c6b620f43",
+      "line_id": "dlr",
+      "line_name": "DLR",
+      "reason": "Docklands Light Railway: Minor delays between Bank/Tower Gateway and Canary Wharf/Poplar while we fix a points failure at Bank. GOOD SERVICE on other DLR routes.",
+      "resolved_at": "2026-12-23T14:16:46Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 19208,
@@ -51829,6 +51841,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-23T10:45:12Z",
+  "updated_at": "2026-12-23T14:16:46Z",
   "version": 1
 }
