@@ -1,22 +1,12 @@
 {
   "active": {
-    "circle:text:8538223d8dcbf711": {
+    "central:text:cb15ff2732aae5a4": {
       "category": "other",
-      "first_seen": "2026-12-23T15:09:02Z",
-      "issue_key": "circle:text:8538223d8dcbf711",
-      "line_id": "circle",
-      "line_name": "Circle",
-      "reason": "Circle Line: Minor delays while we fix a signal systems failure at Neasden.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "hammersmith-city:text:65e8017901e8af12": {
-      "category": "other",
-      "first_seen": "2026-12-23T15:09:02Z",
-      "issue_key": "hammersmith-city:text:65e8017901e8af12",
-      "line_id": "hammersmith-city",
-      "line_name": "Hammersmith & City",
-      "reason": "Hammersmith and City Line: Minor delays while we fix a signal systems failure at Neasden.",
+      "first_seen": "2026-12-23T17:36:35Z",
+      "issue_key": "central:text:cb15ff2732aae5a4",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and West Ruislip / Ealing Broadway and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -32,6 +22,30 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 8853,
+      "first_seen": "2026-12-23T15:09:02Z",
+      "issue_key": "circle:text:8538223d8dcbf711",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Minor delays while we fix a signal systems failure at Neasden.",
+      "resolved_at": "2026-12-23T17:36:35Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 8853,
+      "first_seen": "2026-12-23T15:09:02Z",
+      "issue_key": "hammersmith-city:text:65e8017901e8af12",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Minor delays while we fix a signal systems failure at Neasden.",
+      "resolved_at": "2026-12-23T17:36:35Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 3136,
@@ -51873,6 +51887,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-23T15:09:02Z",
+  "updated_at": "2026-12-23T17:36:35Z",
   "version": 1
 }
