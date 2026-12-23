@@ -10,24 +10,34 @@
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:d0b5a32d81d0ef14": {
+    "metropolitan:text:287a293aa2ca3b64": {
       "category": "person on track",
-      "first_seen": "2026-12-22T23:27:05Z",
-      "issue_key": "metropolitan:text:d0b5a32d81d0ef14",
+      "first_seen": "2026-12-23T00:49:29Z",
+      "issue_key": "metropolitan:text:287a293aa2ca3b64",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with a trespasser on the track at Eastcote. GOOD SERVICE on the rest of the line.",
-      "severity": "Part Suspended",
+      "reason": "Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge due to an earlier trespasser on the track at Rayners Lane. MINOR DELAYS on the rest of the line. Tickets are being accepted on London Buses.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:ae14e5ad0f725f03": {
+    "piccadilly:text:13e15df18e7d9bf1": {
       "category": "person on track",
-      "first_seen": "2026-12-22T23:27:05Z",
-      "issue_key": "piccadilly:text:ae14e5ad0f725f03",
+      "first_seen": "2026-12-23T00:49:29Z",
+      "issue_key": "piccadilly:text:13e15df18e7d9bf1",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: No service between South Harrow and Uxbridge while we deal with a trespasser on the track at Eastcote. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line.",
-      "severity": "Part Suspended",
+      "reason": "Piccadilly Line: Severe delays between Rayners Lane and Acton Town eastbound only due to an earlier trespasser on the track at Rayners Lane. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "waterloo-city:text:0faebd0ea99ebd1b": {
+      "category": "other",
+      "first_seen": "2026-12-23T00:49:29Z",
+      "issue_key": "waterloo-city:text:0faebd0ea99ebd1b",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo and City Line: Service will resume at 06:00.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "weaver:text:d23a9bee31383e1e": {
@@ -42,6 +52,30 @@
     }
   },
   "history": [
+    {
+      "category": "person on track",
+      "duration_seconds": 4944,
+      "first_seen": "2026-12-22T23:27:05Z",
+      "issue_key": "metropolitan:text:d0b5a32d81d0ef14",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with a trespasser on the track at Eastcote. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-23T00:49:29Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "person on track",
+      "duration_seconds": 4944,
+      "first_seen": "2026-12-22T23:27:05Z",
+      "issue_key": "piccadilly:text:ae14e5ad0f725f03",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: No service between South Harrow and Uxbridge while we deal with a trespasser on the track at Eastcote. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-23T00:49:29Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "person on track",
       "duration_seconds": 9183,
@@ -51547,6 +51581,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-22T23:27:05Z",
+  "updated_at": "2026-12-23T00:49:29Z",
   "version": 1
 }
