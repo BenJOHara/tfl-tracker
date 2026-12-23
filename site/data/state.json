@@ -9,19 +9,21 @@
       "reason": "Central Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
-    },
-    "metropolitan:text:83d023945cc3a72a": {
+    }
+  },
+  "history": [
+    {
       "category": "other",
+      "duration_seconds": 8010,
       "first_seen": "2026-12-23T20:00:11Z",
       "issue_key": "metropolitan:text:83d023945cc3a72a",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
       "reason": "Metropolitan Line: Severe delays due to an earlier signal systems failure at Neasden. Tickets are being accepted on London Buses, Thameslink, Lioness line, Chiltern Railway's, and London Northwestern Railway services.",
+      "resolved_at": "2026-12-23T22:13:41Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 8616,
@@ -51911,6 +51913,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-23T20:00:11Z",
+  "updated_at": "2026-12-23T22:13:41Z",
   "version": 1
 }
