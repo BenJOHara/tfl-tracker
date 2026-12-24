@@ -1,23 +1,13 @@
 {
   "active": {
-    "central:text:23c62521d4237097": {
+    "central:text:6d0af7c9d44f714a": {
       "category": "other",
-      "first_seen": "2026-12-24T13:01:10Z",
-      "issue_key": "central:text:23c62521d4237097",
+      "first_seen": "2026-12-24T19:28:56Z",
+      "issue_key": "central:text:6d0af7c9d44f714a",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "reason": "Central Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "circle:text:29bc7336e1d91b41": {
-      "category": "other",
-      "first_seen": "2026-12-24T16:43:26Z",
-      "issue_key": "circle:text:29bc7336e1d91b41",
-      "line_id": "circle",
-      "line_name": "Circle",
-      "reason": "Circle Line: Severe delays due to an obstruction on the track at Gloucester Road.",
-      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "district:text:31053257d767b494": {
@@ -30,24 +20,14 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:6aebf8f4f0fb767e": {
+    "jubilee:text:3170bd083eb26454": {
       "category": "other",
-      "first_seen": "2026-12-24T16:43:26Z",
-      "issue_key": "district:text:6aebf8f4f0fb767e",
-      "line_id": "district",
-      "line_name": "District",
-      "reason": "District Line: No service between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. SEVERE DELAYS between Earl's Court and Barking eastbound only due to an obstruction on the track at Gloucester Road. GOOD SERVICE on the rest of the line.",
-      "severity": "Severe Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "jubilee:text:20560a17dacd32b7": {
-      "category": "other",
-      "first_seen": "2026-12-24T16:43:26Z",
-      "issue_key": "jubilee:text:20560a17dacd32b7",
+      "first_seen": "2026-12-24T19:28:56Z",
+      "issue_key": "jubilee:text:3170bd083eb26454",
       "line_id": "jubilee",
       "line_name": "Jubilee",
-      "reason": "Jubilee Line: No service between Green Park and Stratford and SERVE DELAYS on the rest of the line while we fix faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink services via any reasonable route.",
-      "severity": "Part Suspended",
+      "reason": "Jubilee Line: Severe delays due to earlier faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "mildmay:text:dd441d1b806e7fdb": {
@@ -69,29 +49,81 @@
       "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 23266,
+      "first_seen": "2026-12-24T13:01:10Z",
+      "issue_key": "central:text:23c62521d4237097",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-24T19:28:56Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
     },
-    "tram:text:609f4e39d5a4aba4": {
+    {
+      "category": "other",
+      "duration_seconds": 9930,
+      "first_seen": "2026-12-24T16:43:26Z",
+      "issue_key": "circle:text:29bc7336e1d91b41",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Severe delays due to an obstruction on the track at Gloucester Road.",
+      "resolved_at": "2026-12-24T19:28:56Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9930,
+      "first_seen": "2026-12-24T16:43:26Z",
+      "issue_key": "district:text:6aebf8f4f0fb767e",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: No service between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. SEVERE DELAYS between Earl's Court and Barking eastbound only due to an obstruction on the track at Gloucester Road. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-24T19:28:56Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9930,
+      "first_seen": "2026-12-24T16:43:26Z",
+      "issue_key": "jubilee:text:20560a17dacd32b7",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: No service between Green Park and Stratford and SERVE DELAYS on the rest of the line while we fix faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink services via any reasonable route.",
+      "resolved_at": "2026-12-24T19:28:56Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
       "category": "passenger incident",
+      "duration_seconds": 9930,
       "first_seen": "2026-12-24T16:43:26Z",
       "issue_key": "tram:text:609f4e39d5a4aba4",
       "line_id": "tram",
       "line_name": "Tram",
       "reason": "London Tramlink: Minor delays due to an earlier customer incident at George Street.",
+      "resolved_at": "2026-12-24T19:28:56Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "waterloo-city:text:6511742a29edc6f0": {
+    {
       "category": "other",
+      "duration_seconds": 23266,
       "first_seen": "2026-12-24T13:01:10Z",
       "issue_key": "waterloo-city:text:6511742a29edc6f0",
       "line_id": "waterloo-city",
       "line_name": "Waterloo & City",
       "reason": "Waterloo and City Line: Severe delays due to a signal system failure. Tickets are being accepted on London Buses.",
+      "resolved_at": "2026-12-24T19:28:56Z",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 6362,
@@ -52377,6 +52409,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-24T16:43:26Z",
+  "updated_at": "2026-12-24T19:28:56Z",
   "version": 1
 }
