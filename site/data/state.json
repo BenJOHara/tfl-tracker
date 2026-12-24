@@ -20,13 +20,23 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:7728441e4010d6f3": {
+    "mildmay:text:38bbbe34df39b0fe": {
       "category": "other",
-      "first_seen": "2026-12-24T13:01:10Z",
-      "issue_key": "mildmay:text:7728441e4010d6f3",
+      "first_seen": "2026-12-24T14:57:24Z",
+      "issue_key": "mildmay:text:38bbbe34df39b0fe",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: No service between Richmond and Willesden Junction and SEVERE DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes.",
+      "reason": "Mildmay Line: No service between Willesden Junction and Richmond and SEVERE DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes.",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "northern:text:55179cc07c28988f": {
+      "category": "other",
+      "first_seen": "2026-12-24T14:57:24Z",
+      "issue_key": "northern:text:55179cc07c28988f",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: No service between Tooting Broadway and Morden while we deal with a track fire at Morden. Tickets are being accepted by London Buses and London Trams. MINOR DELAYS on the rest of the line.",
       "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -52,6 +62,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 6974,
+      "first_seen": "2026-12-24T13:01:10Z",
+      "issue_key": "mildmay:text:7728441e4010d6f3",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: No service between Richmond and Willesden Junction and SEVERE DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes.",
+      "resolved_at": "2026-12-24T14:57:24Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "train fault",
       "duration_seconds": 13022,
@@ -52301,6 +52323,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-24T13:01:10Z",
+  "updated_at": "2026-12-24T14:57:24Z",
   "version": 1
 }
