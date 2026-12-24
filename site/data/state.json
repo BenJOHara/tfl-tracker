@@ -1,47 +1,95 @@
 {
   "active": {
-    "district:text:146489d05b619fa7": {
+    "district:text:31053257d767b494": {
       "category": "other",
+      "first_seen": "2026-12-24T07:19:51Z",
+      "issue_key": "district:text:31053257d767b494",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:d9b8bc10f9853ea1": {
+      "category": "other",
+      "first_seen": "2026-12-24T07:19:51Z",
+      "issue_key": "mildmay:text:d9b8bc10f9853ea1",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "piccadilly:text:0fd6f6d4520aa921": {
+      "category": "other",
+      "first_seen": "2026-12-24T07:19:51Z",
+      "issue_key": "piccadilly:text:0fd6f6d4520aa921",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "waterloo-city:text:6bb123baf913291e": {
+      "category": "other",
+      "first_seen": "2026-12-24T07:19:51Z",
+      "issue_key": "waterloo-city:text:6bb123baf913291e",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 4975,
       "first_seen": "2026-12-24T05:56:56Z",
       "issue_key": "district:text:146489d05b619fa7",
       "line_id": "district",
       "line_name": "District",
       "reason": "DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington Olympia.",
+      "resolved_at": "2026-12-24T07:19:51Z",
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:fbfd72f136df92cc": {
+    {
       "category": "other",
+      "duration_seconds": 4975,
       "first_seen": "2026-12-24T05:56:56Z",
       "issue_key": "metropolitan:text:fbfd72f136df92cc",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
       "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-24T07:19:51Z",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:002204ebe67320af": {
+    {
       "category": "other",
+      "duration_seconds": 4975,
       "first_seen": "2026-12-24T05:56:56Z",
       "issue_key": "piccadilly:text:002204ebe67320af",
       "line_id": "piccadilly",
       "line_name": "Piccadilly",
       "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services instead.",
+      "resolved_at": "2026-12-24T07:19:51Z",
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "waterloo-city:text:0faebd0ea99ebd1b": {
+    {
       "category": "other",
+      "duration_seconds": 22986,
       "first_seen": "2026-12-24T00:56:45Z",
       "issue_key": "waterloo-city:text:0faebd0ea99ebd1b",
       "line_id": "waterloo-city",
       "line_name": "Waterloo & City",
       "reason": "Waterloo and City Line: Service will resume at 06:00.",
+      "resolved_at": "2026-12-24T07:19:51Z",
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 11762,
@@ -52195,6 +52243,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-24T05:56:56Z",
+  "updated_at": "2026-12-24T07:19:51Z",
   "version": 1
 }
