@@ -1,5 +1,15 @@
 {
   "active": {
+    "central:text:fca62b1af71d2c77": {
+      "category": "train fault",
+      "first_seen": "2026-12-24T09:24:08Z",
+      "issue_key": "central:text:fca62b1af71d2c77",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip due to an earlier faulty train at Bethnal Green. Tickets are being accepted on London Buses, Elizabeth Line and Chiltern services. GOOD SERVICE on the rest of the line.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "district:text:31053257d767b494": {
       "category": "other",
       "first_seen": "2026-12-24T07:19:51Z",
@@ -10,13 +20,13 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:d9b8bc10f9853ea1": {
+    "mildmay:text:38bbbe34df39b0fe": {
       "category": "other",
-      "first_seen": "2026-12-24T07:19:51Z",
-      "issue_key": "mildmay:text:d9b8bc10f9853ea1",
+      "first_seen": "2026-12-24T09:24:08Z",
+      "issue_key": "mildmay:text:38bbbe34df39b0fe",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: Minor delays due to train cancellations.",
+      "reason": "Mildmay Line: No service between Willesden Junction and Richmond and MINOR DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -42,6 +52,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 7457,
+      "first_seen": "2026-12-24T07:19:51Z",
+      "issue_key": "mildmay:text:d9b8bc10f9853ea1",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-24T09:24:08Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 4975,
@@ -52243,6 +52265,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-24T07:19:51Z",
+  "updated_at": "2026-12-24T09:24:08Z",
   "version": 1
 }
