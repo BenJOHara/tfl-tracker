@@ -20,14 +20,14 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:3170bd083eb26454": {
+    "jubilee:text:02323dd87c09862c": {
       "category": "other",
-      "first_seen": "2026-12-24T19:28:56Z",
-      "issue_key": "jubilee:text:3170bd083eb26454",
+      "first_seen": "2026-12-24T20:34:44Z",
+      "issue_key": "jubilee:text:02323dd87c09862c",
       "line_id": "jubilee",
       "line_name": "Jubilee",
-      "reason": "Jubilee Line: Severe delays due to earlier faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route.",
-      "severity": "Severe Delays",
+      "reason": "Jubilee Line: No service between London Bridge and Canary Wharf and SEVERE DELAYS on the rest of the line while we fix faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route.",
+      "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
     "mildmay:text:dd441d1b806e7fdb": {
@@ -52,6 +52,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 3948,
+      "first_seen": "2026-12-24T19:28:56Z",
+      "issue_key": "jubilee:text:3170bd083eb26454",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Severe delays due to earlier faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route.",
+      "resolved_at": "2026-12-24T20:34:44Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 23266,
@@ -52409,6 +52421,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-24T19:28:56Z",
+  "updated_at": "2026-12-24T20:34:44Z",
   "version": 1
 }
