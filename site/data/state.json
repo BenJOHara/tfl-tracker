@@ -1,13 +1,13 @@
 {
   "active": {
-    "central:text:fca62b1af71d2c77": {
-      "category": "train fault",
-      "first_seen": "2026-12-24T09:24:08Z",
-      "issue_key": "central:text:fca62b1af71d2c77",
+    "central:text:23c62521d4237097": {
+      "category": "other",
+      "first_seen": "2026-12-24T13:01:10Z",
+      "issue_key": "central:text:23c62521d4237097",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip due to an earlier faulty train at Bethnal Green. Tickets are being accepted on London Buses, Elizabeth Line and Chiltern services. GOOD SERVICE on the rest of the line.",
-      "severity": "Severe Delays",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "district:text:31053257d767b494": {
@@ -20,14 +20,14 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:38bbbe34df39b0fe": {
+    "mildmay:text:7728441e4010d6f3": {
       "category": "other",
-      "first_seen": "2026-12-24T09:24:08Z",
-      "issue_key": "mildmay:text:38bbbe34df39b0fe",
+      "first_seen": "2026-12-24T13:01:10Z",
+      "issue_key": "mildmay:text:7728441e4010d6f3",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: No service between Willesden Junction and Richmond and MINOR DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes.",
-      "severity": "Minor Delays",
+      "reason": "Mildmay Line: No service between Richmond and Willesden Junction and SEVERE DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes.",
+      "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
     "piccadilly:text:0fd6f6d4520aa921": {
@@ -40,18 +40,54 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "waterloo-city:text:6bb123baf913291e": {
+    "waterloo-city:text:6511742a29edc6f0": {
       "category": "other",
-      "first_seen": "2026-12-24T07:19:51Z",
-      "issue_key": "waterloo-city:text:6bb123baf913291e",
+      "first_seen": "2026-12-24T13:01:10Z",
+      "issue_key": "waterloo-city:text:6511742a29edc6f0",
       "line_id": "waterloo-city",
       "line_name": "Waterloo & City",
-      "reason": "Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses.",
+      "reason": "Waterloo and City Line: Severe delays due to a signal system failure. Tickets are being accepted on London Buses.",
       "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "train fault",
+      "duration_seconds": 13022,
+      "first_seen": "2026-12-24T09:24:08Z",
+      "issue_key": "central:text:fca62b1af71d2c77",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip due to an earlier faulty train at Bethnal Green. Tickets are being accepted on London Buses, Elizabeth Line and Chiltern services. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-24T13:01:10Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 13022,
+      "first_seen": "2026-12-24T09:24:08Z",
+      "issue_key": "mildmay:text:38bbbe34df39b0fe",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: No service between Willesden Junction and Richmond and MINOR DELAYS on the rest of the line due to train cancellations. London Underground is accepting tickets via reasonable routes.",
+      "resolved_at": "2026-12-24T13:01:10Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 20479,
+      "first_seen": "2026-12-24T07:19:51Z",
+      "issue_key": "waterloo-city:text:6bb123baf913291e",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses.",
+      "resolved_at": "2026-12-24T13:01:10Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 7457,
@@ -52265,6 +52301,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-24T09:24:08Z",
+  "updated_at": "2026-12-24T13:01:10Z",
   "version": 1
 }
