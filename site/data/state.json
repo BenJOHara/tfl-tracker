@@ -20,24 +20,34 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:3170bd083eb26454": {
+    "liberty:text:8b5772e352d4b9f3": {
       "category": "other",
-      "first_seen": "2026-12-24T21:35:50Z",
-      "issue_key": "jubilee:text:3170bd083eb26454",
-      "line_id": "jubilee",
-      "line_name": "Jubilee",
-      "reason": "Jubilee Line: Severe delays due to earlier faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route.",
-      "severity": "Severe Delays",
+      "first_seen": "2026-12-24T23:44:47Z",
+      "issue_key": "liberty:text:8b5772e352d4b9f3",
+      "line_id": "liberty",
+      "line_name": "Liberty",
+      "reason": "Liberty Line: Service closed. Service will resume after 07:00 on 27 December.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
-    "mildmay:text:dd441d1b806e7fdb": {
+    "lioness:text:f543ac586f229573": {
       "category": "other",
-      "first_seen": "2026-12-24T16:43:26Z",
-      "issue_key": "mildmay:text:dd441d1b806e7fdb",
+      "first_seen": "2026-12-24T23:44:47Z",
+      "issue_key": "lioness:text:f543ac586f229573",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "Lioness Line: Service closed. Service will resume after 07:00 on 27 December.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:767cd9216c2a1ec9": {
+      "category": "other",
+      "first_seen": "2026-12-24T23:44:47Z",
+      "issue_key": "mildmay:text:767cd9216c2a1ec9",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: Severe delays due to train cancellations. London Underground is accepting tickets via reasonable routes.",
-      "severity": "Severe Delays",
+      "reason": "Mildmay Line: Service closed. Service will resume between Shepherd's Bush and Clapham Junction and between Willesden Junction and Stratford after 07:00 on 26 December.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "piccadilly:text:0fd6f6d4520aa921": {
@@ -49,9 +59,63 @@
       "reason": "PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
+    },
+    "suffragette:text:fd8ad222d38b336b": {
+      "category": "other",
+      "first_seen": "2026-12-24T23:44:47Z",
+      "issue_key": "suffragette:text:fd8ad222d38b336b",
+      "line_id": "suffragette",
+      "line_name": "Suffragette",
+      "reason": "Suffragette Line: Service closed. Service will resume after 07:00 on 27 December.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "weaver:text:d88652d948f77827": {
+      "category": "other",
+      "first_seen": "2026-12-24T23:44:47Z",
+      "issue_key": "weaver:text:d88652d948f77827",
+      "line_id": "weaver",
+      "line_name": "Weaver",
+      "reason": "Weaver Line: Service closed. Service will resume after 07:00 on 27 December.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "windrush:text:649d25240bd0581a": {
+      "category": "other",
+      "first_seen": "2026-12-24T23:44:47Z",
+      "issue_key": "windrush:text:649d25240bd0581a",
+      "line_id": "windrush",
+      "line_name": "Windrush",
+      "reason": "Windrush Line: Service closed. Service will resume between Highbury & Islington and Surrey Quays and between Surrey Quays and West Croydon after 07:00 on 26 December.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 7737,
+      "first_seen": "2026-12-24T21:35:50Z",
+      "issue_key": "jubilee:text:3170bd083eb26454",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Severe delays due to earlier faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route.",
+      "resolved_at": "2026-12-24T23:44:47Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 25281,
+      "first_seen": "2026-12-24T16:43:26Z",
+      "issue_key": "mildmay:text:dd441d1b806e7fdb",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Severe delays due to train cancellations. London Underground is accepting tickets via reasonable routes.",
+      "resolved_at": "2026-12-24T23:44:47Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 3666,
@@ -52433,6 +52497,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-24T21:35:50Z",
+  "updated_at": "2026-12-24T23:44:47Z",
   "version": 1
 }
