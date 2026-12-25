@@ -10,26 +10,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "bakerloo:text:bc52a65598429869": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "bakerloo:text:bc52a65598429869",
-      "line_id": "bakerloo",
-      "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "central:text:84c249465fe6b907": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "central:text:84c249465fe6b907",
-      "line_id": "central",
-      "line_name": "Central",
-      "reason": "Central Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "central:text:85857dffe2a3828b": {
       "category": "other",
       "first_seen": "2026-12-25T01:51:43Z",
@@ -50,16 +30,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "circle:text:b731d6a43875ca8e": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "circle:text:b731d6a43875ca8e",
-      "line_id": "circle",
-      "line_name": "Circle",
-      "reason": "Circle Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "district:text:85857dffe2a3828b": {
       "category": "other",
       "first_seen": "2026-12-25T01:51:43Z",
@@ -68,16 +38,6 @@
       "line_name": "District",
       "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
       "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "district:text:da9049d41a2ff00e": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "district:text:da9049d41a2ff00e",
-      "line_id": "district",
-      "line_name": "District",
-      "reason": "District Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "dlr:text:5ddf4a256a1239b8": {
@@ -90,16 +50,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "dlr:text:b1b43961a08053e0": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "dlr:text:b1b43961a08053e0",
-      "line_id": "dlr",
-      "line_name": "DLR",
-      "reason": "Docklands Light Railway: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "elizabeth:text:6a456cb456424d57": {
       "category": "other",
       "first_seen": "2026-12-25T01:51:43Z",
@@ -108,26 +58,6 @@
       "line_name": "Elizabeth line",
       "reason": "ELIZABETH LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service throughout the network. Services resume on Sunday 27 December to a revised Sunday timetable.",
       "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "elizabeth:text:c08ba0a2dcc06a4a": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "elizabeth:text:c08ba0a2dcc06a4a",
-      "line_id": "elizabeth",
-      "line_name": "Elizabeth line",
-      "reason": "Service closed. Service will resume after 07:00 on 27 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "hammersmith-city:text:60135d719c6755be": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "hammersmith-city:text:60135d719c6755be",
-      "line_id": "hammersmith-city",
-      "line_name": "Hammersmith & City",
-      "reason": "Hammersmith and City Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "hammersmith-city:text:85857dffe2a3828b": {
@@ -150,16 +80,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:e6fff158ae66b63d": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "jubilee:text:e6fff158ae66b63d",
-      "line_id": "jubilee",
-      "line_name": "Jubilee",
-      "reason": "Jubilee Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "liberty:text:7690c779cbcd7b6b": {
       "category": "other",
       "first_seen": "2026-12-25T01:51:43Z",
@@ -168,16 +88,6 @@
       "line_name": "Liberty",
       "reason": "LIBERTY LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable.",
       "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "liberty:text:8b5772e352d4b9f3": {
-      "category": "other",
-      "first_seen": "2026-12-24T23:44:47Z",
-      "issue_key": "liberty:text:8b5772e352d4b9f3",
-      "line_id": "liberty",
-      "line_name": "Liberty",
-      "reason": "Liberty Line: Service closed. Service will resume after 07:00 on 27 December.",
-      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "lioness:text:37e05a95b4dba3d2": {
@@ -190,26 +100,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "lioness:text:f543ac586f229573": {
-      "category": "other",
-      "first_seen": "2026-12-24T23:44:47Z",
-      "issue_key": "lioness:text:f543ac586f229573",
-      "line_id": "lioness",
-      "line_name": "Lioness",
-      "reason": "Lioness Line: Service closed. Service will resume after 07:00 on 27 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "metropolitan:text:74df95721b4654af": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "metropolitan:text:74df95721b4654af",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "metropolitan:text:85857dffe2a3828b": {
       "category": "other",
       "first_seen": "2026-12-25T01:51:43Z",
@@ -218,16 +108,6 @@
       "line_name": "Metropolitan",
       "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
       "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "mildmay:text:21f63240bc99450b": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "mildmay:text:21f63240bc99450b",
-      "line_id": "mildmay",
-      "line_name": "Mildmay",
-      "reason": "Mildmay Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "mildmay:text:ba97b6afec57d1d2": {
@@ -250,26 +130,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "northern:text:dc1474cb410039ad": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "northern:text:dc1474cb410039ad",
-      "line_id": "northern",
-      "line_name": "Northern",
-      "reason": "Northern Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "piccadilly:text:2cd9f3e2dd8cd888": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "piccadilly:text:2cd9f3e2dd8cd888",
-      "line_id": "piccadilly",
-      "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "piccadilly:text:85857dffe2a3828b": {
       "category": "other",
       "first_seen": "2026-12-25T01:51:43Z",
@@ -290,16 +150,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "suffragette:text:fd8ad222d38b336b": {
-      "category": "other",
-      "first_seen": "2026-12-24T23:44:47Z",
-      "issue_key": "suffragette:text:fd8ad222d38b336b",
-      "line_id": "suffragette",
-      "line_name": "Suffragette",
-      "reason": "Suffragette Line: Service closed. Service will resume after 07:00 on 27 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "tram:text:4f93e14b4ff7ac7c": {
       "category": "other",
       "first_seen": "2026-12-25T01:51:43Z",
@@ -308,16 +158,6 @@
       "line_name": "Tram",
       "reason": "LONDON TRAMS: Christmas Day, 25 December, no service throughout the network. Services resume on Boxing Day morning to a revised Sunday timetable.",
       "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "tram:text:dad11f5c4845eccf": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "tram:text:dad11f5c4845eccf",
-      "line_id": "tram",
-      "line_name": "Tram",
-      "reason": "London Tramlink: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "victoria:text:85857dffe2a3828b": {
@@ -330,16 +170,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "victoria:text:b93c1256bb9b4464": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "victoria:text:b93c1256bb9b4464",
-      "line_id": "victoria",
-      "line_name": "Victoria",
-      "reason": "Victoria Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "waterloo-city:text:85857dffe2a3828b": {
       "category": "other",
       "first_seen": "2026-12-25T01:51:43Z",
@@ -350,16 +180,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "waterloo-city:text:d107278ae5a1edf7": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "waterloo-city:text:d107278ae5a1edf7",
-      "line_id": "waterloo-city",
-      "line_name": "Waterloo & City",
-      "reason": "Waterloo and City Line: Service closed.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "weaver:text:456b638b83fac10d": {
       "category": "other",
       "first_seen": "2026-12-25T01:51:43Z",
@@ -368,26 +188,6 @@
       "line_name": "Weaver",
       "reason": "WEAVER LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable.",
       "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "weaver:text:d88652d948f77827": {
-      "category": "other",
-      "first_seen": "2026-12-24T23:44:47Z",
-      "issue_key": "weaver:text:d88652d948f77827",
-      "line_id": "weaver",
-      "line_name": "Weaver",
-      "reason": "Weaver Line: Service closed. Service will resume after 07:00 on 27 December.",
-      "severity": "Service Closed",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "windrush:text:d744b8dea8216de2": {
-      "category": "other",
-      "first_seen": "2026-12-25T00:42:56Z",
-      "issue_key": "windrush:text:d744b8dea8216de2",
-      "line_id": "windrush",
-      "line_name": "Windrush",
-      "reason": "Windrush Line: Service closed. Service will resume after 07:00 on 26 December.",
-      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "windrush:text:ea02ec95b024e68e": {
@@ -402,6 +202,246 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "bakerloo:text:bc52a65598429869",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "central:text:84c249465fe6b907",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "circle:text:b731d6a43875ca8e",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "district:text:da9049d41a2ff00e",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "dlr:text:b1b43961a08053e0",
+      "line_id": "dlr",
+      "line_name": "DLR",
+      "reason": "Docklands Light Railway: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "elizabeth:text:c08ba0a2dcc06a4a",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Service closed. Service will resume after 07:00 on 27 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "hammersmith-city:text:60135d719c6755be",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "jubilee:text:e6fff158ae66b63d",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 13356,
+      "first_seen": "2026-12-24T23:44:47Z",
+      "issue_key": "liberty:text:8b5772e352d4b9f3",
+      "line_id": "liberty",
+      "line_name": "Liberty",
+      "reason": "Liberty Line: Service closed. Service will resume after 07:00 on 27 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 13356,
+      "first_seen": "2026-12-24T23:44:47Z",
+      "issue_key": "lioness:text:f543ac586f229573",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "Lioness Line: Service closed. Service will resume after 07:00 on 27 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "metropolitan:text:74df95721b4654af",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "mildmay:text:21f63240bc99450b",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "northern:text:dc1474cb410039ad",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "piccadilly:text:2cd9f3e2dd8cd888",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 13356,
+      "first_seen": "2026-12-24T23:44:47Z",
+      "issue_key": "suffragette:text:fd8ad222d38b336b",
+      "line_id": "suffragette",
+      "line_name": "Suffragette",
+      "reason": "Suffragette Line: Service closed. Service will resume after 07:00 on 27 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "tram:text:dad11f5c4845eccf",
+      "line_id": "tram",
+      "line_name": "Tram",
+      "reason": "London Tramlink: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "victoria:text:b93c1256bb9b4464",
+      "line_id": "victoria",
+      "line_name": "Victoria",
+      "reason": "Victoria Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "waterloo-city:text:d107278ae5a1edf7",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo and City Line: Service closed.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 13356,
+      "first_seen": "2026-12-24T23:44:47Z",
+      "issue_key": "weaver:text:d88652d948f77827",
+      "line_id": "weaver",
+      "line_name": "Weaver",
+      "reason": "Weaver Line: Service closed. Service will resume after 07:00 on 27 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 9867,
+      "first_seen": "2026-12-25T00:42:56Z",
+      "issue_key": "windrush:text:d744b8dea8216de2",
+      "line_id": "windrush",
+      "line_name": "Windrush",
+      "reason": "Windrush Line: Service closed. Service will resume after 07:00 on 26 December.",
+      "resolved_at": "2026-12-25T03:27:23Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 66712,
@@ -52867,6 +52907,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-25T01:51:43Z",
+  "updated_at": "2026-12-25T03:27:23Z",
   "version": 1
 }
