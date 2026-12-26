@@ -1,15 +1,5 @@
 {
   "active": {
-    "bakerloo:text:550c8d6249b5189e": {
-      "category": "planned engineering",
-      "first_seen": "2026-12-26T07:16:54Z",
-      "issue_key": "bakerloo:text:550c8d6249b5189e",
-      "line_id": "bakerloo",
-      "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone due to a late finish of Network Rail engineering work at Harrow & Wealdstone. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line.",
-      "severity": "Part Suspended",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "central:text:f2a72bc83726db47": {
       "category": "other",
       "first_seen": "2026-12-26T06:15:38Z",
@@ -162,6 +152,18 @@
     }
   },
   "history": [
+    {
+      "category": "planned engineering",
+      "duration_seconds": 22257,
+      "first_seen": "2026-12-26T07:16:54Z",
+      "issue_key": "bakerloo:text:550c8d6249b5189e",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone due to a late finish of Network Rail engineering work at Harrow & Wealdstone. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-26T13:27:51Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 18010,
@@ -53323,6 +53325,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-26T07:16:54Z",
+  "updated_at": "2026-12-26T13:27:51Z",
   "version": 1
 }
