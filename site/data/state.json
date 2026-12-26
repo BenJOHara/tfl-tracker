@@ -1,55 +1,5 @@
 {
   "active": {
-    "bakerloo:text:85857dffe2a3828b": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "bakerloo:text:85857dffe2a3828b",
-      "line_id": "bakerloo",
-      "line_name": "Bakerloo",
-      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "central:text:85857dffe2a3828b": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "central:text:85857dffe2a3828b",
-      "line_id": "central",
-      "line_name": "Central",
-      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "circle:text:85857dffe2a3828b": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "circle:text:85857dffe2a3828b",
-      "line_id": "circle",
-      "line_name": "Circle",
-      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "district:text:85857dffe2a3828b": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "district:text:85857dffe2a3828b",
-      "line_id": "district",
-      "line_name": "District",
-      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "dlr:text:5ddf4a256a1239b8": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "dlr:text:5ddf4a256a1239b8",
-      "line_id": "dlr",
-      "line_name": "DLR",
-      "reason": "DOCKLANDS LIGHT RAILWAY: Christmas Day, 25 December, no service throughout the network. Services resume on Boxing Day morning to a revised Sunday timetable.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "elizabeth:text:6a456cb456424d57": {
       "category": "other",
       "first_seen": "2026-12-25T01:51:43Z",
@@ -57,26 +7,6 @@
       "line_id": "elizabeth",
       "line_name": "Elizabeth line",
       "reason": "ELIZABETH LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service throughout the network. Services resume on Sunday 27 December to a revised Sunday timetable.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "hammersmith-city:text:85857dffe2a3828b": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "hammersmith-city:text:85857dffe2a3828b",
-      "line_id": "hammersmith-city",
-      "line_name": "Hammersmith & City",
-      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "jubilee:text:85857dffe2a3828b": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "jubilee:text:85857dffe2a3828b",
-      "line_id": "jubilee",
-      "line_name": "Jubilee",
-      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -100,46 +30,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:85857dffe2a3828b": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "metropolitan:text:85857dffe2a3828b",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "mildmay:text:ba97b6afec57d1d2": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "mildmay:text:ba97b6afec57d1d2",
-      "line_id": "mildmay",
-      "line_name": "Mildmay",
-      "reason": "MILDMAY LINE: Christmas Day, 25 December, no service throughout the line. Services resume on Boxing Day morning to a revised Sunday timetable.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "northern:text:85857dffe2a3828b": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "northern:text:85857dffe2a3828b",
-      "line_id": "northern",
-      "line_name": "Northern",
-      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "piccadilly:text:85857dffe2a3828b": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "piccadilly:text:85857dffe2a3828b",
-      "line_id": "piccadilly",
-      "line_name": "Piccadilly",
-      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "suffragette:text:761b1a4cec58c09e": {
       "category": "other",
       "first_seen": "2026-12-25T01:51:43Z",
@@ -157,26 +47,6 @@
       "line_id": "tram",
       "line_name": "Tram",
       "reason": "LONDON TRAMS: Christmas Day, 25 December, no service throughout the network. Services resume on Boxing Day morning to a revised Sunday timetable.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "victoria:text:85857dffe2a3828b": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "victoria:text:85857dffe2a3828b",
-      "line_id": "victoria",
-      "line_name": "Victoria",
-      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-      "severity": "Planned Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "waterloo-city:text:85857dffe2a3828b": {
-      "category": "other",
-      "first_seen": "2026-12-25T01:51:43Z",
-      "issue_key": "waterloo-city:text:85857dffe2a3828b",
-      "line_id": "waterloo-city",
-      "line_name": "Waterloo & City",
-      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -199,19 +69,177 @@
       "reason": "WEAVER LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable.",
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
-    },
-    "windrush:text:ea02ec95b024e68e": {
+    }
+  },
+  "history": [
+    {
       "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "bakerloo:text:85857dffe2a3828b",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "central:text:85857dffe2a3828b",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "circle:text:85857dffe2a3828b",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "district:text:85857dffe2a3828b",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "dlr:text:5ddf4a256a1239b8",
+      "line_id": "dlr",
+      "line_name": "DLR",
+      "reason": "DOCKLANDS LIGHT RAILWAY: Christmas Day, 25 December, no service throughout the network. Services resume on Boxing Day morning to a revised Sunday timetable.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "hammersmith-city:text:85857dffe2a3828b",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "jubilee:text:85857dffe2a3828b",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "metropolitan:text:85857dffe2a3828b",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "mildmay:text:ba97b6afec57d1d2",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Christmas Day, 25 December, no service throughout the line. Services resume on Boxing Day morning to a revised Sunday timetable.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "northern:text:85857dffe2a3828b",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "piccadilly:text:85857dffe2a3828b",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "victoria:text:85857dffe2a3828b",
+      "line_id": "victoria",
+      "line_name": "Victoria",
+      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
+      "first_seen": "2026-12-25T01:51:43Z",
+      "issue_key": "waterloo-city:text:85857dffe2a3828b",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+      "resolved_at": "2026-12-26T00:15:59Z",
+      "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 80656,
       "first_seen": "2026-12-25T01:51:43Z",
       "issue_key": "windrush:text:ea02ec95b024e68e",
       "line_id": "windrush",
       "line_name": "Windrush",
       "reason": "WINDRUSH LINE: Christmas Day, 25 December, no service throughout the line. Services resume on Boxing Day morning to a revised Sunday timetable.",
+      "resolved_at": "2026-12-26T00:15:59Z",
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 9867,
@@ -52917,6 +52945,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-25T07:06:09Z",
+  "updated_at": "2026-12-26T00:15:59Z",
   "version": 1
 }
