@@ -10,6 +10,16 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
+    "circle:text:5f321e812f9590d9": {
+      "category": "passenger incident",
+      "first_seen": "2026-12-26T22:08:38Z",
+      "issue_key": "circle:text:5f321e812f9590d9",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Severe delays while we deal with a customer incident at King's Cross St. Pancras. Tickets are being accepted on London Buses.",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "district:text:0e7d47f633722e58": {
       "category": "other",
       "first_seen": "2026-12-26T06:15:38Z",
@@ -68,6 +78,16 @@
       "line_name": "Lioness",
       "reason": "LIONESS LINE: Christmas Day, 25 December, and Boxing Day, 26 December, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable. On Boxing Day, use BAKERLOO LINE services between Queens Park and Harrow & Wealdstone.",
       "severity": "Planned Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "metropolitan:text:20041303b7ee0896": {
+      "category": "passenger incident",
+      "first_seen": "2026-12-26T22:08:38Z",
+      "issue_key": "metropolitan:text:20041303b7ee0896",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Baker Street and Aldgate while we deal with a customer incident at King's Cross St. Pancras. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "mildmay:text:522648478582e44c": {
@@ -53325,6 +53345,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-26T13:27:51Z",
+  "updated_at": "2026-12-26T22:08:38Z",
   "version": 1
 }
