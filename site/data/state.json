@@ -90,16 +90,6 @@
       "severity": "Reduced Service",
       "source_created": "0001-01-01T00:00:00"
     },
-    "victoria:text:02e0850cdf11ef25": {
-      "category": "other",
-      "first_seen": "2026-12-27T09:22:34Z",
-      "issue_key": "victoria:text:02e0850cdf11ef25",
-      "line_id": "victoria",
-      "line_name": "Victoria",
-      "reason": "Victoria Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "waterloo-city:text:b7c8938857c97c08": {
       "category": "other",
       "first_seen": "2026-12-26T06:15:38Z",
@@ -142,6 +132,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 25200,
+      "first_seen": "2026-12-27T09:22:34Z",
+      "issue_key": "victoria:text:02e0850cdf11ef25",
+      "line_id": "victoria",
+      "line_name": "Victoria",
+      "reason": "Victoria Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-27T16:22:34Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 25538,
@@ -53783,6 +53785,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-27T15:31:50Z",
+  "updated_at": "2026-12-27T16:22:34Z",
   "version": 1
 }
