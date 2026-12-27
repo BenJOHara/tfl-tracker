@@ -6,7 +6,7 @@
       "issue_key": "bakerloo:text:441236c7b38e407e",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: Minor delays due to train cancellations",
+      "reason": "Bakerloo Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -53785,6 +53785,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-27T16:22:34Z",
+  "updated_at": "2026-12-27T19:38:32Z",
   "version": 1
 }
