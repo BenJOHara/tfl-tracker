@@ -70,13 +70,13 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:c103423a6cec945f": {
+    "metropolitan:text:c12158d9577852cb": {
       "category": "other",
-      "first_seen": "2026-12-27T07:50:55Z",
-      "issue_key": "metropolitan:text:c103423a6cec945f",
+      "first_seen": "2026-12-27T08:19:11Z",
+      "issue_key": "metropolitan:text:c12158d9577852cb",
       "line_id": "metropolitan",
       "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham / Watford and between Baker Street and Wembley Park northbound only due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham / Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -130,16 +130,6 @@
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "windrush:text:bfb0d8a8a8330759": {
-      "category": "other",
-      "first_seen": "2026-12-27T07:50:55Z",
-      "issue_key": "windrush:text:bfb0d8a8a8330759",
-      "line_id": "windrush",
-      "line_name": "Windrush",
-      "reason": "WINDRUSH LINE: Sunday 27 December, the 0729 and 07:59 first trains from Clapham Junction to Dalston Junction will not run. Customers should use the 0744 departure from Clapham Junction to Highbury & Islington, this replaces the 0747 Battersea Park to Highbury & Islington train",
-      "severity": "Reduced Service",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "windrush:text:eab88c3655479e0d": {
       "category": "other",
       "first_seen": "2026-12-27T07:50:55Z",
@@ -162,6 +152,30 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 1696,
+      "first_seen": "2026-12-27T07:50:55Z",
+      "issue_key": "metropolitan:text:c103423a6cec945f",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham / Watford and between Baker Street and Wembley Park northbound only due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-27T08:19:11Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 1696,
+      "first_seen": "2026-12-27T07:50:55Z",
+      "issue_key": "windrush:text:bfb0d8a8a8330759",
+      "line_id": "windrush",
+      "line_name": "Windrush",
+      "reason": "WINDRUSH LINE: Sunday 27 December, the 0729 and 07:59 first trains from Clapham Junction to Dalston Junction will not run. Customers should use the 0744 departure from Clapham Junction to Highbury & Islington, this replaces the 0747 Battersea Park to Highbury & Islington train",
+      "resolved_at": "2026-12-27T08:19:11Z",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 22149,
@@ -53743,6 +53757,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-27T07:50:55Z",
+  "updated_at": "2026-12-27T08:19:11Z",
   "version": 1
 }
