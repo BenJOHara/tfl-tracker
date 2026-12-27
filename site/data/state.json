@@ -1,15 +1,5 @@
 {
   "active": {
-    "circle:text:95cfeaaa50004233": {
-      "category": "other",
-      "first_seen": "2026-12-27T07:50:55Z",
-      "issue_key": "circle:text:95cfeaaa50004233",
-      "line_id": "circle",
-      "line_name": "Circle",
-      "reason": "Circle Line: Minor delays clockwise only due to train cancellations. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "district:text:0e7d47f633722e58": {
       "category": "other",
       "first_seen": "2026-12-26T06:15:38Z",
@@ -110,6 +100,16 @@
       "severity": "Reduced Service",
       "source_created": "0001-01-01T00:00:00"
     },
+    "victoria:text:02e0850cdf11ef25": {
+      "category": "other",
+      "first_seen": "2026-12-27T09:22:34Z",
+      "issue_key": "victoria:text:02e0850cdf11ef25",
+      "line_id": "victoria",
+      "line_name": "Victoria",
+      "reason": "Victoria Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "waterloo-city:text:b7c8938857c97c08": {
       "category": "other",
       "first_seen": "2026-12-26T06:15:38Z",
@@ -152,6 +152,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 5499,
+      "first_seen": "2026-12-27T07:50:55Z",
+      "issue_key": "circle:text:95cfeaaa50004233",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Minor delays clockwise only due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-27T09:22:34Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 1696,
@@ -53757,6 +53769,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-27T08:19:11Z",
+  "updated_at": "2026-12-27T09:22:34Z",
   "version": 1
 }
