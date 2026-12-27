@@ -50,26 +50,6 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "lioness:text:922a6986e7eac60d": {
-      "category": "other",
-      "first_seen": "2026-12-27T07:50:55Z",
-      "issue_key": "lioness:text:922a6986e7eac60d",
-      "line_id": "lioness",
-      "line_name": "Lioness",
-      "reason": "LIONESS LINE: Sunday 27 December, the 0645 first train from Euston to Watford Junction will start from Willesden Junction at 0700. Customers from Euston and intermediate stations should use the Bakerloo line. The 1000 train from Watford Junction to Euston will start from Willesden Junction at 1034",
-      "severity": "Part Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "metropolitan:text:c12158d9577852cb": {
-      "category": "other",
-      "first_seen": "2026-12-27T08:19:11Z",
-      "issue_key": "metropolitan:text:c12158d9577852cb",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham / Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "piccadilly:text:ae882a8504913cea": {
       "category": "other",
       "first_seen": "2026-12-26T07:16:54Z",
@@ -152,6 +132,30 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 25538,
+      "first_seen": "2026-12-27T07:50:55Z",
+      "issue_key": "lioness:text:922a6986e7eac60d",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "LIONESS LINE: Sunday 27 December, the 0645 first train from Euston to Watford Junction will start from Willesden Junction at 0700. Customers from Euston and intermediate stations should use the Bakerloo line. The 1000 train from Watford Junction to Euston will start from Willesden Junction at 1034",
+      "resolved_at": "2026-12-27T14:56:33Z",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 23842,
+      "first_seen": "2026-12-27T08:19:11Z",
+      "issue_key": "metropolitan:text:c12158d9577852cb",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham / Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-27T14:56:33Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 5499,
@@ -53769,6 +53773,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-27T09:22:34Z",
+  "updated_at": "2026-12-27T14:56:33Z",
   "version": 1
 }
