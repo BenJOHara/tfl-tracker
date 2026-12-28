@@ -50,16 +50,6 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "northern:text:fe158ed33d3335df": {
-      "category": "signal failure",
-      "first_seen": "2026-12-28T06:58:54Z",
-      "issue_key": "northern:text:fe158ed33d3335df",
-      "line_id": "northern",
-      "line_name": "Northern",
-      "reason": "Northern Line: No service between Stockwell and Morden southbound only due to a signal failure at Clapham South. Tickets will be accepted London Buses, London Trams, Thameslink and South Western Railway services. GOOD SERVICE on the rest of the line.",
-      "severity": "Part Suspended",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "piccadilly:text:ae882a8504913cea": {
       "category": "other",
       "first_seen": "2026-12-26T07:16:54Z",
@@ -112,6 +102,18 @@
     }
   },
   "history": [
+    {
+      "category": "signal failure",
+      "duration_seconds": 15182,
+      "first_seen": "2026-12-28T06:58:54Z",
+      "issue_key": "northern:text:fe158ed33d3335df",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: No service between Stockwell and Morden southbound only due to a signal failure at Clapham South. Tickets will be accepted London Buses, London Trams, Thameslink and South Western Railway services. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-28T11:11:56Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 14409,
@@ -54041,6 +54043,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-28T06:58:54Z",
+  "updated_at": "2026-12-28T11:11:56Z",
   "version": 1
 }
