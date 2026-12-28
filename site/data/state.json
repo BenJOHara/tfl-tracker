@@ -20,16 +20,6 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "district:text:63d7399a36181bb4": {
-      "category": "planned engineering",
-      "first_seen": "2026-12-28T17:40:02Z",
-      "issue_key": "district:text:63d7399a36181bb4",
-      "line_id": "district",
-      "line_name": "District",
-      "reason": "District Line: No service between East Ham and Barking eastbound only and between Upney and East Ham westbound only due to planned engineering work. NO SERVICE between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. MINOR DELAYS between Earl's Court and Ealing Broadway/Richmond while we help a person ill on a train at Earl's Court and between Earl's Court and Wimbledon due to train cancellations. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "district:text:9f18230127f5e393": {
       "category": "other",
       "first_seen": "2026-12-26T07:16:54Z",
@@ -40,13 +30,13 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "elizabeth:text:907ba5253020c017": {
+    "elizabeth:text:16e3987a931ed592": {
       "category": "other",
-      "first_seen": "2026-12-27T07:50:55Z",
-      "issue_key": "elizabeth:text:907ba5253020c017",
+      "first_seen": "2026-12-28T21:35:17Z",
+      "issue_key": "elizabeth:text:16e3987a931ed592",
       "line_id": "elizabeth",
       "line_name": "Elizabeth line",
-      "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone.",
+      "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone.",
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -122,6 +112,30 @@
     }
   },
   "history": [
+    {
+      "category": "planned engineering",
+      "duration_seconds": 14115,
+      "first_seen": "2026-12-28T17:40:02Z",
+      "issue_key": "district:text:63d7399a36181bb4",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: No service between East Ham and Barking eastbound only and between Upney and East Ham westbound only due to planned engineering work. NO SERVICE between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. MINOR DELAYS between Earl's Court and Ealing Broadway/Richmond while we help a person ill on a train at Earl's Court and between Earl's Court and Wimbledon due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-28T21:35:17Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 135862,
+      "first_seen": "2026-12-27T07:50:55Z",
+      "issue_key": "elizabeth:text:907ba5253020c017",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone.",
+      "resolved_at": "2026-12-28T21:35:17Z",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "signal failure",
       "duration_seconds": 15182,
@@ -54063,6 +54077,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-28T17:40:02Z",
+  "updated_at": "2026-12-28T21:35:17Z",
   "version": 1
 }
