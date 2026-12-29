@@ -1,5 +1,15 @@
 {
   "active": {
+    "central:text:23c62521d4237097": {
+      "category": "other",
+      "first_seen": "2026-12-29T12:17:32Z",
+      "issue_key": "central:text:23c62521d4237097",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "district:text:0e7d47f633722e58": {
       "category": "other",
       "first_seen": "2026-12-26T06:15:38Z",
@@ -30,16 +40,6 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "elizabeth:text:3050ef5454a7a699": {
-      "category": "track fault",
-      "first_seen": "2026-12-29T08:27:26Z",
-      "issue_key": "elizabeth:text:3050ef5454a7a699",
-      "line_id": "elizabeth",
-      "line_name": "Elizabeth line",
-      "reason": "No service between Paddington and Heathrow Terminals / Slough and between Stratford and Romford due to planned engineering work. Trains that usually service the National Rail platforms at Liverpool Street will not operate - all Elizabeth line trains will operate from the Elizabeth line station. NO SERIVCE between Romford and Gidea Park while we fix a track fault at Romford. Tickets are being accepted on London Underground. GOOD SERVICE on the rest of the line.",
-      "severity": "Part Suspended",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "elizabeth:text:be0509a1684aa289": {
       "category": "other",
       "first_seen": "2026-12-27T07:50:55Z",
@@ -58,6 +58,16 @@
       "line_name": "Hammersmith & City",
       "reason": "HAMMERSMITH & CITY LINE: Boxing Day, 26 December to Tuesday 29 December, no service between Moorgate and Barking. There will also be no DISTRICT LINE service between East Ham and Barking / Upney. c2c services will not operate on Boxing Day but operate between Fenchurch Street, Limehouse, West Ham, Barking and Upminster on other days (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham, Barking and Upney.",
       "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "jubilee:text:dafdd083b4c8ed4c": {
+      "category": "train fault",
+      "first_seen": "2026-12-29T12:17:32Z",
+      "issue_key": "jubilee:text:dafdd083b4c8ed4c",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: No service between North Greenwich and Stratford while we fix a faulty train at West Ham. Tickets being accepted on London Buses, Elizabeth line, Mildmay line, DLR, C2C, Southeastern and Thameslink services. SEVERE DELAYS on the rest of the line.",
+      "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
     "piccadilly:text:ae882a8504913cea": {
@@ -92,6 +102,18 @@
     }
   },
   "history": [
+    {
+      "category": "track fault",
+      "duration_seconds": 13806,
+      "first_seen": "2026-12-29T08:27:26Z",
+      "issue_key": "elizabeth:text:3050ef5454a7a699",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "No service between Paddington and Heathrow Terminals / Slough and between Stratford and Romford due to planned engineering work. Trains that usually service the National Rail platforms at Liverpool Street will not operate - all Elizabeth line trains will operate from the Elizabeth line station. NO SERIVCE between Romford and Gidea Park while we fix a track fault at Romford. Tickets are being accepted on London Underground. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-29T12:17:32Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 16128,
@@ -54333,6 +54355,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-29T08:27:26Z",
+  "updated_at": "2026-12-29T12:17:32Z",
   "version": 1
 }
