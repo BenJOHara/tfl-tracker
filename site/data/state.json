@@ -1,13 +1,33 @@
 {
   "active": {
-    "central:text:d5a7456d299f3b6b": {
+    "bakerloo:text:975c88cf69561d0c": {
       "category": "other",
-      "first_seen": "2026-12-28T17:40:02Z",
-      "issue_key": "central:text:d5a7456d299f3b6b",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "bakerloo:text:975c88cf69561d0c",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "central:text:8dadc0a1b9047d57": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "central:text:8dadc0a1b9047d57",
       "line_id": "central",
       "line_name": "Central",
-      "reason": "Central Line: Minor delays between White City and West Ruislip/ Ealing Broadway and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
+      "reason": "Central Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "circle:text:a1099579f6415e8f": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "circle:text:a1099579f6415e8f",
+      "line_id": "circle",
+      "line_name": "Circle",
+      "reason": "Circle Line: Service will resume later this morning.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "district:text:0e7d47f633722e58": {
@@ -30,6 +50,26 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
+    "district:text:bda46ac5f9c0395a": {
+      "category": "planned engineering",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "district:text:bda46ac5f9c0395a",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Service will resume later this morning. There will be no service between East Ham and Barking eastbound only and between Upney and East Ham westbound only due to planned engineering work. NO SERVICE between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "dlr:text:fb244db083a3f0ff": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "dlr:text:fb244db083a3f0ff",
+      "line_id": "dlr",
+      "line_name": "DLR",
+      "reason": "Docklands Light Railway: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "elizabeth:text:16e3987a931ed592": {
       "category": "other",
       "first_seen": "2026-12-28T21:35:17Z",
@@ -38,6 +78,16 @@
       "line_name": "Elizabeth line",
       "reason": "ELIZABETH LINE: From Sunday 27 December until Sunday 3 January, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate - all Elizabeth line trains will run from the Elizabeth line station at Liverpool Street. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road), Manor Park (Romford Road), Ilford, Seven Kings, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone.",
       "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "elizabeth:text:71344387c7ceac55": {
+      "category": "planned engineering",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "elizabeth:text:71344387c7ceac55",
+      "line_id": "elizabeth",
+      "line_name": "Elizabeth line",
+      "reason": "Service will resume later this morning. There will be no service between Paddington and Heathrow Terminals / Slough and between Stratford and Romford due to planned engineering work. Trains that usually service the National Rail platforms at Liverpool Street will not operate - all Elizabeth line trains will operate from the Elizabeth line station.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "elizabeth:text:be0509a1684aa289": {
@@ -60,6 +110,76 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
+    "hammersmith-city:text:f721eaaa1256baf9": {
+      "category": "planned engineering",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "hammersmith-city:text:f721eaaa1256baf9",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Service will resume later this morning. There will be no service between Moorgate and Barking due to planned engineering work.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "jubilee:text:41cf503738f881df": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "jubilee:text:41cf503738f881df",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "liberty:text:19134079f5c98ab7": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "liberty:text:19134079f5c98ab7",
+      "line_id": "liberty",
+      "line_name": "Liberty",
+      "reason": "Liberty Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "lioness:text:edb0d527df87ed16": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "lioness:text:edb0d527df87ed16",
+      "line_id": "lioness",
+      "line_name": "Lioness",
+      "reason": "Lioness Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "metropolitan:text:4b366f757f8f5a28": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "metropolitan:text:4b366f757f8f5a28",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:43f3ca710bb3792b": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "mildmay:text:43f3ca710bb3792b",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "northern:text:82bd4c50fdf4647c": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "northern:text:82bd4c50fdf4647c",
+      "line_id": "northern",
+      "line_name": "Northern",
+      "reason": "Northern Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "piccadilly:text:ae882a8504913cea": {
       "category": "other",
       "first_seen": "2026-12-26T07:16:54Z",
@@ -68,6 +188,16 @@
       "line_name": "Piccadilly",
       "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",
       "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "piccadilly:text:e924121bc8f77849": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "piccadilly:text:e924121bc8f77849",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: Service will resume later this morning. There will be no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use the Metropolitan line to complete your journey.",
+      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "suffragette:text:2e45b1f83e50bed2": {
@@ -80,6 +210,16 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
+    "suffragette:text:4056530acbc89027": {
+      "category": "planned engineering",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "suffragette:text:4056530acbc89027",
+      "line_id": "suffragette",
+      "line_name": "Suffragette",
+      "reason": "Suffragette Line: Service will resume later this morning. There will be no service between Woodgrange Park and Barking Riverside due to planned engineering work.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "suffragette:text:4d65c5834f4063c3": {
       "category": "other",
       "first_seen": "2026-12-27T07:50:55Z",
@@ -90,18 +230,82 @@
       "severity": "Reduced Service",
       "source_created": "0001-01-01T00:00:00"
     },
-    "waterloo-city:text:b7c8938857c97c08": {
+    "tram:text:ab9d7a64f14b787b": {
       "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "tram:text:ab9d7a64f14b787b",
+      "line_id": "tram",
+      "line_name": "Tram",
+      "reason": "London Tramlink: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "victoria:text:a0235cf21943c30f": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "victoria:text:a0235cf21943c30f",
+      "line_id": "victoria",
+      "line_name": "Victoria",
+      "reason": "Victoria Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "waterloo-city:text:0faebd0ea99ebd1b": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "waterloo-city:text:0faebd0ea99ebd1b",
+      "line_id": "waterloo-city",
+      "line_name": "Waterloo & City",
+      "reason": "Waterloo and City Line: Service will resume at 06:00.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "weaver:text:f2dc8c00c6757e13": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "weaver:text:f2dc8c00c6757e13",
+      "line_id": "weaver",
+      "line_name": "Weaver",
+      "reason": "Weaver Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "windrush:text:eb329ced32606fab": {
+      "category": "other",
+      "first_seen": "2026-12-29T03:58:38Z",
+      "issue_key": "windrush:text:eb329ced32606fab",
+      "line_id": "windrush",
+      "line_name": "Windrush",
+      "reason": "Windrush Line: Service will resume later this morning.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "other",
+      "duration_seconds": 37116,
+      "first_seen": "2026-12-28T17:40:02Z",
+      "issue_key": "central:text:d5a7456d299f3b6b",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: Minor delays between White City and West Ruislip/ Ealing Broadway and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-29T03:58:38Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 250980,
       "first_seen": "2026-12-26T06:15:38Z",
       "issue_key": "waterloo-city:text:b7c8938857c97c08",
       "line_id": "waterloo-city",
       "line_name": "Waterloo & City",
       "reason": "WATERLOO & CITY LINE: Boxing Day, 26 December, Sunday 27 and Monday 28 December, no service on the line.",
+      "resolved_at": "2026-12-29T03:58:38Z",
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "other",
       "duration_seconds": 65752,
@@ -54079,6 +54283,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-29T01:14:46Z",
+  "updated_at": "2026-12-29T03:58:38Z",
   "version": 1
 }
