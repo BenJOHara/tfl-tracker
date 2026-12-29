@@ -60,14 +60,14 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:dafdd083b4c8ed4c": {
+    "jubilee:text:c4b55aa6ed2e551f": {
       "category": "train fault",
-      "first_seen": "2026-12-29T12:17:32Z",
-      "issue_key": "jubilee:text:dafdd083b4c8ed4c",
+      "first_seen": "2026-12-29T16:40:50Z",
+      "issue_key": "jubilee:text:c4b55aa6ed2e551f",
       "line_id": "jubilee",
       "line_name": "Jubilee",
-      "reason": "Jubilee Line: No service between North Greenwich and Stratford while we fix a faulty train at West Ham. Tickets being accepted on London Buses, Elizabeth line, Mildmay line, DLR, C2C, Southeastern and Thameslink services. SEVERE DELAYS on the rest of the line.",
-      "severity": "Part Suspended",
+      "reason": "Jubilee Line: Minor delays due to an earlier faulty train at West Ham.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "piccadilly:text:ae882a8504913cea": {
@@ -102,6 +102,18 @@
     }
   },
   "history": [
+    {
+      "category": "train fault",
+      "duration_seconds": 15798,
+      "first_seen": "2026-12-29T12:17:32Z",
+      "issue_key": "jubilee:text:dafdd083b4c8ed4c",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: No service between North Greenwich and Stratford while we fix a faulty train at West Ham. Tickets being accepted on London Buses, Elizabeth line, Mildmay line, DLR, C2C, Southeastern and Thameslink services. SEVERE DELAYS on the rest of the line.",
+      "resolved_at": "2026-12-29T16:40:50Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "track fault",
       "duration_seconds": 13806,
@@ -54355,6 +54367,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-29T12:17:32Z",
+  "updated_at": "2026-12-29T16:40:50Z",
   "version": 1
 }
