@@ -1,5 +1,15 @@
 {
   "active": {
+    "district:text:64c217b7e158a4ae": {
+      "category": "passenger incident",
+      "first_seen": "2026-12-30T17:37:35Z",
+      "issue_key": "district:text:64c217b7e158a4ae",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Minor delays between Whitechapel and Tower Hill due to an earlier customer incident at Aldgate East. GOOD SERVICE on the rest of the line.",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "elizabeth:text:16e3987a931ed592": {
       "category": "other",
       "first_seen": "2026-12-28T21:35:17Z",
@@ -54681,6 +54691,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-30T08:33:34Z",
+  "updated_at": "2026-12-30T17:37:35Z",
   "version": 1
 }
