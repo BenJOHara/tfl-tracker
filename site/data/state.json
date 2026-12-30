@@ -1,15 +1,5 @@
 {
   "active": {
-    "bakerloo:text:caf51192850bf4a1": {
-      "category": "signal failure",
-      "first_seen": "2026-12-30T22:19:11Z",
-      "issue_key": "bakerloo:text:caf51192850bf4a1",
-      "line_id": "bakerloo",
-      "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone while we fix a signal failure at Kenton. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, Lioness Line and London Northwestern Railway.",
-      "severity": "Part Suspended",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "elizabeth:text:16e3987a931ed592": {
       "category": "other",
       "first_seen": "2026-12-28T21:35:17Z",
@@ -52,6 +42,18 @@
     }
   },
   "history": [
+    {
+      "category": "signal failure",
+      "duration_seconds": 2185,
+      "first_seen": "2026-12-30T22:19:11Z",
+      "issue_key": "bakerloo:text:caf51192850bf4a1",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone while we fix a signal failure at Kenton. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, Lioness Line and London Northwestern Railway.",
+      "resolved_at": "2026-12-30T22:55:36Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "passenger incident",
       "duration_seconds": 16896,
@@ -54713,6 +54715,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-30T22:25:23Z",
+  "updated_at": "2026-12-30T22:55:36Z",
   "version": 1
 }
