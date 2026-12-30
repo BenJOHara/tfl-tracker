@@ -1,13 +1,13 @@
 {
   "active": {
-    "district:text:64c217b7e158a4ae": {
-      "category": "passenger incident",
-      "first_seen": "2026-12-30T17:37:35Z",
-      "issue_key": "district:text:64c217b7e158a4ae",
-      "line_id": "district",
-      "line_name": "District",
-      "reason": "District Line: Minor delays between Whitechapel and Tower Hill due to an earlier customer incident at Aldgate East. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
+    "bakerloo:text:caf51192850bf4a1": {
+      "category": "signal failure",
+      "first_seen": "2026-12-30T22:19:11Z",
+      "issue_key": "bakerloo:text:caf51192850bf4a1",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone while we fix a signal failure at Kenton. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, Lioness Line and London Northwestern Railway.",
+      "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
     "elizabeth:text:16e3987a931ed592": {
@@ -42,6 +42,18 @@
     }
   },
   "history": [
+    {
+      "category": "passenger incident",
+      "duration_seconds": 16896,
+      "first_seen": "2026-12-30T17:37:35Z",
+      "issue_key": "district:text:64c217b7e158a4ae",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "District Line: Minor delays between Whitechapel and Tower Hill due to an earlier customer incident at Aldgate East. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2026-12-30T22:19:11Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 350200,
@@ -54691,6 +54703,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-30T17:37:35Z",
+  "updated_at": "2026-12-30T22:19:11Z",
   "version": 1
 }
