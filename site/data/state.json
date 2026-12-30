@@ -30,6 +30,16 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
+    "mildmay:text:39de655252012664": {
+      "category": "other",
+      "first_seen": "2026-12-30T22:25:23Z",
+      "issue_key": "mildmay:text:39de655252012664",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Tuesday 29, Wednesday 30 and Thursday 31 December, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249",
+      "severity": "Reduced Service",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "piccadilly:text:ae882a8504913cea": {
       "category": "other",
       "first_seen": "2026-12-26T07:16:54Z",
@@ -54703,6 +54713,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-30T22:19:11Z",
+  "updated_at": "2026-12-30T22:25:23Z",
   "version": 1
 }
