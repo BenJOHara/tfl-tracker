@@ -180,6 +180,16 @@
       "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
+    "piccadilly:text:3790cbd63e113e2b": {
+      "category": "planned engineering",
+      "first_seen": "2026-12-30T01:27:26Z",
+      "issue_key": "piccadilly:text:3790cbd63e113e2b",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: Service will resume later this morning. There will be no service between Rayners Lane and Uxbridge due to planned engineering work.",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     "piccadilly:text:ae882a8504913cea": {
       "category": "other",
       "first_seen": "2026-12-26T07:16:54Z",
@@ -188,16 +198,6 @@
       "line_name": "Piccadilly",
       "reason": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",
       "severity": "Part Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "piccadilly:text:f3c888f719a8b194": {
-      "category": "other",
-      "first_seen": "2026-12-30T01:23:47Z",
-      "issue_key": "piccadilly:text:f3c888f719a8b194",
-      "line_id": "piccadilly",
-      "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: Service will resume later this morning. No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use the Metropolitan line to complete your journey.",
-      "severity": "Service Closed",
       "source_created": "0001-01-01T00:00:00"
     },
     "suffragette:text:2e45b1f83e50bed2": {
@@ -282,6 +282,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 219,
+      "first_seen": "2026-12-30T01:23:47Z",
+      "issue_key": "piccadilly:text:f3c888f719a8b194",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: Service will resume later this morning. No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use the Metropolitan line to complete your journey.",
+      "resolved_at": "2026-12-30T01:27:26Z",
+      "severity": "Service Closed",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 10763,
@@ -54595,6 +54607,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-30T01:23:47Z",
+  "updated_at": "2026-12-30T01:27:26Z",
   "version": 1
 }
