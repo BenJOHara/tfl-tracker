@@ -1,15 +1,5 @@
 {
   "active": {
-    "district:text:9f18230127f5e393": {
-      "category": "other",
-      "first_seen": "2026-12-26T07:16:54Z",
-      "issue_key": "district:text:9f18230127f5e393",
-      "line_id": "district",
-      "line_name": "District",
-      "reason": "DISTRICT LINE: Boxing Day, 26 December to New Years Day, 1 January, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",
-      "severity": "Part Closure",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "elizabeth:text:16e3987a931ed592": {
       "category": "other",
       "first_seen": "2026-12-28T21:35:17Z",
@@ -42,6 +32,18 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 350200,
+      "first_seen": "2026-12-26T07:16:54Z",
+      "issue_key": "district:text:9f18230127f5e393",
+      "line_id": "district",
+      "line_name": "District",
+      "reason": "DISTRICT LINE: Boxing Day, 26 December to New Years Day, 1 January, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",
+      "resolved_at": "2026-12-30T08:33:34Z",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 25015,
@@ -54679,6 +54681,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-30T08:20:42Z",
+  "updated_at": "2026-12-30T08:33:34Z",
   "version": 1
 }
