@@ -1,15 +1,5 @@
 {
   "active": {
-    "bakerloo:text:441236c7b38e407e": {
-      "category": "other",
-      "first_seen": "2026-12-31T18:53:06Z",
-      "issue_key": "bakerloo:text:441236c7b38e407e",
-      "line_id": "bakerloo",
-      "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "elizabeth:text:16e3987a931ed592": {
       "category": "other",
       "first_seen": "2026-12-28T21:35:17Z",
@@ -30,14 +20,24 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "hammersmith-city:text:004129bf5e441754": {
+    "metropolitan:text:3a9dd0e870840a68": {
       "category": "other",
-      "first_seen": "2026-12-31T17:57:39Z",
-      "issue_key": "hammersmith-city:text:004129bf5e441754",
-      "line_id": "hammersmith-city",
-      "line_name": "Hammersmith & City",
-      "reason": "Hammersmith and City Line: Minor delays due to train cancellations.",
+      "first_seen": "2026-12-31T23:13:56Z",
+      "issue_key": "metropolitan:text:3a9dd0e870840a68",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Amersham and Moor Park due to train cancellations. The next southbound train to depart from Amersham will be at 23:18. GOOD SERVICE on the rest of the line.",
       "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:39de655252012664": {
+      "category": "other",
+      "first_seen": "2026-12-31T23:13:56Z",
+      "issue_key": "mildmay:text:39de655252012664",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "MILDMAY LINE: Tuesday 29, Wednesday 30 and Thursday 31 December, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249",
+      "severity": "Reduced Service",
       "source_created": "0001-01-01T00:00:00"
     },
     "piccadilly:text:ae882a8504913cea": {
@@ -69,9 +69,43 @@
       "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
+    },
+    "windrush:text:436854bc3c05e862": {
+      "category": "other",
+      "first_seen": "2026-12-31T23:13:56Z",
+      "issue_key": "windrush:text:436854bc3c05e862",
+      "line_id": "windrush",
+      "line_name": "Windrush",
+      "reason": "WINDRUSH LINE: From 2045 Thursday 31 December until 1030 New Years Day 1 January, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453.",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 15650,
+      "first_seen": "2026-12-31T18:53:06Z",
+      "issue_key": "bakerloo:text:441236c7b38e407e",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-31T23:13:56Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 18977,
+      "first_seen": "2026-12-31T17:57:39Z",
+      "issue_key": "hammersmith-city:text:004129bf5e441754",
+      "line_id": "hammersmith-city",
+      "line_name": "Hammersmith & City",
+      "reason": "Hammersmith and City Line: Minor delays due to train cancellations.",
+      "resolved_at": "2026-12-31T23:13:56Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 27643,
@@ -55045,6 +55079,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2026-12-31T18:53:06Z",
+  "updated_at": "2026-12-31T23:13:56Z",
   "version": 1
 }
