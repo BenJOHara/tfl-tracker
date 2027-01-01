@@ -6,7 +6,7 @@
       "issue_key": "bakerloo:text:441236c7b38e407e",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: Minor delays due to train cancellations",
+      "reason": "Bakerloo Line: Minor delays due to train cancellations.",
       "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
@@ -30,24 +30,14 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "jubilee:text:57925a2ef9e26722": {
+    "mildmay:text:d9b8bc10f9853ea1": {
       "category": "other",
-      "first_seen": "2027-01-01T12:43:04Z",
-      "issue_key": "jubilee:text:57925a2ef9e26722",
-      "line_id": "jubilee",
-      "line_name": "Jubilee",
-      "reason": "Jubilee Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "mildmay:text:45d5158ff1b9eda4": {
-      "category": "other",
-      "first_seen": "2027-01-01T12:59:00Z",
-      "issue_key": "mildmay:text:45d5158ff1b9eda4",
+      "first_seen": "2027-01-01T19:55:15Z",
+      "issue_key": "mildmay:text:d9b8bc10f9853ea1",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: No service between Stratford and Clapham Junction and MINOR DELAYS on the rest of the line due to train cancellations. London Underground are accepting tickets via any reasonable route.",
-      "severity": "Part Suspended",
+      "reason": "Mildmay Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "piccadilly:text:ae882a8504913cea": {
@@ -82,6 +72,30 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 25931,
+      "first_seen": "2027-01-01T12:43:04Z",
+      "issue_key": "jubilee:text:57925a2ef9e26722",
+      "line_id": "jubilee",
+      "line_name": "Jubilee",
+      "reason": "Jubilee Line: Minor delays due to train cancellations.",
+      "resolved_at": "2027-01-01T19:55:15Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 24975,
+      "first_seen": "2027-01-01T12:59:00Z",
+      "issue_key": "mildmay:text:45d5158ff1b9eda4",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: No service between Stratford and Clapham Junction and MINOR DELAYS on the rest of the line due to train cancellations. London Underground are accepting tickets via any reasonable route.",
+      "resolved_at": "2027-01-01T19:55:15Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "train fault",
       "duration_seconds": 2700,
@@ -55187,6 +55201,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2027-01-01T12:59:00Z",
+  "updated_at": "2027-01-01T19:55:15Z",
   "version": 1
 }
