@@ -40,16 +40,6 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "piccadilly:text:ae4d7af8b32dc71c": {
-      "category": "passenger incident",
-      "first_seen": "2027-01-01T04:06:47Z",
-      "issue_key": "piccadilly:text:ae4d7af8b32dc71c",
-      "line_id": "piccadilly",
-      "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to the planned festive timetable amendments. Use the Metropolitan line to complete your journey. SEVERE DELAYS between Heathrow Terminal 2 & 3 and Heathrow Terminal 5 while we deal with a customer incident at Heathrow Terminal 5. GOOD SERVICE on the rest of the line.",
-      "severity": "Severe Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
     "piccadilly:text:ae882a8504913cea": {
       "category": "other",
       "first_seen": "2026-12-26T07:16:54Z",
@@ -92,6 +82,18 @@
     }
   },
   "history": [
+    {
+      "category": "passenger incident",
+      "duration_seconds": 1030,
+      "first_seen": "2027-01-01T04:06:47Z",
+      "issue_key": "piccadilly:text:ae4d7af8b32dc71c",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to the planned festive timetable amendments. Use the Metropolitan line to complete your journey. SEVERE DELAYS between Heathrow Terminal 2 & 3 and Heathrow Terminal 5 while we deal with a customer incident at Heathrow Terminal 5. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2027-01-01T04:23:57Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 16540,
@@ -55113,6 +55115,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2027-01-01T04:06:47Z",
+  "updated_at": "2027-01-01T04:23:57Z",
   "version": 1
 }
