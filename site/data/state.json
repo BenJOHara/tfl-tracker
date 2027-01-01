@@ -1,13 +1,13 @@
 {
   "active": {
-    "central:text:2b1bb08d55e1bb18": {
+    "bakerloo:text:156bfecf1ab28abf": {
       "category": "train fault",
-      "first_seen": "2027-01-01T03:49:36Z",
-      "issue_key": "central:text:2b1bb08d55e1bb18",
-      "line_id": "central",
-      "line_name": "Central",
-      "reason": "Central Line: No service between White City and Ealing Broadway / West Ruislip and SEVERE DELAYS on the rest of the line while we fix a faulty train at North Acton.",
-      "severity": "Part Suspended",
+      "first_seen": "2027-01-01T12:14:00Z",
+      "issue_key": "bakerloo:text:156bfecf1ab28abf",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Severe delays due to an earlier faulty train at Baker Street. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway and Thameslink services.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "elizabeth:text:16e3987a931ed592": {
@@ -30,14 +30,24 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:eb62f51813d8a7e7": {
+    "liberty:text:b25a5289ca5d6255": {
       "category": "other",
-      "first_seen": "2027-01-01T03:49:36Z",
-      "issue_key": "metropolitan:text:eb62f51813d8a7e7",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "METROPOLITAN LINE: New Years Day, 1 January, between 0200 and 0900, no service between Baker Street and Aldgate. Use CIRCLE and HAMMERSMITH & CITY LINE services instead.",
-      "severity": "Part Closure",
+      "first_seen": "2027-01-01T12:14:00Z",
+      "issue_key": "liberty:text:b25a5289ca5d6255",
+      "line_id": "liberty",
+      "line_name": "Liberty",
+      "reason": "Liberty Line: No service due to train cancellations.",
+      "severity": "Suspended",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    "mildmay:text:d9b8bc10f9853ea1": {
+      "category": "other",
+      "first_seen": "2027-01-01T12:14:00Z",
+      "issue_key": "mildmay:text:d9b8bc10f9853ea1",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Minor delays due to train cancellations.",
+      "severity": "Minor Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "piccadilly:text:ae882a8504913cea": {
@@ -69,19 +79,45 @@
       "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",
       "severity": "Planned Closure",
       "source_created": "0001-01-01T00:00:00"
+    }
+  },
+  "history": [
+    {
+      "category": "train fault",
+      "duration_seconds": 30264,
+      "first_seen": "2027-01-01T03:49:36Z",
+      "issue_key": "central:text:2b1bb08d55e1bb18",
+      "line_id": "central",
+      "line_name": "Central",
+      "reason": "Central Line: No service between White City and Ealing Broadway / West Ruislip and SEVERE DELAYS on the rest of the line while we fix a faulty train at North Acton.",
+      "resolved_at": "2027-01-01T12:14:00Z",
+      "severity": "Part Suspended",
+      "source_created": "0001-01-01T00:00:00"
     },
-    "windrush:text:436854bc3c05e862": {
+    {
       "category": "other",
+      "duration_seconds": 30264,
+      "first_seen": "2027-01-01T03:49:36Z",
+      "issue_key": "metropolitan:text:eb62f51813d8a7e7",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "METROPOLITAN LINE: New Years Day, 1 January, between 0200 and 0900, no service between Baker Street and Aldgate. Use CIRCLE and HAMMERSMITH & CITY LINE services instead.",
+      "resolved_at": "2027-01-01T12:14:00Z",
+      "severity": "Part Closure",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 46804,
       "first_seen": "2026-12-31T23:13:56Z",
       "issue_key": "windrush:text:436854bc3c05e862",
       "line_id": "windrush",
       "line_name": "Windrush",
       "reason": "WINDRUSH LINE: From 2045 Thursday 31 December until 1030 New Years Day 1 January, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53, 177 or 453.",
+      "resolved_at": "2027-01-01T12:14:00Z",
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
-    }
-  },
-  "history": [
+    },
     {
       "category": "passenger incident",
       "duration_seconds": 1030,
@@ -55115,6 +55151,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2027-01-01T04:23:57Z",
+  "updated_at": "2027-01-01T12:14:00Z",
   "version": 1
 }
