@@ -1,13 +1,13 @@
 {
   "active": {
-    "bakerloo:text:441236c7b38e407e": {
+    "bakerloo:text:e48a50197facefda": {
       "category": "other",
-      "first_seen": "2027-01-01T12:59:00Z",
-      "issue_key": "bakerloo:text:441236c7b38e407e",
+      "first_seen": "2027-01-02T01:05:57Z",
+      "issue_key": "bakerloo:text:e48a50197facefda",
       "line_id": "bakerloo",
       "line_name": "Bakerloo",
-      "reason": "Bakerloo Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
+      "reason": "Bakerloo Line: Severe delays due to train cancellations. London Buses, Lioness line, London Northwestern Railway and Thameslink are accepting valid tickets via any reasonable route.",
+      "severity": "Severe Delays",
       "source_created": "0001-01-01T00:00:00"
     },
     "elizabeth:text:16e3987a931ed592": {
@@ -30,34 +30,14 @@
       "severity": "Part Closure",
       "source_created": "0001-01-01T00:00:00"
     },
-    "metropolitan:text:009c65cfd8e9c6a1": {
+    "mildmay:text:fefae5bb0a03cb1f": {
       "category": "other",
-      "first_seen": "2027-01-01T20:34:09Z",
-      "issue_key": "metropolitan:text:009c65cfd8e9c6a1",
-      "line_id": "metropolitan",
-      "line_name": "Metropolitan",
-      "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham due to train cancellations. After the 20:18 departure from Amersham, the next southbound train will be at 21:18. GOOD SERVICE on the rest of the line.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "mildmay:text:d9b8bc10f9853ea1": {
-      "category": "other",
-      "first_seen": "2027-01-01T19:55:15Z",
-      "issue_key": "mildmay:text:d9b8bc10f9853ea1",
+      "first_seen": "2027-01-02T01:05:57Z",
+      "issue_key": "mildmay:text:fefae5bb0a03cb1f",
       "line_id": "mildmay",
       "line_name": "Mildmay",
-      "reason": "Mildmay Line: Minor delays due to train cancellations.",
-      "severity": "Minor Delays",
-      "source_created": "0001-01-01T00:00:00"
-    },
-    "piccadilly:text:37d26224ec52b4cb": {
-      "category": "train fault",
-      "first_seen": "2027-01-01T20:34:09Z",
-      "issue_key": "piccadilly:text:37d26224ec52b4cb",
-      "line_id": "piccadilly",
-      "line_name": "Piccadilly",
-      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. SEVERE DELAYS between Cockfosters and Rayners Lane / Heathrow terminals westbound only and MINOR DELAYS on the eastbound due to an earlier faulty train at Knightsbridge. London Buses, Elizabeth line, Great Northern, Weaver line and South Western Railway are accepting valid tickets via any reasonable route.",
-      "severity": "Severe Delays",
+      "reason": "Mildmay Line: No service between Stratford and Willesden Junction due to train cancellations. GOOD SERVICE on the rest of the line. London Underground are accepting tickets via any reasonable route.",
+      "severity": "Part Suspended",
       "source_created": "0001-01-01T00:00:00"
     },
     "piccadilly:text:ae882a8504913cea": {
@@ -92,6 +72,54 @@
     }
   },
   "history": [
+    {
+      "category": "other",
+      "duration_seconds": 43617,
+      "first_seen": "2027-01-01T12:59:00Z",
+      "issue_key": "bakerloo:text:441236c7b38e407e",
+      "line_id": "bakerloo",
+      "line_name": "Bakerloo",
+      "reason": "Bakerloo Line: Minor delays due to train cancellations.",
+      "resolved_at": "2027-01-02T01:05:57Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 16308,
+      "first_seen": "2027-01-01T20:34:09Z",
+      "issue_key": "metropolitan:text:009c65cfd8e9c6a1",
+      "line_id": "metropolitan",
+      "line_name": "Metropolitan",
+      "reason": "Metropolitan Line: Minor delays between Moor Park and Amersham due to train cancellations. After the 20:18 departure from Amersham, the next southbound train will be at 21:18. GOOD SERVICE on the rest of the line.",
+      "resolved_at": "2027-01-02T01:05:57Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "other",
+      "duration_seconds": 18642,
+      "first_seen": "2027-01-01T19:55:15Z",
+      "issue_key": "mildmay:text:d9b8bc10f9853ea1",
+      "line_id": "mildmay",
+      "line_name": "Mildmay",
+      "reason": "Mildmay Line: Minor delays due to train cancellations.",
+      "resolved_at": "2027-01-02T01:05:57Z",
+      "severity": "Minor Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
+    {
+      "category": "train fault",
+      "duration_seconds": 16308,
+      "first_seen": "2027-01-01T20:34:09Z",
+      "issue_key": "piccadilly:text:37d26224ec52b4cb",
+      "line_id": "piccadilly",
+      "line_name": "Piccadilly",
+      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Use the Metropolitan line to complete your journey. SEVERE DELAYS between Cockfosters and Rayners Lane / Heathrow terminals westbound only and MINOR DELAYS on the eastbound due to an earlier faulty train at Knightsbridge. London Buses, Elizabeth line, Great Northern, Weaver line and South Western Railway are accepting valid tickets via any reasonable route.",
+      "resolved_at": "2027-01-02T01:05:57Z",
+      "severity": "Severe Delays",
+      "source_created": "0001-01-01T00:00:00"
+    },
     {
       "category": "other",
       "duration_seconds": 25931,
@@ -55221,6 +55249,6 @@
       "source_created": "0001-01-01T00:00:00"
     }
   ],
-  "updated_at": "2027-01-01T20:34:09Z",
+  "updated_at": "2027-01-02T01:05:57Z",
   "version": 1
 }
